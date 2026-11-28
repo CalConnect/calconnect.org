@@ -1,0 +1,59 @@
+---
+// Docs layout: port of the theme gem's default.html + the local page.html.
+// Sidebar appears when a navigation_sidebar section matches the URL.
+import Base from '../layouts/Base.astro'
+import Sidebar from './Sidebar.astro'
+import { categoryLabel } from '../lib/data'
+
+interface Props {
+  title?: string
+  description?: string
+  url: string
+  type?: string
+  date?: string
+  categories?: string[]
+}
+const { title, description, url, type, date, categories } = Astro.props
+
+const hasSidebar = true // navigation_sidebar covers /about /membership /events /resources /news
+---
+<Base title={title} description={description}>
+  <section class="documentation">
+    {hasSidebar && (
+      <>
+        <div class="docs-nav-backdrop"></div>
+        <nav class="docs-nav" aria-label="Section navigation">
+          <div class="docs-nav-content">
+            <Sidebar url={url} />
+          </div>
+        </nav>
+      </>
+    )}
+
+    <article>
+      {title && (
+        <header>
+          <h1>{title}</h1>
+        </header>
+      )}
+
+      <div class="body">
+        {type === 'news' && date && (
+          <div class="mb-6">
+            <time datetime={date} class="text-sm text-gray-500 dark:text-gray-400 font-mono">{date}</time>
+            {categories && categories.length > 0 && (
+              <div class="mt-3 flex flex-wrap gap-2">
+                {categories.map((cat) => (
+                  <a href={`/news/category/${cat}/`} class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 hover:bg-primary-200 dark:hover:bg-primary-800/40 transition-colors">
+                    {categoryLabel(cat)}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+        <slot />
+      </div>
+    </article>
+  </section>
+</Base>
