@@ -94,35 +94,27 @@ const extra = [...distUrls].filter((u) => !baseUrls.has(u)).sort()
 const common = [...baseUrls].filter((u) => distUrls.has(u)).sort()
 
 // Known, intentional content deltas (documented in the migration PR).
+// Source-content bugs were fixed on both sides and their entries removed;
+// what remains are asciidoctor.js-vs-Ruby renderer edge cases.
 const ALLOWED_TEXT_DELTAS = new Set([
-  // the Jekyll build ships this page with a visible Liquid bug (raw
-  // {{...}} text); the Astro build resolves the link correctly
-  '/about/technical-committees/tc-calendar/',
-  // source file contains a corrupted Liquid macro; the Jekyll build
-  // garbles/truncates this page, the Astro build renders it in full
+  // the corrupted Liquid macro in this source was repaired (see PR), but
+  // the legacy build's Liquid handling still garbles/truncates the page
+  // (interleaved sentences, dropped chunk); the Astro build renders the
+  // full corrected document with all links
   '/events/calconnect-xl-september-25-29-2017/',
   // malformed asciidoc macro containing "]" — renderers disagree by 2 chars
   '/events/calconnect-xxxvi-april-18-22-2016/',
   // asciidoctor.js renders `--` as an em-dash where the Ruby build kept it
   '/news/2023-01-09-a-tribute-to-dave-thewlis/',
   '/news/2025-07-08-passing-of-dave-thewlis/',
-  // Jekyll build ships these with unresolved Liquid (double-quoted macros
-  // inside link: targets); the Astro build resolves them
-  '/resources/caldav-and-carddav/',
-  '/resources/calws-soap-wsdl-and-schema/',
-  // Ruby renders the excerpt HTML with entity-encoded punctuation, so its
-  // truncate:150 cut lands a few chars earlier; identical content, only the
-  // ellipsis position differs
-  '/',
   // asciidoctor.js decodes %5D in link targets where Ruby kept it literal
   '/resources/abstract-calendaring-api/',
 ])
 
 const ALLOWED_LINK_DELTAS = new Set([
-  // Jekyll build ships these with unresolved Liquid (double-quoted macros
-  // inside link: targets); the Astro build resolves them
-  '/resources/caldav-and-carddav/',
-  '/resources/calws-soap-wsdl-and-schema/',
+  // the legacy build garbles this page (see text allowlist) and loses a
+  // link chunk in the process; the Astro build renders every link
+  '/events/calconnect-xl-september-25-29-2017/',
 ])
 
 const titleMismatches = []
@@ -208,7 +200,7 @@ console.log(`title mismatches: ${titleMismatches.length} (${pct(titleMismatches.
 console.log(`text mismatches:  ${textMismatches.length} (${pct(textMismatches.length, common.length)})`)
 console.log(`teaser cuts:     ${teaserCut.length} (${pct(teaserCut.length, common.length)})`)
 console.log(`ellipsis diffs:   ${ellipsisOnly.length} (${pct(ellipsisOnly.length, common.length)})`)
-console.log(`order-only diffs: ${orderOnly.length} (${pct(orderOnly.length, common.length)})`)
+console.log(`order-only diffs: ${orderOnly.length} (${pct(orderOnly.length, common.length)})${verbose && orderOnly.length ? '  ' + orderOnly.join(' ') : ''}`)
 console.log(`link-graph diffs: ${linkMismatches.length} (${pct(linkMismatches.length, common.length)})`)
 
 if (verbose) {

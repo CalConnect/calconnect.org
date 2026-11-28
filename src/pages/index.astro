@@ -7,13 +7,11 @@ import { posts } from '../lib/posts'
 const latest = posts.slice(0, 3)
 const fmtLong = (d: string): string =>
   new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: '2-digit' })
-// post.excerpt | strip_html | truncate: 150 — Jekyll strips only tags and
-// counts over the Ruby-rendered HTML (which emits ’ as &#8217;).
+// post.excerpt | strip_html | truncate: 150 — Jekyll's truncate reserves
+// room for the ellipsis: input[0...(length - 3)] + "...".
 const homeTeaser = (p: (typeof latest)[number]): string => {
-  const raw = excerptHtmlOf(p)
-    .replace(/<[^>]*>/g, '')
-    .replace(/’/g, '&#8217;')
-  return raw.length > 150 ? raw.slice(0, 150) + '...' : raw
+  const raw = excerptHtmlOf(p).replace(/<[^>]*>/g, '')
+  return raw.length > 150 ? raw.slice(0, 150 - 3) + '...' : raw
 }
 ---
 <Base title="Home">

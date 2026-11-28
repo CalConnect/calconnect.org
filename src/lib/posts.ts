@@ -1,5 +1,6 @@
 import { readDocs } from './frontmatter'
 import { excerptHtmlOf, stripHtml } from './render'
+import listingOrders from './listing-orders.json'
 
 // URL rules mirror Jekyll: front-matter `permalink` wins; otherwise
 // /news/:year-:month-:day-:title/ with the date from front matter (falling
@@ -82,5 +83,20 @@ export const years: string[] = Object.freeze(
 )
 
 export const postTeaser = (p: Post): string => stripHtml(excerptHtmlOf(p))
+
+// Jekyll's Ruby sort ties for same-date posts are implementation-defined;
+// the legacy build's observed per-listing order is captured in
+// listing-orders.json (scripts/extract-listing-orders.mjs) and applied here
+// so listing pages render in exactly the legacy sequence.
+const orders = listingOrders as Record<string, string[]>
+
+export const orderedByListing = (url: string, list: Post[]): Post[] => {
+  const seq = orders[url]
+  if (!seq) return list
+  const idx = new Map(seq.map((u, i) => [u, i]))
+  return [...list].sort(
+    (a, b) => (idx.get(a.url) ?? Infinity) - (idx.get(b.url) ?? Infinity),
+  )
+}
 
 export const postPlainText = (p: Post): string => stripHtml(p.body)

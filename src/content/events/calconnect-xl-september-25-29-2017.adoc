@@ -35,7 +35,7 @@ CalConnect XL, consisting of a CalConnect Test Event and Developers Forum (Inter
 
 The Test Event/Developers Forum will take place all day Monday and Tuesday September 25-26, and Wednesday morning the 27th, ending before lunch. The Conference will open following lunch on Wednesday, the 27th, and will run through Thursday and Friday.
 
-*Test Event and Developers Forum:* Open to both members and non-members as participants or as link:{{'/events/observers' | relative_url }}[observers]; please see link:{{"/events/calconnect-xl-september-25-29-2017#test-schedule/" |Test Event for both basic information about the event and for the schedule and agenda (this will be developed gradually over the summer, so check back periodically).
+*Test Event and Developers Forum:* Open to both members and non-members as participants or as link:{{'/events/observers' | relative_url }}[observers]; please see link:{{"/events/calconnect-xl-september-25-29-2017#test-schedule" | relative_url }}[CalConnect XXXIX Test Event] for both basic information about the event and for the schedule and agenda (this will be developed gradually over the summer, so check back periodically).
 
 _Please Note: You do not need finished or polished code to participate in the IOP testing; in fact as soon as you have something working at all, testing against other participants can help debugging and code development, especially in identifying red herrings and wrong decisions_.
 

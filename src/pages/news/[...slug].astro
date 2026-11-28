@@ -3,7 +3,7 @@
 // (/news/YYYY/), and jekyll-archives category pages (/news/<category>/).
 import DocsLayout from '../../components/DocsLayout.astro'
 import NewsCard from '../../components/NewsCard.astro'
-import { posts, years, postsByDate, postsByCategory } from '../../lib/posts'
+import { posts, years, postsByDate, postsByCategory, orderedByListing } from '../../lib/posts'
 import { renderAdoc, excerptHtmlOf } from '../../lib/render'
 import { categoryLabelWords, newsYears } from '../../lib/data'
 
@@ -28,9 +28,14 @@ const slug = Astro.params.slug
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 // Jekyll's site.posts is newest-first, so the year layout's `reversed`
-// renders oldest-first within the year.
-const yearPosts = props.kind === 'year' ? [...postsByDate(props.year!)].reverse() : []
-const catPosts = props.kind === 'category-archive' ? postsByCategory(props.category!) : []
+// renders oldest-first within the year; exact same-date tie order comes
+// from the legacy build's captured listing order.
+const yearPosts = props.kind === 'year'
+  ? orderedByListing(`/news/${props.year}/`, [...postsByDate(props.year!)].reverse())
+  : []
+const catPosts = props.kind === 'category-archive'
+  ? orderedByListing(`/news/${props.category}/`, postsByCategory(props.category!))
+  : []
 const catRaw = props.category ?? ''
 ---
 {props.kind === 'post' && props.post && (
