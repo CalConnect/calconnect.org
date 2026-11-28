@@ -1,0 +1,140 @@
+---
+// Root layout: port of the theme gem's base.html + head.html.
+import '../styles/global.css'
+import Header from '../components/Header.astro'
+import Footer from '../components/Footer.astro'
+import SearchPalette from '../components/SearchPalette.astro'
+import { SITE } from '../lib/data'
+
+interface Props {
+  title?: string
+  description?: string
+  type?: 'website' | 'article'
+}
+const { title, description, type = 'website' } = Astro.props
+
+const pageTitle = title ?? ''
+const metaDescription = (description ?? SITE.description)
+  .replace(/<[^>]*>/g, '')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .slice(0, 160)
+const canonical = new URL(Astro.url.pathname, Astro.site).href
+---
+<!DOCTYPE html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle ? `${pageTitle} | ` : ''}{SITE.title}</title>
+    <meta name="description" content={metaDescription} />
+
+    <script is:inline>
+      (function () {
+        'use strict';
+        var stored = localStorage.getItem('theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+        if (!stored) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            document.documentElement.classList.toggle('dark', e.matches);
+          });
+        }
+      })();
+    </script>
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" type="image/vnd.microsoft.icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+
+    <!-- Google Fonts - Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Critical CSS to prevent flash of unstyled content -->
+    <style is:inline>
+      html{scroll-behavior:smooth!important}
+      body{font-feature-settings:"kern" 1,"liga" 1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;background-color:#fff!important;color:#1e293b!important;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,sans-serif!important;opacity:1!important}
+      html.dark body{background-color:#0f172a!important;color:#f1f5f9!important}
+      #nav-header{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:50!important;height:64px!important;background-color:#fff!important}
+      html.dark #nav-header{background-color:#0f172a!important}
+      main{padding-top:64px!important}
+    </style>
+
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/atom+xml" title={SITE.shortTitle} href={`${SITE.url}/feed.xml`} />
+    <meta property="og:title" content={pageTitle || SITE.title} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE.shortTitle} />
+    <meta name="twitter:card" content="summary" />
+
+    {import.meta.env.PROD && SITE.googleAnalytics && (
+      <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.googleAnalytics}`}></script>
+    )}
+    {import.meta.env.PROD && SITE.googleAnalytics && (
+      <script is:inline define:vars={{ gaId: SITE.googleAnalytics }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', gaId);
+      </script>
+    )}
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: SITE.title,
+      url: SITE.url,
+      logo: SITE.schemaOrgLogo,
+      description: SITE.description,
+    })} />
+  </head>
+
+  <body class="bg-white dark:bg-gray-950 text-gray-900 dark:text-white">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-indigo-500 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">
+      Skip to main content
+    </a>
+
+    <Header />
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <Footer />
+    <SearchPalette />
+
+    <script>
+      // Theme toggle
+      document.getElementById('theme-toggle')?.addEventListener('click', function () {
+        var dark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', dark ? 'dark' : 'light');
+      })
+
+      // Mobile menu
+      const menuButton = document.getElementById('mobile-menu-btn')
+      const mobileMenu = document.getElementById('mobile-menu')
+      menuButton?.addEventListener('click', function () {
+        const isExpanded = menuButton.getAttribute('aria-expanded') === 'true'
+        menuButton.setAttribute('aria-expanded', String(!isExpanded))
+        mobileMenu?.classList.toggle('hidden')
+      })
+
+      // Sidebar collapsible toggles
+      document.querySelectorAll('.nav-toggle').forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
+          toggle.classList.toggle('open')
+          toggle.nextElementSibling?.classList.toggle('collapsed')
+        })
+      })
+    </script>
+  </body>
+</html>

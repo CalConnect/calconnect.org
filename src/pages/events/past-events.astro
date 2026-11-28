@@ -1,0 +1,110 @@
+---
+// Past Events: port of src/content/event-pages/past-events.html.
+// Jekyll iterated site.events (the events collection only) sorted by date desc.
+import DocsLayout from '../../components/DocsLayout.astro'
+import { allEvents } from '../../lib/collections'
+
+interface EventDoc { id: string; title: string; url: string; frontmatter: Record<string, any> }
+const events: EventDoc[] = allEvents
+  .filter((d) => d.collection === 'events')
+  .map((d) => ({ id: d.id, title: d.title, url: d.url, frontmatter: d.frontmatter }))
+
+const nowSec = Math.floor(Date.now() / 1000)
+const toSec = (d: unknown): number => {
+  const s = typeof d === 'string' ? d : d instanceof Date ? d.toISOString() : ''
+  return Date.parse(s) / 1000 || 0
+}
+const dateOf = (d: unknown): string => {
+  if (d instanceof Date) return d.toISOString().slice(0, 10)
+  return String(d ?? '').slice(0, 10)
+}
+const fmtDate = (d: unknown): string =>
+  new Date(dateOf(d) + 'T00:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: '2-digit' })
+
+const past = events
+  .sort((a, b) => dateOf(b.frontmatter.date).localeCompare(dateOf(a.frontmatter.date)))
+  .filter((e) => toSec(e.frontmatter.date) <= nowSec)
+---
+<DocsLayout title="Past Events" description="Archive of past CalConnect conferences, meetings, and interoperability test events." url="/events/past-events/">
+  <!-- Past Events Grid -->
+  <section class="mb-12">
+    <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center gap-3">
+      <span class="w-10 h-10 rounded-lg bg-gradient-to-br from-gray-400 to-gray-500 flex items-center justify-center">
+        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </span>
+      Event Archive
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {past.map((event) => (
+        <a href={event.url} class="event-card block group overflow-hidden">
+          <!-- Hero Image -->
+          <div class="relative h-48 overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-700 dark:to-gray-800">
+            {event.frontmatter.image ? (
+              <img src={event.frontmatter.image} alt={event.id ? event.id.split('/').pop() + '.adoc' : event.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            ) : (
+              <div class="absolute inset-0 flex items-center justify-center">
+                <svg class="w-16 h-16 text-gray-400 dark:text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              </div>
+            )}
+            <!-- Date Overlay -->
+            <div class="absolute bottom-3 left-3 px-3 py-1.5 rounded-lg bg-black/60 backdrop-blur-sm text-white text-sm font-medium">
+              {fmtDate(event.frontmatter.date)}
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="p-5">
+            <h3 class="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors mb-2">
+              {event.id ? event.id.split('/').pop() + '.adoc' : event.title}
+            </h3>
+            {event.frontmatter.host_info && (
+              <p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2">{event.frontmatter.host_info}</p>
+            )}
+            {event.frontmatter.location && (
+              <div class="flex items-center gap-1 mt-3 text-sm text-gray-500 dark:text-gray-500">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                {event.frontmatter.location}
+              </div>
+            )}
+          </div>
+        </a>
+      ))}
+    </div>
+
+    {past.length === 0 && (
+      <div class="text-center py-12 px-6 rounded-xl bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700">
+        <svg class="w-12 h-12 mx-auto text-gray-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <h3 class="text-lg font-medium text-gray-900 dark:text-white mb-2">No Past Events</h3>
+        <p class="text-gray-600 dark:text-gray-400">Events will appear here after they have taken place.</p>
+      </div>
+    )}
+  </section>
+
+  <!-- Quick Links -->
+  <section class="grid md:grid-cols-2 gap-4">
+    <a href="/events/" class="p-6 rounded-xl bg-gradient-to-br from-primary-500/5 to-accent-400/5 border border-primary-200/30 dark:border-primary-500/20 hover:shadow-lg transition-all group">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-primary-500 to-accent-400 flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400">Upcoming Events</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-400">View upcoming conferences and meetings</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/events/conferences/" class="p-6 rounded-xl bg-gradient-to-br from-accent-400/5 to-primary-500/5 border border-accent-200/30 dark:border-accent-500/20 hover:shadow-lg transition-all group">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-accent-400 to-primary-500 flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-gray-900 dark:text-white group-hover:text-accent-600 dark:group-hover:text-accent-400">Conferences</h3>
+          <p class="text-sm text-gray-600 dark:text-gray-400">Learn about our annual conferences</p>
+        </div>
+      </div>
+    </a>
+  </section>
+</DocsLayout>

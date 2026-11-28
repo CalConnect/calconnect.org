@@ -1,0 +1,22 @@
+---
+// /events/<path>/ for both Jekyll event collections (events + event_pages).
+// The .html listing pages (past-events) are hand-ported separately.
+import DocsLayout from '../../components/DocsLayout.astro'
+import { renderAdoc } from '../../lib/render'
+import { allEvents } from '../../lib/collections'
+
+export async function getStaticPaths() {
+  return allEvents
+    .filter((doc) => doc.id !== 'past-events')
+    .map((doc) => ({
+      params: { slug: doc.url.replace(/^\/events\//, '').replace(/\/$/, '') },
+      props: { doc },
+    }))
+}
+
+const { doc } = Astro.props as { doc: (typeof allEvents)[number] }
+const url = doc.url
+---
+<DocsLayout title={doc.title} description={doc.frontmatter.excerpt} url={url}>
+  <Fragment set:html={renderAdoc(doc.body)} />
+</DocsLayout>

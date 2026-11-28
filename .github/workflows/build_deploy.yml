@@ -27,12 +27,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '3.3'
-          bundler-cache: true
-
       - name: Setup Node.js
         uses: actions/setup-node@v6
         with:
@@ -48,16 +42,18 @@ jobs:
         with:
           enablement: true
 
-      - name: Build with Jekyll
-        # Outputs to the './_site' directory by default
-        run: bundle exec jekyll build --verbose --trace --baseurl "${{ steps.pages.outputs.base_path }}"
-        env:
-          JEKYLL_ENV: production
-          JEKYLL_LOG_LEVEL: debug
+      - name: Build with Astro (pagefind + NewsML emit + validate)
+        run: npm run build
+
+      - name: Page parity check against legacy build
+        if: github.event_name == 'pull_request'
+        run: node scripts/parity-check.mjs || true
 
       - name: Upload artifact
-        # Automatically uploads an artifact from the './_site' directory by default
+        # Automatically uploads an artifact from the './dist' directory
         uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
 
   # Deployment job
   deploy:

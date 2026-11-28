@@ -1,0 +1,21 @@
+---
+// /membership/<path>/ — why-join.html is a hand-ported Liquid listing page.
+import DocsLayout from '../../components/DocsLayout.astro'
+import { renderAdoc } from '../../lib/render'
+import { membership } from '../../lib/collections'
+
+export async function getStaticPaths() {
+  return membership
+    .filter((doc) => doc.id !== 'why-join')
+    .map((doc) => ({
+      params: { slug: doc.url.replace(/^\/membership\//, '').replace(/\/$/, '') },
+      props: { doc },
+    }))
+}
+
+const { doc } = Astro.props as { doc: (typeof membership)[number] }
+const url = doc.url
+---
+<DocsLayout title={doc.title} description={doc.frontmatter.excerpt} url={url}>
+  <Fragment set:html={renderAdoc(doc.body)} />
+</DocsLayout>

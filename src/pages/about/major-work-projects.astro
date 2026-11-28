@@ -1,0 +1,35 @@
+---
+// /about/major-work-projects/ — port of the Liquid-template adoc page
+// (pass-through block iterating the projects/ subcollection).
+import DocsLayout from '../../components/DocsLayout.astro'
+import { about } from '../../lib/collections'
+
+const projects = about
+  .filter((d) => d.id.startsWith('projects/'))
+  .sort((a, b) => a.id.localeCompare(b.id))
+---
+<DocsLayout title="CalConnect Major Work Projects" url="/about/major-work-projects/">
+  <p><em>What we are working on now – major projects underway in CalConnect
+Technical Committees – become a member and help make these things
+happen:</em></p>
+
+  <section id="block-system-main" class="block block-system">
+    <article class="node node-page">
+      <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+        <div class="field-items">
+          <div class="field-item" property="content:encoded">
+            <div id="work-projects">
+              {projects.map((project) => (
+                <a href={project.url}>
+                  <h3>{project.title}</h3>
+                </a>
+              ))}
+            </div>
+            <p>&nbsp;</p>
+          </div>
+        </div>
+      </div>
+      <footer></footer>
+    </article>
+  </section>
+</DocsLayout>
