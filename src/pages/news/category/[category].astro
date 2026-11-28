@@ -3,7 +3,7 @@
 // (news-category layout under the docs layout).
 import DocsLayout from '../../../components/DocsLayout.astro'
 import NewsCard from '../../../components/NewsCard.astro'
-import { postsByCategory } from '../../../lib/posts'
+import { postsByCategory, orderedByListing } from '../../../lib/posts'
 import { categoryLabel } from '../../../lib/data'
 
 export async function getStaticPaths() {
@@ -19,7 +19,7 @@ export async function getStaticPaths() {
 }
 
 const { category, title } = Astro.props as { category: string; title: string }
-const catPosts = postsByCategory(category)
+const catPosts = orderedByListing(`/news/category/${category}/`, postsByCategory(category))
 ---
 <DocsLayout title={title} url={`/news/category/${category}/`} type="news">
   <nav class="mb-6 text-sm" aria-label="Breadcrumb">

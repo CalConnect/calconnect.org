@@ -3,6 +3,7 @@ layout: page
 title: CalWS-SOAP Schema
 type: resources
 ---
+:page-liquid:
 
 This page provides links to the XML schemas and WSDL for the CalWS-SOAP
 service as defined in the specification CD1202 CalWS-SOAP SOAP Web

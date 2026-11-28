@@ -3,6 +3,7 @@ layout: page
 title: Starter List of CalDAV and CardDAV Standards and Specifications
 type: resources
 ---
+:page-liquid:
 
 This page is intended for individuals who wish to develop a CalDAV or CardDAV server but who have little or no previous experience with the specifications. It offers a basic list of (and links to) specifications or parts of specifications with which you need to become familiar. Not all relevant specifications are yet standards; some of the references will be to the current draft of the specification and will be updated when the internet draft becomes an RFC.
 
