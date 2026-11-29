@@ -58,7 +58,7 @@ const toPost = (doc: ReturnType<typeof readDocs>[number]): Post => {
   }
 }
 
-export const posts: Post[] = Object.freeze(
+export const posts: readonly Post[] = Object.freeze(
   docs
     // Jekyll drops `published: false` posts from production builds
     .filter((doc) => doc.frontmatter.published !== false)
@@ -78,7 +78,7 @@ export const postsByCategory = (cat: string): Post[] =>
     .filter((p) => p.categories.includes(cat))
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
 
-export const years: string[] = Object.freeze(
+export const years: readonly string[] = Object.freeze(
   [...new Set(posts.map((p) => p.date.slice(0, 4)))].sort((a, b) => b.localeCompare(a)),
 )
 

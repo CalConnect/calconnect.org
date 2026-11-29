@@ -95,27 +95,14 @@ const common = [...baseUrls].filter((u) => distUrls.has(u)).sort()
 
 // Known, intentional content deltas (documented in the migration PR).
 // Source-content bugs were fixed on both sides and their entries removed;
-// what remains are asciidoctor.js-vs-Ruby renderer edge cases.
+// what remains are asciidoctor.js-vs-Ruby renderer edge cases on quote-block
+// attributions (em-dash before the quoted author).
 const ALLOWED_TEXT_DELTAS = new Set([
-  // the corrupted Liquid macro in this source was repaired (see PR), but
-  // the legacy build's Liquid handling still garbles/truncates the page
-  // (interleaved sentences, dropped chunk); the Astro build renders the
-  // full corrected document with all links
-  '/events/calconnect-xl-september-25-29-2017/',
-  // malformed asciidoc macro containing "]" — renderers disagree by 2 chars
-  '/events/calconnect-xxxvi-april-18-22-2016/',
-  // asciidoctor.js renders `--` as an em-dash where the Ruby build kept it
   '/news/2023-01-09-a-tribute-to-dave-thewlis/',
   '/news/2025-07-08-passing-of-dave-thewlis/',
-  // asciidoctor.js decodes %5D in link targets where Ruby kept it literal
-  '/resources/abstract-calendaring-api/',
 ])
 
-const ALLOWED_LINK_DELTAS = new Set([
-  // the legacy build garbles this page (see text allowlist) and loses a
-  // link chunk in the process; the Astro build renders every link
-  '/events/calconnect-xl-september-25-29-2017/',
-])
+const ALLOWED_LINK_DELTAS = new Set([])
 
 const titleMismatches = []
 const textMismatches = []

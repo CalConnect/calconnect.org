@@ -7,7 +7,8 @@
     "build": "astro build && node scripts/fix-redirect-stubs.mjs && node scripts/newsml-emit.mjs && pagefind --site dist",
     "preview": "astro preview",
     "newsml:emit": "node scripts/newsml-emit.mjs",
-    "newsml:validate": "node scripts/newsml-validate.mjs"
+    "newsml:validate": "node scripts/newsml-validate.mjs",
+    "check": "astro check"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
@@ -22,6 +23,8 @@
     "yaml": "^2.8.0"
   },
   "devDependencies": {
-    "pagefind": "^1.4.0"
+    "pagefind": "^1.4.0",
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.6.0"
   }
 }

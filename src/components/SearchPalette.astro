@@ -48,6 +48,8 @@
   let pagefind: Pagefind | null = null
   const loadPagefind = async (): Promise<Pagefind | null> => {
     try {
+      // served from dist/pagefind by the pagefind build step
+      // @ts-expect-error runtime-resolved virtual module
       pagefind ??= (await import(/* @vite-ignore */ '/pagefind/pagefind.js')) as Pagefind
       return pagefind
     } catch {

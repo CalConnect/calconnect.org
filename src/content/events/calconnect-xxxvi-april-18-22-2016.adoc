@@ -65,7 +65,7 @@ Dress at all CalConnect events is casual to business casual.
 
 === Optional Tours following the CalConnect event
 
-For information about the two optional tours on Saturday after the close of the CalConnect event please see link:{{"/misc/calconnect-xxxvi-optional-tours-saturday-23-april-2016/" | relative_url}}[link:{{"/misc/calconnect-xxxvi-optional-tours-saturday...]./" | relative_url}}[]
+For information about the two optional tours on Saturday after the close of the CalConnect event please see link:{{"/misc/calconnect-xxxvi-optional-tours-saturday-23-april-2016/" | relative_url}}[Optional Tours on Saturday 23 April 2016]
 
 === CalConnect XXXVI Sponsors
 
