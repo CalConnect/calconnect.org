@@ -1,0 +1,142 @@
+---
+// Site-wide search palette (Ctrl-K / header button), backed by the Pagefind
+// index built into /pagefind after `astro build`.
+---
+<dialog id="search-palette" class="sp-dialog" data-pagefind-ignore="all" aria-label="Search calconnect.org">
+  <div class="sp-panel">
+    <div class="flex items-center gap-3 border-b border-gray-200 dark:border-white/10 px-4">
+      <svg class="h-5 w-5 shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-4.3-4.3"/></svg>
+      <input id="sp-input" class="sp-input h-14 w-full bg-transparent outline-none text-gray-900 dark:text-white placeholder-gray-400" type="text" placeholder="Search calconnect.org…" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="true" aria-controls="sp-results" aria-autocomplete="list" />
+      <kbd class="kbd shrink-0 text-xs text-gray-400 border border-gray-300 dark:border-white/10 rounded px-1.5 py-0.5">esc</kbd>
+    </div>
+    <div id="sp-results" role="listbox" aria-label="Search results" aria-live="polite" class="max-h-[55vh] overflow-y-auto p-2"></div>
+    <div class="flex items-center justify-between border-t border-gray-200 dark:border-white/10 px-4 py-2 text-[11px] text-gray-500 dark:text-gray-400">
+      <span>↑ ↓ navigate &nbsp; ↵ open</span>
+      <span>Search by Pagefind</span>
+    </div>
+  </div>
+</dialog>
+
+<style>
+  .sp-dialog {
+    max-width: 640px;
+    width: calc(100vw - 2rem);
+    margin: 10vh auto auto;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    color: inherit;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  }
+  .dark .sp-dialog { border-color: rgba(255, 255, 255, 0.1); background: #0f172a; }
+  .sp-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+  .sp-row { display: block; padding: 0.625rem 0.75rem; border-radius: 0.5rem; text-decoration: none; }
+  .sp-row:hover, .sp-row[aria-selected="true"] { background: #f1f5f9; }
+  .dark .sp-row:hover, .dark .sp-row[aria-selected="true"] { background: #1e293b; }
+  .sp-meta { display: block; font-size: 0.75rem; color: #64748b; margin-top: 0.125rem; }
+</style>
+
+<script>
+  type Pagefind = {
+    search: (q: string) => Promise<{
+      results: { data: () => Promise<{ url: string; meta: { title?: string }; excerpt?: string }> }[]
+    }>
+  }
+  type SearchHit = { title: string; url: string; section: string }
+
+  let pagefind: Pagefind | null = null
+  const loadPagefind = async (): Promise<Pagefind | null> => {
+    try {
+      // served from dist/pagefind by the pagefind build step
+      // @ts-expect-error runtime-resolved virtual module
+      pagefind ??= (await import(/* @vite-ignore */ '/pagefind/pagefind.js')) as Pagefind
+      return pagefind
+    } catch {
+      return null
+    }
+  }
+
+  const dlg = () => document.getElementById('search-palette') as HTMLDialogElement
+  const input = () => document.getElementById('sp-input') as HTMLInputElement
+  const list = () => document.getElementById('sp-results') as HTMLElement
+  let active = -1
+  let hits: SearchHit[] = []
+
+  const render = (found: SearchHit[], note?: string) => {
+    hits = found
+    active = -1
+    const container = list()
+    container.replaceChildren()
+    if (note) {
+      const p = document.createElement('p')
+      p.className = 'px-3 py-8 text-center text-sm text-gray-500 dark:text-gray-400'
+      p.textContent = note
+      container.append(p)
+      return
+    }
+    found.forEach((hit, i) => {
+      const a = document.createElement('a')
+      a.href = hit.url
+      a.className = 'sp-row'
+      const title = document.createElement('span')
+      title.className = 'block truncate font-medium text-gray-900 dark:text-white'
+      title.textContent = hit.title
+      const meta = document.createElement('span')
+      meta.className = 'sp-meta'
+      meta.textContent = hit.section
+      a.append(title, meta)
+      container.append(a)
+    })
+  }
+
+  const setActive = (i: number) => {
+    const rows = [...list().querySelectorAll<HTMLAnchorElement>('a.sp-row')]
+    rows.forEach((r) => r.removeAttribute('aria-selected'))
+    active = i
+    if (rows[active]) {
+      rows[active].setAttribute('aria-selected', 'true')
+      rows[active].scrollIntoView({ block: 'nearest' })
+    }
+  }
+
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const doSearch = () => {
+    clearTimeout(timer)
+    timer = setTimeout(async () => {
+      const q = input().value.trim()
+      if (q.length < 2) return render([], 'Type to search…')
+      const pf = await loadPagefind()
+      if (!pf) return render([], 'Search index not available — run a production build.')
+      const res = await pf.search(q)
+      const data = await Promise.all(res.results.slice(0, 12).map((r) => r.data()))
+      render(data.map((d) => ({
+        title: d.meta?.title ?? d.url,
+        url: d.url,
+        section: (d.excerpt ?? '').replace(/<[^>]*>/g, '').slice(0, 120),
+      })))
+    }, 140)
+  }
+
+  const openPalette = () => {
+    dlg().showModal()
+    input().focus()
+  }
+
+  document.getElementById('search-toggle')?.addEventListener('click', openPalette)
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault()
+      dlg().open ? dlg().close() : openPalette()
+    }
+  })
+  input()?.addEventListener('input', doSearch)
+  input()?.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); setActive(Math.min(active + 1, hits.length - 1)) }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(Math.max(active - 1, 0)) }
+    else if (e.key === 'Enter' && hits[active]) { location.href = hits[active].url }
+  })
+  dlg()?.addEventListener('click', (e) => {
+    if (e.target === dlg()) dlg().close()
+  })
+</script>

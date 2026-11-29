@@ -21,3 +21,8 @@ CLAUDE.md
 TODO.*.md
 _site
 
+
+# Astro
+dist/
+.astro/
+.render-cache/

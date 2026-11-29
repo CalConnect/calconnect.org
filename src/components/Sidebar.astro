@@ -1,0 +1,22 @@
+---
+// Data-driven sidebar navigation, ported from the theme gem's
+// sidebar-nav.html. The current page's URL is matched against each
+// section's `match`/`match_list` (substring, Jekyll parity).
+import { navigationSidebar } from '../lib/data'
+import SidebarItem from './SidebarItem.astro'
+
+interface Props { url: string }
+const { url } = Astro.props
+
+const section = navigationSidebar.sections.find((s) =>
+  s.match_list ? s.match_list.some((m) => url.includes(m)) : url.includes(s.match ?? ' '),
+)
+---
+{section && (
+  <div class="nav-section">
+    <div class="nav-section-title">{section.title}</div>
+    <ul class="nav-items">
+      {section.items.map((item) => <SidebarItem item={item} url={url} />)}
+    </ul>
+  </div>
+)}

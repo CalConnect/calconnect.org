@@ -1,0 +1,148 @@
+---
+// News routes: posts (/news/YYYY-MM-DD-slug/), year archives
+// (/news/YYYY/), and jekyll-archives category pages (/news/<category>/).
+import DocsLayout from '../../components/DocsLayout.astro'
+import NewsCard from '../../components/NewsCard.astro'
+import { posts, years, postsByDate, postsByCategory, orderedByListing, postTeaser } from '../../lib/posts'
+import { renderAdoc, excerptHtmlOf } from '../../lib/render'
+import { categoryLabelWords, newsYears } from '../../lib/data'
+
+export async function getStaticPaths() {
+  const paths: { params: { slug: string }; props: Record<string, unknown> }[] = []
+  for (const post of posts) paths.push({ params: { slug: post.slug }, props: { kind: 'post', post } })
+  for (const year of years) paths.push({ params: { slug: year }, props: { kind: 'year', year } })
+  for (const cat of [...new Set(posts.flatMap((p) => p.categories))]) {
+    paths.push({ params: { slug: cat }, props: { kind: 'category-archive', category: cat } })
+  }
+  return paths
+}
+
+const props = Astro.props as {
+  kind: 'post' | 'year' | 'category-archive'
+  post?: (typeof posts)[number]
+  year?: string
+  category?: string
+}
+const slug = Astro.params.slug
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+// Jekyll's site.posts is newest-first, so the year layout's `reversed`
+// renders oldest-first within the year; exact same-date tie order comes
+// from the legacy build's captured listing order.
+const yearPosts = props.kind === 'year'
+  ? orderedByListing(`/news/${props.year}/`, [...postsByDate(props.year!)].reverse())
+  : []
+const catPosts = props.kind === 'category-archive'
+  ? orderedByListing(`/news/${props.category}/`, postsByCategory(props.category!))
+  : []
+const catRaw = props.category ?? ''
+---
+{props.kind === 'post' && props.post && (
+  <DocsLayout title={props.post.title} description={postTeaser(props.post)} url={`/news/${slug}/`} type="news" date={props.post.date} categories={props.post.categories}>
+    <Fragment set:html={renderAdoc(props.post.body)} />
+  </DocsLayout>
+)}
+
+{props.kind === 'year' && props.year && (
+  <DocsLayout title={`News Archive ${props.year}`} url={`/news/${slug}/`} type="news">
+    <nav class="mb-6 text-sm" aria-label="Breadcrumb">
+      <ol class="flex items-center flex-wrap gap-2 list-none">
+        <li><a href="/" class="text-gray-500 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Home</a></li>
+        <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg>
+          <a href="/news/" class="text-gray-500 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">News</a>
+        </li>
+        <li class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg>
+          <span class="text-gray-900 dark:text-white font-medium">{props.year}</span>
+        </li>
+      </ol>
+    </nav>
+
+    <div class="lg:hidden mb-6">
+      <details class="group">
+        <summary class="flex items-center justify-between w-full px-4 py-3 bg-gray-50 dark:bg-gray-800/50 rounded-lg cursor-pointer list-none hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+          <span class="font-medium text-gray-900 dark:text-white">Year Navigation</span>
+          <svg class="w-5 h-5 text-gray-500 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <div class="mt-2 p-4 bg-gray-50 dark:bg-gray-800/50 rounded-lg">
+          <nav class="space-y-1">
+            <a href="/news/" class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">All News</a>
+            {newsYears.map((y) => (
+              <a href={`/news/${y}/`} class="block px-3 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">{y}</a>
+            ))}
+          </nav>
+        </div>
+      </details>
+    </div>
+
+    <div class="prose-content">
+      <h1 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">News from {props.year}</h1>
+
+      <div class="mb-6 flex flex-wrap gap-2">
+        <span class="text-sm text-gray-500 dark:text-gray-400">Filter by category:</span>
+        {['announcements', 'the-world-of-calendaring', 'general-information', 'press-releases', 'current-events'].map((cat) => (
+          <a href={`/news/category/${cat}/`} class="text-sm px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-primary-100 dark:hover:bg-primary-900/30 hover:text-primary-700 dark:hover:text-primary-300 transition-colors">{{ 'announcements': 'Announcements', 'the-world-of-calendaring': 'The World of Calendaring', 'general-information': 'General Information', 'press-releases': 'Press Releases', 'current-events': 'Current Events' }[cat]}</a>
+        ))}
+      </div>
+
+      <div class="space-y-4">
+        {yearPosts.map((post) => <NewsCard post={post} />)}
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-700">
+        <a href="/news/" class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 transition-colors">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          Back to all news
+        </a>
+      </div>
+    </div>
+  </DocsLayout>
+)}
+
+{props.kind === 'category-archive' && (
+  <DocsLayout title={catRaw} url={`/news/${slug}/`} type="news">
+    <h2>
+      {categoryLabelWords(catRaw)}
+    </h2>
+
+    {catPosts.map((post) => {
+      const excerptHtml = excerptHtmlOf(post)
+      const d = `${post.date.slice(8, 10)} ${MONTHS[Number(post.date.slice(5, 7)) - 1]} ${post.date.slice(0, 4)}`
+      return (
+        <div class="views-row">
+          <article class="node node-article node-promoted node-teaser" about={post.url} typeof="sioc:Item foaf:Document">
+            <header>
+              <h2><a href={post.url}>{post.title}</a></h2>
+              <span {...({ property: "dc:title", content: post.title, class: "rdf-meta element-hidden" } as Record<string, string>)}></span>
+              <span {...({ property: "sioc:num_replies", content: "0", datatype: "xsd:integer", class: "rdf-meta element-hidden" } as Record<string, string>)}></span>
+              <span class="submitted">Posted {d}</span>
+            </header>
+            <div class="field field-name-body field-type-text-with-summary field-label-hidden">
+              <div class="field-items">
+                <div class="field-item even" property="content:encoded">
+                  <p><Fragment set:html={excerptHtml} /></p>
+                </div>
+              </div>
+            </div>
+            <footer>
+              <ul class="links list-inline">
+                <li class="node-readmore first last">
+                  <a href={post.url} rel="tag" title={post.title}>Read more</a>
+                </li>
+              </ul>
+            </footer>
+          </article>
+        </div>
+      )
+    })}
+
+    {catPosts.length === 0 && (
+      <div class="text-center py-12">
+        <p class="text-gray-500 dark:text-gray-400">No posts found in this category.</p>
+        <a href="/news/" class="text-primary-600 dark:text-primary-400 hover:underline mt-2 inline-block">View all news</a>
+      </div>
+    )}
+  </DocsLayout>
+)}

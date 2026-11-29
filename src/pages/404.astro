@@ -1,0 +1,8 @@
+---
+// 404: port of the repo-root 404.adoc (Jekyll page layout, no title header).
+import DocsLayout from '../components/DocsLayout.astro'
+import { renderAdoc } from '../lib/render'
+---
+<DocsLayout url="/404/">
+  <Fragment set:html={renderAdoc('== Page not found\n\nThe requested page could not be found.')} />
+</DocsLayout>

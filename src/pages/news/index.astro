@@ -1,0 +1,62 @@
+---
+// News landing: port of src/content/pages/news.html (Vue search island,
+// category filter, latest 10 cards, sidebar).
+import DocsLayout from '../../components/DocsLayout.astro'
+import NewsCard from '../../components/NewsCard.astro'
+import NewsSearch, { type SearchPost } from '../../components/NewsSearch.vue'
+import { posts, postTeaser } from '../../lib/posts'
+
+
+const filterCats = ['announcements', 'the-world-of-calendaring', 'general-information', 'press-releases', 'current-events']
+const latest = posts.slice(0, 10)
+const searchData: SearchPost[] = posts.map((p) => ({
+  title: p.title,
+  url: p.url,
+  date: p.date,
+  excerpt: postTeaser(p).split(' ').slice(0, 30).join(' '),
+  categories: p.categories,
+}))
+---
+<DocsLayout title="News & Highlights" description="Latest news, updates, and announcements from CalConnect and the calendaring community." url="/news/" type="news">
+  <nav class="mb-6 text-sm" aria-label="Breadcrumb">
+    <ol class="flex items-center flex-wrap gap-2 list-none">
+      <li>
+        <a href="/" class="text-gray-500 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Home</a>
+      </li>
+      <li class="flex items-center gap-2">
+        <svg class="w-4 h-4 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg>
+        <span class="text-gray-900 dark:text-white font-medium">News &amp; Highlights</span>
+      </li>
+    </ol>
+  </nav>
+
+  <div class="prose-content">
+    <p class="text-lg text-gray-600 dark:text-gray-400 mb-6">
+      News and announcements from CalConnect and the calendaring community.
+    </p>
+
+    <NewsSearch postsData={searchData} client:visible />
+
+    <div class="mb-8">
+      <h2 class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3">Filter by Category</h2>
+      <div class="flex flex-wrap gap-2">
+        {filterCats.map((cat) => (
+          <a href={`/news/category/${cat}/`} class="px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-primary-100 dark:hover:bg-primary-900/30 hover:text-primary-700 dark:hover:text-primary-300 transition-colors text-sm">{{ 'announcements': 'Announcements', 'the-world-of-calendaring': 'The World of Calendaring', 'general-information': 'General Information', 'press-releases': 'Press Releases', 'current-events': 'Current Events' }[cat]}</a>
+        ))}
+      </div>
+    </div>
+
+    <section>
+      <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-500 to-accent-400 flex items-center justify-center text-white text-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>
+        </span>
+        Latest News
+      </h2>
+
+      <div class="space-y-4" id="news-list">
+        {latest.map((post) => <NewsCard post={post} />)}
+      </div>
+    </section>
+  </div>
+</DocsLayout>
