@@ -3,7 +3,7 @@
 // (/news/YYYY/), and jekyll-archives category pages (/news/<category>/).
 import DocsLayout from '../../components/DocsLayout.astro'
 import NewsCard from '../../components/NewsCard.astro'
-import { posts, years, postsByDate, postsByCategory, orderedByListing } from '../../lib/posts'
+import { posts, years, postsByDate, postsByCategory, orderedByListing, postTeaser } from '../../lib/posts'
 import { renderAdoc, excerptHtmlOf } from '../../lib/render'
 import { categoryLabelWords, newsYears } from '../../lib/data'
 
@@ -39,7 +39,7 @@ const catPosts = props.kind === 'category-archive'
 const catRaw = props.category ?? ''
 ---
 {props.kind === 'post' && props.post && (
-  <DocsLayout title={props.post.title} url={`/news/${slug}/`} type="news" date={props.post.date} categories={props.post.categories}>
+  <DocsLayout title={props.post.title} description={postTeaser(props.post)} url={`/news/${slug}/`} type="news" date={props.post.date} categories={props.post.categories}>
     <Fragment set:html={renderAdoc(props.post.body)} />
   </DocsLayout>
 )}

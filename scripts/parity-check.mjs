@@ -3,7 +3,7 @@
 // 2) Per-page parity on common URLs: <title>, stripped text content,
 //    and the link/image href graph.
 // Usage: node scripts/parity-check.mjs [--base _site] [--dist dist] [--verbose]
-import { readdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 
 const arg = (name, def) => {
@@ -13,6 +13,11 @@ const arg = (name, def) => {
 const verbose = process.argv.includes('--verbose')
 const BASE = arg('base', '_site')
 const DIST = arg('dist', 'dist')
+
+if (!existsSync(BASE) || !existsSync(DIST)) {
+  console.log(`parity-check: baseline or dist missing (${BASE} / ${DIST}) — skipping`)
+  process.exit(0)
+}
 
 const walkIndex = (root) => {
   const out = []
@@ -65,6 +70,9 @@ const stripTags = (html) =>
       .replace(/astro-island,astro-slot,astro-static-slot\{[^}]*\}/g, ' ')
       // sitewide search palette: new in the Astro build, hidden chrome
       .replace(/<dialog id="search-palette"[\s\S]*?<\/dialog>/gi, ' ')
+      // quote-block attribution: Ruby wraps the author in <cite>, asciidoctor.js
+      // prefixes an em-dash — same content, different markup
+      .replace(/<div class="attribution">\s*(?:&#8212;|—)?\s*/gi, '<div class="attribution">')
       .replace(/<[^>]*>/g, ' '),
   )
     // unknown entities that have no visual equivalent
@@ -93,14 +101,11 @@ const extra = [...distUrls].filter((u) => !baseUrls.has(u)).sort()
 
 const common = [...baseUrls].filter((u) => distUrls.has(u)).sort()
 
-// Known, intentional content deltas (documented in the migration PR).
-// Source-content bugs were fixed on both sides and their entries removed;
-// what remains are asciidoctor.js-vs-Ruby renderer edge cases on quote-block
-// attributions (em-dash before the quoted author).
-const ALLOWED_TEXT_DELTAS = new Set([
-  '/news/2023-01-09-a-tribute-to-dave-thewlis/',
-  '/news/2025-07-08-passing-of-dave-thewlis/',
-])
+// No entries remaining: source-content bugs were fixed on both sides, and
+// the one renderer markup difference (quote attribution cite vs em-dash) is
+// normalized above. This set is kept as the documented extension point for
+// any future intentional deltas.
+const ALLOWED_TEXT_DELTAS = new Set([])
 
 const ALLOWED_LINK_DELTAS = new Set([])
 

@@ -14,11 +14,10 @@ interface Props {
 const { title, description, type = 'website' } = Astro.props
 
 const pageTitle = title ?? ''
-const metaDescription = (description ?? SITE.description)
-  .replace(/<[^>]*>/g, '')
-  .replace(/\s+/g, ' ')
-  .trim()
-  .slice(0, 160)
+// page.excerpt | strip_html | normalize_whitespace | truncate: 160 (Jekyll
+// reserves room for the ellipsis)
+const raw = (description ?? SITE.description).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
+const metaDescription = raw.length > 160 ? raw.slice(0, 160 - 3) + '...' : raw
 const canonical = new URL(Astro.url.pathname, Astro.site).href
 ---
 <!DOCTYPE html>
