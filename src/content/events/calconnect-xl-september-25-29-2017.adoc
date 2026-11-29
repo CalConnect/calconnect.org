@@ -50,7 +50,7 @@ In general most CalConnect participants will not require a Visa to visit Germany
 [[registration]]
 == Registration Information
 
-Registration is now open for CalConnect XL; please see link:{{"/events/event-registration-payment/" | to register for the developers forum/test event and/or the conference. Note that you must register separately for the forum/test event and for the conference, however you may request a single invoice and payment.
+Registration is now open for CalConnect XL; please see link:{{"/events/event-registration-payment/" | relative_url }}[CalConnect XL registration] to register for the developers forum/test event and/or the conference. Note that you must register separately for the forum/test event and for the conference, however you may request a single invoice and payment.
 
 [[location]]
 == Location
@@ -104,7 +104,7 @@ https://formular-server.de/Koeln_FS/findform?shortname=21-F32_KFAAbBeschEng&form
 
 A form-enabled PDF of this document may be found at
 
-link:{{"/sites/default/files/media/ENG%20Kulturfo%CC%88rderabgabe%20copy.pdf/" |ENG KulturfoÌrderabgabe copy.pdf
+link:{{"/sites/default/files/media/ENG%20Kulturf%C3%B6rderabgabe%20copy.pdf" | relative_url }}[ENG Kulturförderabgabe copy.pdf]
 
 For more infomation on this please see http://www.stadt-koeln.de/politik-und-verwaltung/finanzen/kulturfoerderabgabe and
 http://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/tax-promotion-and-advancement-culture-frequently-asked-questions#ziel_0_55[]

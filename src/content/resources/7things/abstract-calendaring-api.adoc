@@ -135,4 +135,4 @@ their product.
 
 == Want to be actively involved?
 
-Become a CalConnect member: link:{{'/membership' | relative_url }}[link:{{"/membership]/" | relative_url}}[]
+Become a CalConnect member: link:{{'/membership' | relative_url }}[CalConnect membership]

@@ -115,8 +115,8 @@ const catRaw = props.category ?? ''
           <article class="node node-article node-promoted node-teaser" about={post.url} typeof="sioc:Item foaf:Document">
             <header>
               <h2><a href={post.url}>{post.title}</a></h2>
-              <span property="dc:title" content={post.title} class="rdf-meta element-hidden"></span>
-              <span property="sioc:num_replies" content="0" datatype="xsd:integer" class="rdf-meta element-hidden"></span>
+              <span {...({ property: "dc:title", content: post.title, class: "rdf-meta element-hidden" } as Record<string, string>)}></span>
+              <span {...({ property: "sioc:num_replies", content: "0", datatype: "xsd:integer", class: "rdf-meta element-hidden" } as Record<string, string>)}></span>
               <span class="submitted">Posted {d}</span>
             </header>
             <div class="field field-name-body field-type-text-with-summary field-label-hidden">

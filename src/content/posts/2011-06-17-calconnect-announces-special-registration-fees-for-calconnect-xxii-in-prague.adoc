@@ -15,6 +15,6 @@ CalConnect has announced special reduced registration fees for some participants
 * Non-members may register one person for the Interoperability Test Event, the Roundtable members meeting (as an observer), or both, for a single fee of $350.
 * Members who are not calendaring vendors may register one person for the Interoperability Test Event for $350.
 
-For more information please see link:{{'/calconnect22' | relative_url}}[CalConnect XXII] or contact CalConnect via or website by e-mail at mailto:contact@calconnect.org' | relative_url}}[contact@calconnect.org].
+For more information please see link:{{'/calconnect22' | relative_url}}[CalConnect XXII] or contact CalConnect via our website by e-mail at link:{{'mailto:contact@calconnect.org' | relative_url}}[contact@calconnect.org].
 
 
