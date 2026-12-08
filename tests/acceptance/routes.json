@@ -1,0 +1,2685 @@
+{
+  "routeCount": 536,
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The Calendaring & Scheduling Consortium Welcome to CalConnect We are a non-profi"
+    },
+    {
+      "path": "/about/",
+      "title": "About | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "About You don’t need to be a member of CalConnect to implement a standard. You n"
+    },
+    {
+      "path": "/about/board-directors/",
+      "title": "The CalConnect Board of Directors | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The CalConnect Board of Directors As of November 2022 At this time, CalConnect h"
+    },
+    {
+      "path": "/about/definitions/",
+      "title": "Definitions of CalConnect Terms | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Definitions of CalConnect Terms This is a short list of definitions of terms use"
+    },
+    {
+      "path": "/about/goals/",
+      "title": "Goals | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Goals CalConnect conducts a variety of activities and offerings in support of ou"
+    },
+    {
+      "path": "/about/history/",
+      "title": "History | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "History An Anecdotal History of CalConnect: CalConnect 10th Annivesary (PDF) Dav"
+    },
+    {
+      "path": "/about/liaisons-and-relationships/",
+      "title": "Liaisons and Relationships | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Liaisons and Relationships As of June 2021 CalConnect establishes and maintains "
+    },
+    {
+      "path": "/about/major-work-projects/",
+      "title": "CalConnect Major Work Projects | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Major Work Projects What we are working on now – major projects under"
+    },
+    {
+      "path": "/about/major-work-projects/abstract-calendaring-api/",
+      "title": "Abstract Calendaring API | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Abstract Calendaring API We need a full \"CRUD\" (Create/Read/Update/Delete) Abstr"
+    },
+    {
+      "path": "/about/major-work-projects/autodiscovery/",
+      "title": "Autodiscovery | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Autodiscovery \"One-stop setup for devices and new service providers for calendar"
+    },
+    {
+      "path": "/about/major-work-projects/caldav-alarms/",
+      "title": "CalDAV Alarms | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalDAV Alarms \"Extend alarm support to allow for cross-device dismissal, proximi"
+    },
+    {
+      "path": "/about/major-work-projects/caldav-attachments/",
+      "title": "CalDAV Attachments | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalDAV Attachments \"Extend the calendaring server to manage attachments\" This Ca"
+    },
+    {
+      "path": "/about/major-work-projects/calendars-and-contacts-sharing/",
+      "title": "Calendars and Contacts Sharing | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendars and Contacts Sharing \"Sharing calendars and contacts between users, on"
+    },
+    {
+      "path": "/about/major-work-projects/calws-rest-and-calws-soap/",
+      "title": "CalWS-REST and CalWS-SOAP | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalWS-REST and CalWS-SOAP \"We need to (finally) provide platform and system-inde"
+    },
+    {
+      "path": "/about/major-work-projects/consensus-scheduling/",
+      "title": "Consensus Scheduling (VPOLL) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Consensus Scheduling (VPOLL) \"TimeTrade, Doodle, WhenisGood do it, it should be "
+    },
+    {
+      "path": "/about/major-work-projects/developers-guides/",
+      "title": "Developer's Guides | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Developer's Guides Create a \"cookbook\" guide and other supporting materials for "
+    },
+    {
+      "path": "/about/major-work-projects/event-publishing-extensions/",
+      "title": "Event Publishing Extensions | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Event Publishing Extensions \"Calendaring standards need to support the rich envi"
+    },
+    {
+      "path": "/about/major-work-projects/ischedule/",
+      "title": "iSCHEDULE | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "iSCHEDULE \"We need server to server scheduling between dissimilar systems - we h"
+    },
+    {
+      "path": "/about/major-work-projects/non-gregorian-calendars/",
+      "title": "Non-Gregorian Calendars | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Non-Gregorian Calendars \"Establish a way for recurrences to work with non-Gregor"
+    },
+    {
+      "path": "/about/major-work-projects/oasis-ws-calendar/",
+      "title": "OASIS WS-Calendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "OASIS WS-Calendar \"Working with OASIS to develop their new WS-Calendar standard "
+    },
+    {
+      "path": "/about/major-work-projects/push-for-caldav/",
+      "title": "PUSH for CalDAV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "PUSH for CalDAV \"Extend CalDAV and CardDAV with standardized support for PUSH no"
+    },
+    {
+      "path": "/about/major-work-projects/tasks/",
+      "title": "Tasks (VTODOs) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Tasks (VTODOs) \"Extend the functionality of VTODOs to support needs such as proj"
+    },
+    {
+      "path": "/about/major-work-projects/timezone-service-and-registry/",
+      "title": "Timezone service and registry | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Timezone service and registry \"Full timezone support via dynamic server calls ra"
+    },
+    {
+      "path": "/about/major-work-projects/vavailability/",
+      "title": "VAVAILABILITY | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "VAVAILABILITY \"New iCalendar component to describe availability, to 'condition' "
+    },
+    {
+      "path": "/about/major-work-projects/vcard-resources/",
+      "title": "vCard Resources | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "vCard Resources \"Define the vCard representation of calendaring resources to eas"
+    },
+    {
+      "path": "/about/media-resources/",
+      "title": "Media Resources | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Media Resources The CalConnect Logo Permission is granted to CalConnect Members "
+    },
+    {
+      "path": "/about/policies/",
+      "title": "Policies and Related Materials | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Policies and Related Materials Articles of incorporation Details: Articles of In"
+    },
+    {
+      "path": "/about/policies/copyright-and-licensing/",
+      "title": "Copyright and Licensing for Published Material | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Copyright and Licensing for Published Material As of Feb 2025 CalConnect℠ is a s"
+    },
+    {
+      "path": "/about/policies/intellectual-property-rights-policy/",
+      "title": "Intellectual Property Rights Policy | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Intellectual Property Rights Policy As of Feb 2025 1. Introduction CalConnect pr"
+    },
+    {
+      "path": "/about/policies/policies-and-procedures/",
+      "title": "Policies and Procedures | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Policies and Procedures The following Policies and Recommendations have been ado"
+    },
+    {
+      "path": "/about/structure/",
+      "title": "Structure of CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Structure of CalConnect Organization Structure General CalConnect is incorporate"
+    },
+    {
+      "path": "/about/technical-committees/",
+      "title": "Technical Committees and Provisional Committees | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Technical Committees and Provisional Committees Last Updated October 2020 Genera"
+    },
+    {
+      "path": "/about/technical-committees/closed-tcs/",
+      "title": "Closed technical committees | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Closed technical committees As of October 2015 Technical Committees are the tech"
+    },
+    {
+      "path": "/about/technical-committees/tc-api/",
+      "title": "CalConnect API Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect API Technical Committee Background Although a number of calendaring s"
+    },
+    {
+      "path": "/about/technical-committees/tc-autodiscovery/",
+      "title": "CalConnect AUTODISCOVERY Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect AUTODISCOVERY Technical Committee Background There are currently vari"
+    },
+    {
+      "path": "/about/technical-committees/tc-calendar/",
+      "title": "CalConnect CALENDAR Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect CALENDAR Technical Committee Background During its existence CalConne"
+    },
+    {
+      "path": "/about/technical-committees/tc-calspam/",
+      "title": "CalConnect CALSPAM Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect CALSPAM Technical Committee CalConnect project to provide documentati"
+    },
+    {
+      "path": "/about/technical-committees/tc-client/",
+      "title": "CalConnect CLIENT Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect CLIENT Technical Committee Background Even though CalConnect’s core m"
+    },
+    {
+      "path": "/about/technical-committees/tc-datetime/",
+      "title": "CalConnect DATETIME Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect DATETIME Technical Committee Background Since its inception CalConnec"
+    },
+    {
+      "path": "/about/technical-committees/tc-devguide/",
+      "title": "CalConnect DEVGUIDE Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect DEVGUIDE Technical Committee CalConnect project to provide documentat"
+    },
+    {
+      "path": "/about/technical-committees/tc-localization/",
+      "title": "CalConnect LOCALIZATION Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect LOCALIZATION Technical Committee Background Having text presented in "
+    },
+    {
+      "path": "/about/technical-committees/tc-publish/",
+      "title": "CalConnect PUBLISH Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect PUBLISH Technical Committee Background In its early days Calconnect d"
+    },
+    {
+      "path": "/about/technical-committees/tc-push/",
+      "title": "CalConnect PUSH Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect PUSH Technical Committee Background To keep client data in sync, CalD"
+    },
+    {
+      "path": "/about/technical-committees/tc-sharing/",
+      "title": "CalConnect SHARING Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect SHARING Technical Committee Background Users of CalDAV and CardDAV sy"
+    },
+    {
+      "path": "/about/technical-committees/tc-tasks/",
+      "title": "CalConnect TASKS Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect TASKS Technical Committee Charter TC-TASKS was chartered to extend th"
+    },
+    {
+      "path": "/about/technical-committees/tc-tester/",
+      "title": "CalConnect TESTER Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect TESTER Technical Committee Background The Apple Darwin site hosts a C"
+    },
+    {
+      "path": "/about/technical-committees/tc-units/",
+      "title": "CalConnect UNITS Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect UNITS Technical Committee Background Units and their representations "
+    },
+    {
+      "path": "/about/technical-committees/tc-vcard/",
+      "title": "CalConnect VCARD Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect VCARD Technical Committee Background vCard standards empower over 2.5"
+    },
+    {
+      "path": "/about/technical-committees/tcc/",
+      "title": "CalConnect TCC Technical Coordination Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect TCC Technical Coordination Committee Charter The Technical Coordinati"
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Contact Note: If you are trying to log in to California Connect you are on the w"
+    },
+    {
+      "path": "/events/",
+      "title": "Events | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Events 41 Total Events Annual Conferences Workshops & Meetings Global Reach Upco"
+    },
+    {
+      "path": "/events/about-events/",
+      "title": "About CalConnect Events | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "About CalConnect Events About CalConnect Events Current as of February 2019 CalC"
+    },
+    {
+      "path": "/events/calconnect-calendarfest-2021/",
+      "title": "CalConnect CalendarFest 2021 📆🎉 (Autumn 2021) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect CalendarFest 2021 📆🎉 (Autumn 2021) CalConnect CalendarFest 2021 📆\ud83c"
+    },
+    {
+      "path": "/events/calconnect-nottingham-spring-2022/",
+      "title": "CalConnect Nottingham November 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Nottingham November 2022 CalConnect Nottingham 2022, November, 2022, "
+    },
+    {
+      "path": "/events/calconnect-public-day-hong-kong-it-fest/",
+      "title": "CalConnect Public Day - Hong Kong IT Fest | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Public Day - Hong Kong IT Fest CalConnect Public Day - Hong Kong IT F"
+    },
+    {
+      "path": "/events/calconnect-public-time-zone-workshop/",
+      "title": "CalConnect Public Time Zone Workshop | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Public Time Zone Workshop CalConnect Public Time Zone Workshop Februa"
+    },
+    {
+      "path": "/events/calconnect-seminar-hong-kong-university/",
+      "title": "CalConnect Seminar - April 19, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Seminar - April 19, 2016 CalConnect Seminar - April 19, 2016 April 19"
+    },
+    {
+      "path": "/events/calconnect-virtual-conference-2020/",
+      "title": "CalConnect Virtual Conference 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Virtual Conference 2020 CalConnect Virtual Conference 2020 CalConnect"
+    },
+    {
+      "path": "/events/calconnect-virtual-conference-autumn-2021/",
+      "title": "CalConnect Virtual Conference 2021 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Virtual Conference 2021 CalConnect Virtual Conference 2021 CalConnect"
+    },
+    {
+      "path": "/events/calconnect-virtual-conference-spring-2022/",
+      "title": "CalConnect Virtual Conference Spring 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Virtual Conference Spring 2022 CalConnect Virtual Conference Spring 2"
+    },
+    {
+      "path": "/events/calconnect-xiii-october-6-10-2008/",
+      "title": "CalConnect XIII - October 6-10 2008 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XIII - October 6-10 2008 CalConnect XIII - October 6-10, 2008 Friday,"
+    },
+    {
+      "path": "/events/calconnect-xiv-february-2-6-2009/",
+      "title": "CalConnect XIV - February 2-6 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XIV - February 2-6 2009 CalConnect XIV - February 2-6, 2009 Microsoft"
+    },
+    {
+      "path": "/events/calconnect-xix-october-4-8-2010/",
+      "title": "CalConnect XIX - October 4-8 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XIX - October 4-8 2010 CalConnect XIX - October 4-8 2010 CalConnect I"
+    },
+    {
+      "path": "/events/calconnect-xl-september-25-29-2017/",
+      "title": "CalConnect XL - September 25-29, 2017 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XL - September 25-29, 2017 CalConnect XL - September 25-29, 2017 CalC"
+    },
+    {
+      "path": "/events/calconnect-xli-winter-2018/",
+      "title": "CalConnect XLI - January 29 - February 2, 2018 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLI - January 29 - February 2, 2018 CalConnect XLI - January 29 - Feb"
+    },
+    {
+      "path": "/events/calconnect-xliii-september-2018/",
+      "title": "CalConnect XLIII - September 24-27, 2018 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLIII - September 24-27, 2018 CalConnect XLIII - September 24-27, 201"
+    },
+    {
+      "path": "/events/calconnect-xliv-february-4-8-2019/",
+      "title": "CalConnect XLIV - February 4-8, 2019 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLIV - February 4-8, 2019 CalConnect XLIV - February 4-8, 2019 CalCon"
+    },
+    {
+      "path": "/events/calconnect-xlv-june-3-7-2019/",
+      "title": "CalConnect XLV - June 3-7, 2019 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLV - June 3-7, 2019 CalConnect XLV - June 3-7, 2019 CalConnect XLV i"
+    },
+    {
+      "path": "/events/calconnect-xlvi-october-7-11-2019/",
+      "title": "CalConnect XLVI - October 7-11, 2019 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLVI - October 7-11, 2019 CalConnect XLVI - October 7-11, 2019 CalCon"
+    },
+    {
+      "path": "/events/calconnect-xv-june-1-5-2009/",
+      "title": "CalConnect XV - June 1-5 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XV - June 1-5 2009 CalConnect XV - June 1-5 2009 CalConnect Interoper"
+    },
+    {
+      "path": "/events/calconnect-xvi-october-5-9-2009/",
+      "title": "CalConnect XVI - October 5-9 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XVI - October 5-9 2009 CalConnect XVI - October 5-9 2009 CalConnect I"
+    },
+    {
+      "path": "/events/calconnect-xvii-february-1-5-2010/",
+      "title": "CalConnect XVII - February 1-5 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XVII - February 1-5 2010 CalConnect XVII - February 1-5 2010 CalConne"
+    },
+    {
+      "path": "/events/calconnect-xviii-may-24-28-2010/",
+      "title": "CalConnect XVIII - May 24-28 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XVIII - May 24-28 2010 CalConnect XVIII - May 24-28 2010 CalConnect I"
+    },
+    {
+      "path": "/events/calconnect-xx-february-7-11-2011/",
+      "title": "CalConnect XX - February 7-11 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XX - February 7-11 2011 CalConnect XX - February 7-11 2011 CalConnect"
+    },
+    {
+      "path": "/events/calconnect-xxi-may-23-27-2011/",
+      "title": "CalConnect XXI - May 23-27 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXI - May 23-27 2011 CalConnect XXI - May 23-27 2011 CalConnect Inter"
+    },
+    {
+      "path": "/events/calconnect-xxii-october-3-7-2011/",
+      "title": "CalConnect XXII -- October 3-7 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXII -- October 3-7 2011 CalConnect XXII — October 3-7 2011 CalConnec"
+    },
+    {
+      "path": "/events/calconnect-xxiii-january-30-february-3-2012/",
+      "title": "CalConnect XXIII - January 30-February 3 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXIII - January 30-February 3 2012 CalConnect XXIII - January 30-Febr"
+    },
+    {
+      "path": "/events/calconnect-xxiv-may-21-25-2012/",
+      "title": "CalConnect XXIV - May 21-25 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXIV - May 21-25 2012 CalConnect XXIV - May 21-25 2012 CalConnect Int"
+    },
+    {
+      "path": "/events/calconnect-xxix-february-3-7-2014-mozilla-san-francisco-california/",
+      "title": "CalConnect XXIX - February 3-7, 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXIX - February 3-7, 2014 CalConnect XXIX - February 3-7, 2014 CalCon"
+    },
+    {
+      "path": "/events/calconnect-xxv-october-1-5-2012/",
+      "title": "CalConnect XXV - October 1-5 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXV - October 1-5 2012 CalConnect XXV - October 1-5 2012 CalConnect I"
+    },
+    {
+      "path": "/events/calconnect-xxvi-january-28-february-1-2013/",
+      "title": "CalConnect XXVI - January 28-February 1, 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXVI - January 28-February 1, 2013 CalConnect XXVI - January 28-Febru"
+    },
+    {
+      "path": "/events/calconnect-xxvii-june-3-7-2013/",
+      "title": "CalConnect XXVII - June 3-7, 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXVII - June 3-7, 2013 CalConnect XXVII - June 3-7, 2013 CalConnect I"
+    },
+    {
+      "path": "/events/calconnect-xxviii-september-23-27-2013/",
+      "title": "CalConnect XXVIII - September 23-27, 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXVIII - September 23-27, 2013 CalConnect XXVIII - September 23-27, 2"
+    },
+    {
+      "path": "/events/calconnect-xxxi-september-29-october-3-2014/",
+      "title": "CalConnect XXXI - September 29-October 3, 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXI - September 29-October 3, 2014 CalConnect XXXI - September 29-Oc"
+    },
+    {
+      "path": "/events/calconnect-xxxii-january-26-30-2015/",
+      "title": "CalConnect XXXII - January 26-30, 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXII - January 26-30, 2015 CalConnect XXXII - January 26-30, 2015 Ca"
+    },
+    {
+      "path": "/events/calconnect-xxxiii-may-18-22-2015/",
+      "title": "CalConnect XXXIII - May 18-22, 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXIII - May 18-22, 2015 CalConnect XXXIII - May 18-22, 2015 CalConne"
+    },
+    {
+      "path": "/events/calconnect-xxxiv-september-28-october-2-2015/",
+      "title": "CalConnect XXXIV - September 28 - October 2, 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXIV - September 28 - October 2, 2015 CalConnect XXXIV - September 2"
+    },
+    {
+      "path": "/events/calconnect-xxxix-june-12-16-2017/",
+      "title": "CalConnect XXXIX - June 12-16, 2017 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXIX - June 12-16, 2017 CalConnect XXXIX - June 12-16, 2017 CalConne"
+    },
+    {
+      "path": "/events/calconnect-xxxv-january-11-15-2016/",
+      "title": "CalConnect XXXV - January 11-15, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXV - January 11-15, 2016 CalConnect XXXV - January 11-15, 2016 CalC"
+    },
+    {
+      "path": "/events/calconnect-xxxvi-april-18-22-2016/",
+      "title": "CalConnect XXXVI - April 18-22, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXVI - April 18-22, 2016 CalConnect XXXVI - April 18-22, 2016 CalCon"
+    },
+    {
+      "path": "/events/calconnect-xxxvii-september-12-16-2016/",
+      "title": "CalConnect XXXVII - September 12-16, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXVII - September 12-16, 2016 CalConnect XXXVII - September 12-16, 2"
+    },
+    {
+      "path": "/events/calconnect-xxxviii-february-13-17-2017/",
+      "title": "CalConnect XXXVIII - February 13-17, 2017 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXVIII - February 13-17, 2017 CalConnect XXXVIII - February 13-17, 2"
+    },
+    {
+      "path": "/events/calendars/",
+      "title": "CalConnect Calendars | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Calendars CalConnect Calendars As of 06 June 2021 Note If you subscri"
+    },
+    {
+      "path": "/events/conference-fees/",
+      "title": "General Information on Conference Fees and Registration | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "General Information on Conference Fees and Registration General Information on C"
+    },
+    {
+      "path": "/events/conferences/",
+      "title": "CalConnect Conferences | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Conferences CalConnect Conferences Current as of August 2019 CalConne"
+    },
+    {
+      "path": "/events/event-registration-payment/",
+      "title": "CalConnect Event Registration & Payment Options | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Event Registration & Payment Options CalConnect Event Registration & "
+    },
+    {
+      "path": "/events/event-reports/",
+      "title": "Event Reports | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Event Reports Event Reports General Note As of CalConnect XLIII (September 2018)"
+    },
+    {
+      "path": "/events/events-activities/",
+      "title": "Events & Activities | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Events & Activities Events & Activities CalConnect Events CalConnect holds two o"
+    },
+    {
+      "path": "/events/observers/",
+      "title": "Observers | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observers Observers Current as of February 2019 At CalConnect Conferences, obser"
+    },
+    {
+      "path": "/events/past-events/",
+      "title": "Past Events | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Past Events Event Archive November 14, 2024 upcoming-virtual-events-planned.adoc"
+    },
+    {
+      "path": "/events/upcoming-virtual-events-planned/",
+      "title": "Upcoming Virtual Events Planned | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Upcoming Virtual Events Planned Upcoming Virtual Events Planned Upcoming Virtual"
+    },
+    {
+      "path": "/membership/",
+      "title": "Membership | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Membership CalConnect expresses its thanks to its members for their support for "
+    },
+    {
+      "path": "/membership/code-conduct/",
+      "title": "Code of Conduct | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Code of Conduct All member representatives (individuals participating in any Con"
+    },
+    {
+      "path": "/membership/distinguished-service-award/",
+      "title": "The CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The CalConnect Distinguished Service Award The CalConnect Distinguished Service "
+    },
+    {
+      "path": "/membership/membership-agreement/",
+      "title": "Membership Agreement | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Membership Agreement As part of submitting the Membership Application Form, a pr"
+    },
+    {
+      "path": "/membership/membership-application/",
+      "title": "Membership Application Form | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Membership Application Form Please fill out this application form as completely "
+    },
+    {
+      "path": "/membership/membership-benefits/",
+      "title": "Benefits of Membership | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Benefits of Membership All members of CalConnect have the same benefits and righ"
+    },
+    {
+      "path": "/membership/membership-categories-and-fees/",
+      "title": "Membership Categories and Fees | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Membership Categories and Fees Revised 18 October 2021 The membership fee varies"
+    },
+    {
+      "path": "/membership/membership-fee-payment/",
+      "title": "Membership Fee Payment | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Membership Fee Payment Thank you for applying for membership in The Calendaring "
+    },
+    {
+      "path": "/membership/who-may-join/",
+      "title": "Who May Join | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Who May Join Membership in CaConnect is open to any organization or individual i"
+    },
+    {
+      "path": "/membership/why-join/",
+      "title": "Why Join | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Why Join ⚙️ Developers → How do I implement? → How do I test? 👥 Product Manager"
+    },
+    {
+      "path": "/membership/you-and-calconnect/",
+      "title": "Is CalConnect Right for You? Are You Right for CalConnect? | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Is CalConnect Right for You? Are You Right for CalConnect? Recently (August 2013"
+    },
+    {
+      "path": "/news/",
+      "title": "News & Highlights | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News and announcements from CalConnect and the calendaring community. Filter by "
+    },
+    {
+      "path": "/news/2004-08-20-calconnect-interopability-event-publicity-release/",
+      "title": "First CalConnect Interoperability Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "First CalConnect Interoperability Event 2004-08-20 Press releases August 20, 200"
+    },
+    {
+      "path": "/news/2004-08-20-industry-leaders-score-at-interop/",
+      "title": "Industry Leaders Score at Calendaring and Scheduling Interop | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Industry Leaders Score at Calendaring and Scheduling Interop 2004-08-20 Press re"
+    },
+    {
+      "path": "/news/2004-10-05-roundtable-publicity-release/",
+      "title": "Roundtable discsussion on the future of interoperable calendaring and scheduling | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable discsussion on the future of interoperable calendaring and scheduling"
+    },
+    {
+      "path": "/news/2004-10-05-vendors-users-interop/",
+      "title": "Top Vendors, Users Act to End Problem of Incompatible Calendaring and Scheduling Products | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Top Vendors, Users Act to End Problem of Incompatible Calendaring and Scheduling"
+    },
+    {
+      "path": "/news/2004-12-14-public-launch-release/",
+      "title": "Top Vendors, Users Launch Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Top Vendors, Users Launch Calendaring and Scheduling Consortium 2004-12-14 Press"
+    },
+    {
+      "path": "/news/2004-12-14-public-launch/",
+      "title": "Top Vendors, Users Launch Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Top Vendors, Users Launch Calendaring and Scheduling Consortium 2004-12-14 Press"
+    },
+    {
+      "path": "/news/2004/",
+      "title": "News Archive 2004 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2004 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2005-01-02-linux-business-week/",
+      "title": "Linux Business Week covers Consortium launch | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Linux Business Week covers Consortium launch 2005-01-02 Press releases Linux Bus"
+    },
+    {
+      "path": "/news/2005-01-09-symbianone-newsletter/",
+      "title": "Launch of the Calendaring and Scheduling Consortium - SymbianOne Newsletter | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Launch of the Calendaring and Scheduling Consortium - SymbianOne Newsletter 2005"
+    },
+    {
+      "path": "/news/2005-01-18-roundtable-ii-and-calconnect-interoperability-event-publicity-release/",
+      "title": "Roundtable II and CalConnect Interoperability Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable II and CalConnect Interoperability Event 2005-01-18 Press releases Ja"
+    },
+    {
+      "path": "/news/2005-01-18-roundtable-ii/",
+      "title": "Calendaring and Scheduling Consortium Interop Features IETF Specifications | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Consortium Interop Features IETF Specifications 2005-"
+    },
+    {
+      "path": "/news/2005-02-02-eschool-news/",
+      "title": "eSchool News reports on CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "eSchool News reports on CalConnect 2005-02-02 Press releases February 2, 2005 eS"
+    },
+    {
+      "path": "/news/2005-02-07-e-pro-magazine-on-roundtable-ii-and-calconnect-interoperability-event/",
+      "title": "e-Pro Magazine writes on Roundtable II and CalConnect Interoperability Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "e-Pro Magazine writes on Roundtable II and CalConnect Interoperability Event 200"
+    },
+    {
+      "path": "/news/2005-03-29-duke-university-hosts-iop3/",
+      "title": "Duke University to Host Calendaring and Scheduling Roundtable/Interop | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Duke University to Host Calendaring and Scheduling Roundtable/Interop 2005-03-29"
+    },
+    {
+      "path": "/news/2005-04-01-ieee-article-on-caldav/",
+      "title": "IEEE publishes article on CalDAV and the Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "IEEE publishes article on CalDAV and the Consortium 2005-04-01 Press releases Ap"
+    },
+    {
+      "path": "/news/2005-05-09-ferris-research-blog/",
+      "title": "Ferris Research blog comments on CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ferris Research blog comments on CalConnect 2005-05-09 Press releases May 9, 200"
+    },
+    {
+      "path": "/news/2005-05-23-wall-street-journal-articles/",
+      "title": "Wall Street Journal publishes articles on CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Wall Street Journal publishes articles on CalConnect 2005-05-23 Press releases M"
+    },
+    {
+      "path": "/news/2005-05-24-media-alerts-for-roundtable-iii/",
+      "title": "Roundtable III reported by media | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable III reported by media 2005-05-24 Press releases May 24, 2005 Media Al"
+    },
+    {
+      "path": "/news/2005-05-24-third-interop-at-duke-open/",
+      "title": "Duke University to Host Calendaring and Scheduling Interop | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Duke University to Host Calendaring and Scheduling Interop 2005-05-24 Press rele"
+    },
+    {
+      "path": "/news/2005-06-29-dst-and-the-energy-policy-act-of-2005/",
+      "title": "Advisory Notices on DST and the Energy Policy Act of 2005 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Advisory Notices on DST and the Energy Policy Act of 2005 2005-06-29 Press relea"
+    },
+    {
+      "path": "/news/2005-06-29-dst-change-untimely/",
+      "title": "Energy Bill’s Proposed Daylight-Savings-Time Change Is Untimely | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Energy Bill’s Proposed Daylight-Savings-Time Change Is Untimely 2005-06-29 Press"
+    },
+    {
+      "path": "/news/2005-06-30-roundtable-iii-publicity-release/",
+      "title": "Roundtable III hosted by Duke University concludes | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable III hosted by Duke University concludes 2005-06-30 Press releases Jun"
+    },
+    {
+      "path": "/news/2005-06-30-roundtable-interop-iii-completed/",
+      "title": "CalConnect Interop Makes Progress Solving Web-related Calendaring Problems | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Interop Makes Progress Solving Web-related Calendaring Problems 2005-"
+    },
+    {
+      "path": "/news/2005-08-07-media-coverage-on-the-consortium-and-the-energy-policy-act-of-2005/",
+      "title": "Media Coverage on the Consortium and the Energy Policy Act of 2005 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Media Coverage on the Consortium and the Energy Policy Act of 2005 2005-08-07 Pr"
+    },
+    {
+      "path": "/news/2005-10-24-ibm-and-trumba-join-the-consortium/",
+      "title": "IBM and Trumba Join the Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "IBM and Trumba Join the Consortium 2005-10-24 Press releases October 24, 2005 IB"
+    },
+    {
+      "path": "/news/2005-10-24-ibm-joins-calconnect/",
+      "title": "IBM Joins Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "IBM Joins Calendaring and Scheduling Consortium 2005-10-24 Press releases IBM Jo"
+    },
+    {
+      "path": "/news/2005-10-24-trumba-joins-calconnect/",
+      "title": "Trumba Joins Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Trumba Joins Calendaring and Scheduling Consortium 2005-10-24 Press releases Tru"
+    },
+    {
+      "path": "/news/2005-11-14-harvard-ascs-nyu-join-calconnect/",
+      "title": "CalConnect Adds Two More Top University Members | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Adds Two More Top University Members 2005-11-14 Press releases CalCon"
+    },
+    {
+      "path": "/news/2005-12-08-media-alert-for-roundtable-and-calconnect-interoperability-event/",
+      "title": "Roundtable V and its interoperability event have been completed | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable V and its interoperability event have been completed 2005-12-08 Press"
+    },
+    {
+      "path": "/news/2005-12-08-media-alert-rtiop5/",
+      "title": "Calendaring and Scheduling Consortium’s Fifth Interop and Roundtable | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Consortium’s Fifth Interop and Roundtable 2005-12-08 "
+    },
+    {
+      "path": "/news/2005/",
+      "title": "News Archive 2005 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2005 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2006-05-21-media-alert-for-may-2006-roundtable-vi-and-interoperability-testing-event/",
+      "title": "Roundtable VI and Interoperability Testing Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Roundtable VI and Interoperability Testing Event 2006-05-21 Press releases May 2"
+    },
+    {
+      "path": "/news/2006-07-24-federated-freebusy-demo/",
+      "title": "Federated Freebusy Demo with The Open Group | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Federated Freebusy Demo with The Open Group 2006-07-24 Press releases Federated "
+    },
+    {
+      "path": "/news/2006-07-24-open-group-calconnect-free-busy-demo/",
+      "title": "The Open Group and The Calendaring and Scheduling Consortium Move Closer to Solving Free/Busy Problem | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The Open Group and The Calendaring and Scheduling Consortium Move Closer to Solv"
+    },
+    {
+      "path": "/news/2006-08-07-apple-joins-calconnect/",
+      "title": "Apple Computer Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Apple Computer Joins CalConnect 2006-08-07 Press releases Apple Computer Joins C"
+    },
+    {
+      "path": "/news/2006-12-14-the-benefits-of-icalendar-for-the-mobile-industry/",
+      "title": "Calendaring & Scheduling Consortium Paper Specifies How, Why of iCalendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring & Scheduling Consortium Paper Specifies How, Why of iCalendar 2006-1"
+    },
+    {
+      "path": "/news/2006/",
+      "title": "News Archive 2006 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2006 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2007-01-01-interview-with-gary-schwartz-of-rpi-about-bedework/",
+      "title": "Interview with Gary Schwartz of RPI about Bedework | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interview with Gary Schwartz of RPI about Bedework 2007-01-01 Press releases Jan"
+    },
+    {
+      "path": "/news/2007-02-08-calconnect-gives-guidance-to-it-staff-on-impact-of-dst-change/",
+      "title": "CalConnect Gives Guidance to IT Staff on Impact of DST Change | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Gives Guidance to IT Staff on Impact of DST Change 2007-02-08 Press r"
+    },
+    {
+      "path": "/news/2007-03-20-calconnect-applauds-publication-of-rfc-4791-caldav-by-the-ietf/",
+      "title": "CalConnect Applauds Publication of IETF CalDAV Proposed Standard | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Applauds Publication of IETF CalDAV Proposed Standard 2007-03-20 Pres"
+    },
+    {
+      "path": "/news/2007-05-21-four-more-open-standards-companies-one-university-join-calconnect/",
+      "title": "Four More Open-Standards Companies, One University Join CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Four More Open-Standards Companies, One University Join CalConnect 2007-05-21 Pr"
+    },
+    {
+      "path": "/news/2007-10-16-the-university-of-pennsylvania-joins-calconnect/",
+      "title": "Penn Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Penn Joins CalConnect 2007-10-16 Press releases Penn Joins CalConnect Collaborat"
+    },
+    {
+      "path": "/news/2007-11-01-microsoft-joins-calconnect/",
+      "title": "Microsoft Joins CalConnect to Focus on Global Time-Zone Solution | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Microsoft Joins CalConnect to Focus on Global Time-Zone Solution 2007-11-01 Pres"
+    },
+    {
+      "path": "/news/2007-12-18-stockholm-university-joins-calconnect/",
+      "title": "Stockholm University Joins US-Based Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Stockholm University Joins US-Based Calendaring and Scheduling Consortium 2007-1"
+    },
+    {
+      "path": "/news/2007/",
+      "title": "News Archive 2007 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2007 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2008-02-19-calconnect-stages-largest-iop/",
+      "title": "CalConnect Testing Event Largest Ever; Mobile Interop Tests Set Precedent | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Testing Event Largest Ever; Mobile Interop Tests Set Precedent 2008-0"
+    },
+    {
+      "path": "/news/2008-05-30-calconnect-initiates-calconnect-minutes-newsletter/",
+      "title": "CalConnect initiates CalConnect \"`Minutes`\" Newsletter | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect initiates CalConnect \"`Minutes`\" Newsletter 2008-05-30 Press releases"
+    },
+    {
+      "path": "/news/2008-07-28-calconnect-mobile-iot-test-event/",
+      "title": "Kerio Technologies To Host CalConnect’s Mobile Calendaring and Scheduling Interoperability Testing Event in Europe | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Kerio Technologies To Host CalConnect’s Mobile Calendaring and Scheduling Intero"
+    },
+    {
+      "path": "/news/2008-11-24-calconnect-holds-second-mobile-calendaring-and-scheduling-interoperability-test-event/",
+      "title": "CalConnect Holds Second Mobile Calendaring and Scheduling Interoperability Test Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Holds Second Mobile Calendaring and Scheduling Interoperability Test "
+    },
+    {
+      "path": "/news/2008-12-11-neutralspace-joins-calconnect/",
+      "title": "neutralSpace, Inc Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "neutralSpace, Inc Joins CalConnect 2008-12-11 Press releases neutralSpace, Inc J"
+    },
+    {
+      "path": "/news/2008-12-18-timezone-workshop-at-microsoft/",
+      "title": "CalConnect holds Timezone Workshop hosted by Microsoft | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect holds Timezone Workshop hosted by Microsoft 2008-12-18 Press releases"
+    },
+    {
+      "path": "/news/2008/",
+      "title": "News Archive 2008 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2008 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2009-02-11-icewarp-joins-calconnect/",
+      "title": "IceWarp Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "IceWarp Joins CalConnect 2009-02-11 Press releases February 11, 2009 IceWarp Joi"
+    },
+    {
+      "path": "/news/2009-02-20-ben-fortuna-and-ical4j/",
+      "title": "Ben Fortuna and iCal4j | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ben Fortuna and iCal4j 2009-02-20 Special focus Ben Fortuna and iCal4j CalConnec"
+    },
+    {
+      "path": "/news/2009-02-20-welcome-to-calconnect/",
+      "title": "Welcome to CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Welcome to CalConnect 2009-02-20 General information Welcome to CalConnect This "
+    },
+    {
+      "path": "/news/2009-02-23-report-on-the-second-mobile-iop-test-event/",
+      "title": "Report on the second Mobile IOP Test Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on the second Mobile IOP Test Event 2009-02-23 Current events Report on t"
+    },
+    {
+      "path": "/news/2009-03-02-host-and-location-set-for-calconnect-xv/",
+      "title": "Host and location set for CalConnect XV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Host and location set for CalConnect XV 2009-03-02 General information Host and "
+    },
+    {
+      "path": "/news/2009-03-02-report-on-roundtable-xiv/",
+      "title": "Report on Roundtable XIV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on Roundtable XIV 2009-03-02 Report on Roundtable XIV There’s a brief rep"
+    },
+    {
+      "path": "/news/2009-03-20-planned-outage-for-calconnect-server-thursday-march-26/",
+      "title": "Planned outage for CalConnect server Thursday March 26 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Planned outage for CalConnect server Thursday March 26 2009-03-20 Announcements "
+    },
+    {
+      "path": "/news/2009-03-20-registration-is-open-for-calconnect-xv-june-1-5-2009/",
+      "title": "Registration is open for CalConnect XV, June 1-5, 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XV, June 1-5, 2009 2009-03-20 Announcements "
+    },
+    {
+      "path": "/news/2009-03-27-a-two-fer-in-june-attend-calconnect-then-wwdc/",
+      "title": "A two-fer in June -- attend CalConnect, then WWDC | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "A two-fer in June -- attend CalConnect, then WWDC 2009-03-27 General information"
+    },
+    {
+      "path": "/news/2009-03-31-nasa-joins-calconnect/",
+      "title": "NASA joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "NASA joins CalConnect 2009-03-31 Announcements Current events NASA joins CalConn"
+    },
+    {
+      "path": "/news/2009-04-02-zideone-joins-calconnect/",
+      "title": "ZideOne Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "ZideOne Joins CalConnect 2009-04-02 Announcements Current events ZideOne Joins C"
+    },
+    {
+      "path": "/news/2009-04-13-member-news-announcements/",
+      "title": "Member News Announcements | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member News Announcements 2009-04-13 Announcements General information Member ne"
+    },
+    {
+      "path": "/news/2009-04-13-member-news-calendaring-at-duke-university/",
+      "title": "Member News -- Calendaring at Duke University | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member News -- Calendaring at Duke University 2009-04-13 Member news The world o"
+    },
+    {
+      "path": "/news/2009-04-14-february-2009-interoperability-test-event-report/",
+      "title": "February 2009 Interoperability Test Event Report | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "February 2009 Interoperability Test Event Report 2009-04-14 Announcements Curren"
+    },
+    {
+      "path": "/news/2009-04-15-calconnect-publishes-proposal-for-freebusy-read-url/",
+      "title": "CalConnect publishes Proposal for Freebusy Read URL | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect publishes Proposal for Freebusy Read URL 2009-04-15 Announcements Gen"
+    },
+    {
+      "path": "/news/2009-04-24-notify-technology-joins-calconnect/",
+      "title": "Notify Technology joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Notify Technology joins CalConnect 2009-04-24 Announcements General information "
+    },
+    {
+      "path": "/news/2009-04-29-revision-to-icalendar-rfc2445bis-approved-as-proposed-standard-by-iesg/",
+      "title": "Revision to iCalendar (rfc2445bis) approved as Proposed Standard by IESG | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Revision to iCalendar (rfc2445bis) approved as Proposed Standard by IESG 2009-04"
+    },
+    {
+      "path": "/news/2009-04-29-schedule-for-calconnect-xv-now-available/",
+      "title": "Schedule for CalConnect XV now available | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Schedule for CalConnect XV now available 2009-04-29 Announcements Current events"
+    },
+    {
+      "path": "/news/2009-04-30-zideone-joins-calconnect/",
+      "title": "ZideOne Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "ZideOne Joins CalConnect 2009-04-30 Press releases ZideOne Joins US-Based Calend"
+    },
+    {
+      "path": "/news/2009-05-11-topical-agendas-for-technical-committees-at-roundtable-xv/",
+      "title": "Topical Agendas for Technical Committees at Roundtable XV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Topical Agendas for Technical Committees at Roundtable XV 2009-05-11 Announcemen"
+    },
+    {
+      "path": "/news/2009-05-26-member-news-mozilla-seeks-lightning-hacker/",
+      "title": "Member News -- Mozilla Seeks Lightning Hacker | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member News -- Mozilla Seeks Lightning Hacker 2009-05-26 Announcements Member ne"
+    },
+    {
+      "path": "/news/2009-06-09-next-two-calconnect-meeting-venues-confirmed/",
+      "title": "Next two CalConnect meeting venues confirmed | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Next two CalConnect meeting venues confirmed 2009-06-09 Announcements General in"
+    },
+    {
+      "path": "/news/2009-06-09-tc-xml-has-published-icalendar-xml-representation/",
+      "title": "TC XML has published “iCalendar XML Representation” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "TC XML has published “iCalendar XML Representation” 2009-06-09 Announcements Gen"
+    },
+    {
+      "path": "/news/2009-06-11-report-on-roundtable-xv/",
+      "title": "Report on Roundtable XV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on Roundtable XV 2009-06-11 Announcements General information Report on R"
+    },
+    {
+      "path": "/news/2009-06-11-tc-usecase-publishes-resource-documents/",
+      "title": "TC USECASE publishes Resource documents | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "TC USECASE publishes Resource documents 2009-06-11 Announcements General informa"
+    },
+    {
+      "path": "/news/2009-07-01-davical-implements-calconnect-s-proposal-for-freebusy-read-url/",
+      "title": "DAViCal implements CalConnect's Proposal for Freebusy Read URL | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "DAViCal implements CalConnect's Proposal for Freebusy Read URL 2009-07-01 Curren"
+    },
+    {
+      "path": "/news/2009-07-02-calconnect-minutes-to-replace-some-press-releases/",
+      "title": "CalConnect _Minutes_ to replace some press releases | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect _Minutes_ to replace some press releases 2009-07-02 Press releases Ju"
+    },
+    {
+      "path": "/news/2009-07-10-zideone-public-beta-9-now-available/",
+      "title": "ZideOne Public Beta 9 now available | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "ZideOne Public Beta 9 now available 2009-07-10 Announcements Member news ZideOne"
+    },
+    {
+      "path": "/news/2009-07-20-ms-kellie-hunter-of-peoplecube-elected-to-calconnect-board/",
+      "title": "Ms. Kellie Hunter of PeopleCube elected to CalConnect Board | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ms. Kellie Hunter of PeopleCube elected to CalConnect Board 2009-07-20 Announcem"
+    },
+    {
+      "path": "/news/2009-07-20-public-review-and-comment-on-calendaring-glossary/",
+      "title": "Public Review and Comment on Calendaring Glossary | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Public Review and Comment on Calendaring Glossary 2009-07-20 Announcements Curre"
+    },
+    {
+      "path": "/news/2009-07-22-registration-is-open-for-calconnect-xvi-october-5-9-2009/",
+      "title": "Registration is open for CalConnect XVI October 5-9 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XVI October 5-9 2009 2009-07-22 Announcement"
+    },
+    {
+      "path": "/news/2009-08-18-intand-joins-calconnect/",
+      "title": "Intand joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Intand joins CalConnect 2009-08-18 Announcements General information Member news"
+    },
+    {
+      "path": "/news/2009-08-26-sun-microsystems-contributing-caldav-support-to-symbian-os/",
+      "title": "Sun Microsystems contributing CalDAV support to Symbian OS | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Sun Microsystems contributing CalDAV support to Symbian OS 2009-08-26 Announceme"
+    },
+    {
+      "path": "/news/2009-08-30-june-2009-calconnect-interoperabilty-test-report-published/",
+      "title": "June 2009 CalConnect Interoperabilty Test Report Published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "June 2009 CalConnect Interoperabilty Test Report Published 2009-08-30 Announceme"
+    },
+    {
+      "path": "/news/2009-09-07-only-four-weeks-to-calconnect-xvi/",
+      "title": "Only four weeks to CalConnect XVI! | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only four weeks to CalConnect XVI! 2009-09-07 Announcements Current events Gener"
+    },
+    {
+      "path": "/news/2009-09-25-the-ietf-has-published-the-revision-to-icalendar/",
+      "title": "The IETF has published the revision to iCalendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The IETF has published the revision to iCalendar 2009-09-25 Announcements Curren"
+    },
+    {
+      "path": "/news/2009-10-19-calendaring-scheduling-developers-discussion-list/",
+      "title": "Calendaring & Scheduling Developers Discussion List | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring & Scheduling Developers Discussion List 2009-10-19 Announcements Gen"
+    },
+    {
+      "path": "/news/2009-10-19-report-on-calconnect-roundtable-xvi/",
+      "title": "Report on CalConnect Roundtable XVI | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on CalConnect Roundtable XVI 2009-10-19 Announcements Current events Gene"
+    },
+    {
+      "path": "/news/2009-10-22-update-on-sun-s-caldav-plug-in-for-symbian/",
+      "title": "Update on Sun's CalDAV Plug-in for Symbian | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Update on Sun's CalDAV Plug-in for Symbian 2009-10-22 Announcements Current even"
+    },
+    {
+      "path": "/news/2009-11-15-calconnect-minutes-from-roundtable-xvi/",
+      "title": "CalConnect Minutes from Roundtable XVI | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Minutes from Roundtable XVI 2009-11-15 Announcements General informat"
+    },
+    {
+      "path": "/news/2009-11-23-oasis-joins-calconnect/",
+      "title": "OASIS joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "OASIS joins CalConnect 2009-11-23 Announcements General information The world of"
+    },
+    {
+      "path": "/news/2009-11-24-october-2009-calconnect-interoperability-test-report-published/",
+      "title": "October 2009 CalConnect Interoperability Test Report Published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "October 2009 CalConnect Interoperability Test Report Published 2009-11-24 Announ"
+    },
+    {
+      "path": "/news/2009-12-04-calconnect-to-hold-mobile-calendaring-interoperability-test-event/",
+      "title": "CalConnect to hold Mobile Calendaring Interoperability Test Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect to hold Mobile Calendaring Interoperability Test Event 2009-12-04 Ann"
+    },
+    {
+      "path": "/news/2009-12-04-registration-opens-for-calconnect-xvii-feb-1-5-2010/",
+      "title": "Registration Opens for CalConnect XVII, Feb 1-5, 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration Opens for CalConnect XVII, Feb 1-5, 2010 2009-12-04 Announcements C"
+    },
+    {
+      "path": "/news/2009/",
+      "title": "News Archive 2009 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2009 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2010-01-03-only-4-weeks-to-calconnect-xvii/",
+      "title": "Only 4 weeks to CalConnect XVII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only 4 weeks to CalConnect XVII 2010-01-03 Only 4 weeks to CalConnect XVII It is"
+    },
+    {
+      "path": "/news/2010-01-11-nokia-corporation-joins-calconnect/",
+      "title": "Nokia Corporation joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Nokia Corporation joins CalConnect 2010-01-11 Announcements General information "
+    },
+    {
+      "path": "/news/2010-01-11-reminder-early-registration-for-roundtable-xvii-ends-on-15th/",
+      "title": "Reminder; Early Registration for Roundtable XVII ends on 15th | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Reminder; Early Registration for Roundtable XVII ends on 15th 2010-01-11 Announc"
+    },
+    {
+      "path": "/news/2010-01-14-the-ietf-has-published-the-revision-to-itip/",
+      "title": "The IETF has published the revision to iTIP | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The IETF has published the revision to iTIP 2010-01-14 Announcements Current eve"
+    },
+    {
+      "path": "/news/2010-02-10-calconnect-xxii-to-be-held-at-kerio-technologies-in-the-czech-republic/",
+      "title": "CalConnect XXII to be held at Kerio Technologies in the Czech Republic | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXII to be held at Kerio Technologies in the Czech Republic 2010-02-1"
+    },
+    {
+      "path": "/news/2010-02-10-report-on-roundtable-xvii/",
+      "title": "Report on Roundtable XVII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on Roundtable XVII 2010-02-10 Announcements Current events General inform"
+    },
+    {
+      "path": "/news/2010-02-26-update-caldav-support-for-symbian/",
+      "title": "Update; CalDAV Support for Symbian | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Update; CalDAV Support for Symbian 2010-02-26 Announcements Current events Membe"
+    },
+    {
+      "path": "/news/2010-03-17-registration-opens-for-calconnect-xviii-may-24-28-2010/",
+      "title": "Registration opens for CalConnect XVIII May 24-28 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration opens for CalConnect XVIII May 24-28 2010 2010-03-17 Announcements "
+    },
+    {
+      "path": "/news/2010-03-19-third-mobile-calendaring-iop-test-event-may-24-26-2010/",
+      "title": "Third Mobile Calendaring IOP Test Event May 24-26 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Third Mobile Calendaring IOP Test Event May 24-26 2010 2010-03-19 Announcements "
+    },
+    {
+      "path": "/news/2010-03-25-february-2010-calconnect-interoperability-test-event-report-published/",
+      "title": "February 2010 CalConnect Interoperability Test Event Report Published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "February 2010 CalConnect Interoperability Test Event Report Published 2010-03-25"
+    },
+    {
+      "path": "/news/2010-04-08-calconnect-minutes-from-roundtable-xvii/",
+      "title": "CalConnect Minutes from Roundtable XVII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Minutes from Roundtable XVII 2010-04-08 Announcements General informa"
+    },
+    {
+      "path": "/news/2010-04-21-doug-day-s-icalendar-validator/",
+      "title": "Doug Day's iCalendar Validator | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Doug Day's iCalendar Validator 2010-04-21 Announcements General information Spec"
+    },
+    {
+      "path": "/news/2010-04-25-only-4-weeks-to-calconnect-xviii/",
+      "title": "Only 4 weeks to CalConnect XVIII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only 4 weeks to CalConnect XVIII 2010-04-25 Announcements Current events General"
+    },
+    {
+      "path": "/news/2010-05-06-genentech-joins-calconnect/",
+      "title": "Genentech Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Genentech Joins CalConnect 2010-05-06 Announcements General information Member n"
+    },
+    {
+      "path": "/news/2010-05-10-resource-schema-for-calendaring-and-scheduling-services-published/",
+      "title": "Resource Schema for calendaring and scheduling services published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Resource Schema for calendaring and scheduling services published 2010-05-10 Ann"
+    },
+    {
+      "path": "/news/2010-05-19-cal-ws-web-services-api-draft-available-for-public-review/",
+      "title": "Cal-WS Web Services API draft available for Public Review | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Cal-WS Web Services API draft available for Public Review 2010-05-19 Announcemen"
+    },
+    {
+      "path": "/news/2010-06-04-report-on-roundtable-xviii/",
+      "title": "Report on Roundtable XVIII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on Roundtable XVIII 2010-06-04 Announcements Current events General infor"
+    },
+    {
+      "path": "/news/2010-06-14-binary-tree-joins-calconnect/",
+      "title": "Binary Tree Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Binary Tree Joins CalConnect 2010-06-14 Announcements Current events General inf"
+    },
+    {
+      "path": "/news/2010-06-18-member-focus-dotcal/",
+      "title": "Member Focus; dotCal | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member Focus; dotCal 2010-06-18 General information Member focus The world of ca"
+    },
+    {
+      "path": "/news/2010-06-18-new-member-focus-service/",
+      "title": "New Member Focus Service | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "New Member Focus Service 2010-06-18 Announcements General information Member foc"
+    },
+    {
+      "path": "/news/2010-07-08-apple-announces-caldav-support-in-new-mobileme-calendar/",
+      "title": "Apple announces CalDAV support in new MobileMe Calendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Apple announces CalDAV support in new MobileMe Calendar 2010-07-08 Announcements"
+    },
+    {
+      "path": "/news/2010-07-09-link-property-proposal-and-timezone-service-and-xml-specification-proposals-published/",
+      "title": "LINK Property Proposal and Timezone Service and XML Specification Proposals Published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "LINK Property Proposal and Timezone Service and XML Specification Proposals Publ"
+    },
+    {
+      "path": "/news/2010-07-22-calconnect-minutes-from-roundtable-xviii/",
+      "title": "CalConnect Minutes from Roundtable XVIII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Minutes from Roundtable XVIII 2010-07-22 Announcements Current events"
+    },
+    {
+      "path": "/news/2010-07-22-invitation-to-participate-in-the-next-mobile-calendaring-interoperability-test-event/",
+      "title": "Invitation to participate in the next Mobile Calendaring Interoperability Test Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Invitation to participate in the next Mobile Calendaring Interoperability Test E"
+    },
+    {
+      "path": "/news/2010-07-22-may-2010-calconnect-interoperability-test-event-report-published/",
+      "title": "May 2010 CalConnect Interoperability Test Event Report Published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "May 2010 CalConnect Interoperability Test Event Report Published 2010-07-22 Anno"
+    },
+    {
+      "path": "/news/2010-09-07-registration-is-open-for-calconnect-xix-october-4-8-2010-at-ibm-lotus-in-littleton-ma/",
+      "title": "Registration is open for CalConnect XIX, October 4-8, 2010, at IBM/Lotus in Littleton MA | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XIX, October 4-8, 2010, at IBM/Lotus in Litt"
+    },
+    {
+      "path": "/news/2010-09-10-tc-mobile-interoperability-test-event-report-published/",
+      "title": "TC MOBILE Interoperability Test Event Report published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "TC MOBILE Interoperability Test Event Report published 2010-09-10 Announcements "
+    },
+    {
+      "path": "/news/2010-09-13-calconnect-oasis-team-up-on-key-smart-grid-project/",
+      "title": "CalConnect, OASIS Team Up on Key Smart-Grid Project | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect, OASIS Team Up on Key Smart-Grid Project 2010-09-13 Press releases Se"
+    },
+    {
+      "path": "/news/2010-09-13-calws-rest-restful-web-services-protocol-for-calendaring-published/",
+      "title": "CalWS-Rest Restful Web Services Protocol for Calendaring published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalWS-Rest Restful Web Services Protocol for Calendaring published 2010-09-13 An"
+    },
+    {
+      "path": "/news/2010-09-13-oasis-teams-up-with-calconnect-on-smart-grid/",
+      "title": "CalConnect, OASIS Team Up on Key Smart-Grid Project | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect, OASIS Team Up on Key Smart-Grid Project 2010-09-13 Press releases Ca"
+    },
+    {
+      "path": "/news/2010-09-28-tungle-joins-calconnect/",
+      "title": "Tungle Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Tungle Joins CalConnect 2010-09-28 Announcements Current events General informat"
+    },
+    {
+      "path": "/news/2010-10-01-calconnect-member-dotcal-offers-event-publication-to-media/",
+      "title": "CalConnect member dotCal offers event publication to media | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect member dotCal offers event publication to media 2010-10-01 Announceme"
+    },
+    {
+      "path": "/news/2010-10-04-calconnect-xix-underway-at-ibm-lotus/",
+      "title": "CalConnect XIX underway at IBM/Lotus | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XIX underway at IBM/Lotus 2010-10-04 Announcements Current events Gen"
+    },
+    {
+      "path": "/news/2010-10-05-tungle-corp-joins-calconnect/",
+      "title": "Tungle Joins The Calendaring and Scheduling Consortium | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Tungle Joins The Calendaring and Scheduling Consortium 2010-10-05 Press releases"
+    },
+    {
+      "path": "/news/2010-10-15-calconnect-has-published-an-introduction-to-internet-calendaring/",
+      "title": "CalConnect has published “An Introduction to Internet Calendaring” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect has published “An Introduction to Internet Calendaring” 2010-10-15 An"
+    },
+    {
+      "path": "/news/2010-10-15-shifting-time-zones-on-online-calendars-a-calconnect-perspective/",
+      "title": "Shifting Time Zones on Online Calendars -- A CalConnect Perspective | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Shifting Time Zones on Online Calendars -- A CalConnect Perspective 2010-10-15 G"
+    },
+    {
+      "path": "/news/2010-10-20-report-on-roundtable-xix/",
+      "title": "Report on Roundtable XIX | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Report on Roundtable XIX 2010-10-20 Announcements Current events General informa"
+    },
+    {
+      "path": "/news/2010-10-22-timetrade-systems-joins-calconnect/",
+      "title": "TimeTrade Systems Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "TimeTrade Systems Joins CalConnect 2010-10-22 Announcements Current events Gener"
+    },
+    {
+      "path": "/news/2010-10-24-member-focus-zimbra-a-vmware-division/",
+      "title": "Member Focus; Zimbra (a VMware division) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member Focus; Zimbra (a VMware division) 2010-10-24 General information Member f"
+    },
+    {
+      "path": "/news/2010-10-26-oracle-announces-oracle-communications-unified-communications-suite-7-update-1/",
+      "title": "Oracle announces Oracle Communications Unified Communications Suite 7 update 1 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Oracle announces Oracle Communications Unified Communications Suite 7 update 1 2"
+    },
+    {
+      "path": "/news/2010-10-29-observations-on-online-calendaring-and-booking/",
+      "title": "Observations on “Online calendaring and booking” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observations on “Online calendaring and booking” 2010-10-29 Current events Speci"
+    },
+    {
+      "path": "/news/2010-11-04-timezones-and-how-they-get-that-way/",
+      "title": "Timezones and how they get that way | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Timezones and how they get that way 2010-11-04 General information Special focus"
+    },
+    {
+      "path": "/news/2010-12-09-let-your-calendar-help-make-your-events-more-successful/",
+      "title": "Let Your Calendar Help Make Your Events More Successful | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Let Your Calendar Help Make Your Events More Successful 2010-12-09 General infor"
+    },
+    {
+      "path": "/news/2010-12-27-in-calendaring-success-means-the-right-thing-the-right-way/",
+      "title": "In calendaring, success means the right thing, the right way! | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "In calendaring, success means the right thing, the right way! 2010-12-27 General"
+    },
+    {
+      "path": "/news/2010-12-27-registration-has-opened-for-calconnect-xx-at-uc-berkeley-february-7-11-2011/",
+      "title": "Registration has opened for CalConnect XX at UC Berkeley, February 7-11 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration has opened for CalConnect XX at UC Berkeley, February 7-11 2011 201"
+    },
+    {
+      "path": "/news/2010/",
+      "title": "News Archive 2010 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2010 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2011-01-07-read-any-good-timezones-lately/",
+      "title": "Read any good timezones lately? | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Read any good timezones lately? 2011-01-07 General information Special focus The"
+    },
+    {
+      "path": "/news/2011-01-11-check-out-calconnect-at-calconnect-xx-in-february/",
+      "title": "Check out CalConnect at CalConnect XX in February | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Check out CalConnect at CalConnect XX in February 2011-01-11 Announcements Curre"
+    },
+    {
+      "path": "/news/2011-01-26-the-times-they-are-a-changin/",
+      "title": "“The Times, They Are a-Changin” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "“The Times, They Are a-Changin” 2011-01-26 General information Special focus The"
+    },
+    {
+      "path": "/news/2011-02-11-calconnect-xx-a-great-success/",
+      "title": "CalConnect XX a great success | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XX a great success 2011-02-11 Current events General information The "
+    },
+    {
+      "path": "/news/2011-02-16-event-publishing-extensions-to-icalendar/",
+      "title": "Event Publishing Extensions to iCalendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Event Publishing Extensions to iCalendar 2011-02-16 Announcements Current events"
+    },
+    {
+      "path": "/news/2011-02-17-calendaring-in-a-public-university/",
+      "title": "Calendaring in a Public University | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring in a Public University 2011-02-17 Current events General information"
+    },
+    {
+      "path": "/news/2011-02-24-calendaring-and-scheduling-glossary-of-terms-published/",
+      "title": "Calendaring and Scheduling Glossary of Terms published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Glossary of Terms published 2011-02-24 Announcements "
+    },
+    {
+      "path": "/news/2011-03-29-the-omni-group-joins-calconnect/",
+      "title": "The Omni Group joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The Omni Group joins CalConnect 2011-03-29 Announcements Current events Member n"
+    },
+    {
+      "path": "/news/2011-04-05-registration-is-open-for-calconnect-xxi-may-23-27-at-nasa-ames-research-center/",
+      "title": "Registration is open for CalConnect XXI May 23-27 at NASA Ames Research Center | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XXI May 23-27 at NASA Ames Research Center 2"
+    },
+    {
+      "path": "/news/2011-04-22-microsoft-announces-exchange-activesync-logo-program/",
+      "title": "Microsoft announces Exchange ActiveSync Logo Program | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Microsoft announces Exchange ActiveSync Logo Program 2011-04-22 Member news Spec"
+    },
+    {
+      "path": "/news/2011-04-25-four-weeks-to-calconnect-xxi-at-nasa-ames/",
+      "title": "Four weeks to CalConnect XXI at NASA Ames | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Four weeks to CalConnect XXI at NASA Ames 2011-04-25 Announcements Current event"
+    },
+    {
+      "path": "/news/2011-04-27-calconnect-workshop-on-tasks-wednesday-may-25-2011/",
+      "title": "CalConnect Workshop on Tasks -- Wednesday May 25, 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Workshop on Tasks -- Wednesday May 25, 2011 2011-04-27 Announcements "
+    },
+    {
+      "path": "/news/2011-05-20-calconnect-adopts-creative-commons-and-apache-licenses/",
+      "title": "CalConnect Adopts Creative Commons and Apache Licenses | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Adopts Creative Commons and Apache Licenses 2011-05-20 Announcements "
+    },
+    {
+      "path": "/news/2011-06-01-calconnect-xxi-timezones-by-reference/",
+      "title": "CalConnect XXI; Timezones by Reference | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXI; Timezones by Reference 2011-06-01 Current events Special focus T"
+    },
+    {
+      "path": "/news/2011-06-01-schedule-optimization-and-finding-habitable-planets-the-kepler-mission/",
+      "title": "Schedule optimization and finding habitable planets; The Kepler Mission | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Schedule optimization and finding habitable planets; The Kepler Mission 2011-06-"
+    },
+    {
+      "path": "/news/2011-06-17-calconnect-announces-special-registration-fees-for-calconnect-xxii-in-prague/",
+      "title": "CalConnect announces special registration fees for CalConnect XXII in Prague | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect announces special registration fees for CalConnect XXII in Prague 201"
+    },
+    {
+      "path": "/news/2011-06-20-index-to-calendaring-and-scheduling-standards/",
+      "title": "Index to Calendaring and Scheduling Standards | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Index to Calendaring and Scheduling Standards 2011-06-20 Announcements Current e"
+    },
+    {
+      "path": "/news/2011-08-04-calendar-technology-is-not-a-war/",
+      "title": "Calendar Technology is not a “War” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendar Technology is not a “War” 2011-08-04 Current events General information"
+    },
+    {
+      "path": "/news/2011-08-08-xcal-icalendar-in-xml-published-as-rfc6321/",
+      "title": "xCal -- iCalendar in XML -- published as RFC6321 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "xCal -- iCalendar in XML -- published as RFC6321 2011-08-08 Announcements Curren"
+    },
+    {
+      "path": "/news/2011-08-10-calconnect-artifacts-repository-and-icalendar-in-xml-rfc-6321-schema/",
+      "title": "CalConnect Artifacts Repository and iCalendar in XML (RFC 6321) Schema | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Artifacts Repository and iCalendar in XML (RFC 6321) Schema 2011-08-1"
+    },
+    {
+      "path": "/news/2011-08-12-calconnect-is-coming-to-europe-this-october/",
+      "title": "CalConnect is coming to Europe this October | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect is coming to Europe this October 2011-08-12 Announcements Current eve"
+    },
+    {
+      "path": "/news/2011-08-18-calconnect-will-hold-its-first-european-interoperability-test-event-and-conference-in-prague/",
+      "title": "CalConnect Will Hold its First European Interoperability Test Event and Conference in Prague | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Will Hold its First European Interoperability Test Event and Conferen"
+    },
+    {
+      "path": "/news/2011-09-01-symposia-and-workshops-at-calconnect-xxii-in-prague/",
+      "title": "Symposia and Workshops at CalConnect XXII in Prague | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Symposia and Workshops at CalConnect XXII in Prague 2011-09-01 Announcements Cur"
+    },
+    {
+      "path": "/news/2011-09-23-kerio-interview-with-dave-thewlis-calconnect-executive-director/",
+      "title": "Kerio Interview with Dave Thewlis, CalConnect Executive Director | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Kerio Interview with Dave Thewlis, CalConnect Executive Director 2011-09-23 Anno"
+    },
+    {
+      "path": "/news/2011-10-04-interoperability-testing-underway-at-calconnect-xxii/",
+      "title": "Interoperability Testing Underway at CalConnect XXII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing Underway at CalConnect XXII 2011-10-04 Announcements Sp"
+    },
+    {
+      "path": "/news/2011-10-06-calconnect-roundtable-as-of-thursday-afternoon-6-october/",
+      "title": "CalConnect Roundtable as of Thursday afternoon 6 October | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Roundtable as of Thursday afternoon 6 October 2011-10-06 Current even"
+    },
+    {
+      "path": "/news/2011-10-07-calconnect-statement-on-the-olson-timezone-database-and-related-suit/",
+      "title": "CalConnect Statement on the Olson Timezone Database and related suit | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Statement on the Olson Timezone Database and related suit 2011-10-07 "
+    },
+    {
+      "path": "/news/2011-10-07-friday-afternoon-wrapping-up-calconnect-xxii-in-prague/",
+      "title": "Friday afternoon; wrapping up CalConnect XXII in Prague | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Friday afternoon; wrapping up CalConnect XXII in Prague 2011-10-07 Announcements"
+    },
+    {
+      "path": "/news/2011-10-17-vetting-icalendar-files/",
+      "title": "Vetting iCalendar files | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Vetting iCalendar files 2011-10-17 General information Special focus The world o"
+    },
+    {
+      "path": "/news/2011-11-28-calconnect-xxiii-at-apple-in-cupertino-california-january-30-to-february-3-2012/",
+      "title": "CalConnect XXIII at Apple in Cupertino California -- January 30 to February 3, 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXIII at Apple in Cupertino California -- January 30 to February 3, 2"
+    },
+    {
+      "path": "/news/2011-12-03-calconnect-will-return-to-europe-in-autumn-2012/",
+      "title": "CalConnect will return to Europe in Autumn 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect will return to Europe in Autumn 2012 2011-12-03 Announcements General"
+    },
+    {
+      "path": "/news/2011-12-08-interoperability-testing-at-calconnect-xxiii/",
+      "title": "Interoperability Testing at CalConnect XXIII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing at CalConnect XXIII 2011-12-08 Announcements Current ev"
+    },
+    {
+      "path": "/news/2011-12-12-session-schedule-for-calconnect-xxiii-published/",
+      "title": "Session schedule for CalConnect XXIII published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Session schedule for CalConnect XXIII published 2011-12-12 Announcements Current"
+    },
+    {
+      "path": "/news/2011/",
+      "title": "News Archive 2011 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2011 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2012-01-19-calconnect-will-return-to-europe-this-autumn-calconnect-xxv-october-1-5-2012-google-zurich-switzerland/",
+      "title": "CalConnect will return to Europe this autumn CalConnect XXV, October 1-5, 2012, Google, Zurich, Switzerland | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect will return to Europe this autumn CalConnect XXV, October 1-5, 2012, "
+    },
+    {
+      "path": "/news/2012-02-07-bernard-desruisseaux-of-oracle-first-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Bernard Desruisseaux of Oracle first recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Bernard Desruisseaux of Oracle first recipient of CalConnect Distinguished Servi"
+    },
+    {
+      "path": "/news/2012-02-22-calws-soap-soap-web-services-protocol-for-calendaring-available-for-public-review/",
+      "title": "CalWS-SOAP SOAP Web Services Protocol for Calendaring available for Public Review | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalWS-SOAP SOAP Web Services Protocol for Calendaring available for Public Revie"
+    },
+    {
+      "path": "/news/2012-03-16-registration-is-open-for-calconnect-xxiv-may-21-25-20012-chattanooga-tennessee/",
+      "title": "Registration is open for CalConnect XXIV May 21-25, 20012, Chattanooga, Tennessee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XXIV May 21-25, 20012, Chattanooga, Tennesse"
+    },
+    {
+      "path": "/news/2012-03-19-interoperability-testing-at-calconnect-xxiv-may-21-23-2012/",
+      "title": "Interoperability Testing at CalConnect XXIV May 21-23 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing at CalConnect XXIV May 21-23 2012 2012-03-19 Announceme"
+    },
+    {
+      "path": "/news/2012-03-28-aol-joins-calconnect/",
+      "title": "AOL Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "AOL Joins CalConnect 2012-03-28 Announcements Current events General information"
+    },
+    {
+      "path": "/news/2012-06-05-patricia-egen-of-patricia-egen-consulting-second-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Patricia Egen of Patricia Egen Consulting Second Recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Patricia Egen of Patricia Egen Consulting Second Recipient of CalConnect Disting"
+    },
+    {
+      "path": "/news/2012-06-18-scheduling-extensions-to-caldav-published-as-rfc-6638/",
+      "title": "Scheduling Extensions to CalDAV published as RFC 6638 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Scheduling Extensions to CalDAV published as RFC 6638 2012-06-18 Announcements C"
+    },
+    {
+      "path": "/news/2012-06-22-calconnect-returns-to-europe-this-october/",
+      "title": "CalConnect Returns to Europe this October | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Returns to Europe this October 2012-06-22 Announcements Current event"
+    },
+    {
+      "path": "/news/2012-08-06-calconnect-announces-new-diverse-technical-leadership/",
+      "title": "CalConnect Announces New Diverse Technical Leadership | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces New Diverse Technical Leadership 2012-08-06 Press releases "
+    },
+    {
+      "path": "/news/2012-08-06-calconnect-launches-steering-committee/",
+      "title": "CalConnect Announces New Diverse Technical Leadership | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces New Diverse Technical Leadership 2012-08-06 Press releases "
+    },
+    {
+      "path": "/news/2012-08-09-calconnect-leadership-changes-to-board-of-directors-and-steering-committee/",
+      "title": "CalConnect Leadership Changes to Board of Directors and Steering Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Leadership Changes to Board of Directors and Steering Committee 2012-"
+    },
+    {
+      "path": "/news/2012-08-24-calconnect-is-returning-to-europe-october-1-5-2012-z-rich-switzerland-hosted-by-google/",
+      "title": "CalConnect is returning to Europe; October 1-5, 2012, Zürich, Switzerland, hosted by Google | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect is returning to Europe; October 1-5, 2012, Zürich, Switzerland, hoste"
+    },
+    {
+      "path": "/news/2012-08-30-aggregated-service-discovery/",
+      "title": "Aggregated Service Discovery | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Aggregated Service Discovery 2012-08-30 Announcements Current events General inf"
+    },
+    {
+      "path": "/news/2012-09-09-calling-all-calendaring-clients-particularly-those-in-europe/",
+      "title": "Calling All Calendaring Clients -- particularly those in Europe | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calling All Calendaring Clients -- particularly those in Europe 2012-09-09 Annou"
+    },
+    {
+      "path": "/news/2012-09-12-symposia-at-calconnect-xxv-in-zurich/",
+      "title": "Symposia at CalConnect XXV in Zurich | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Symposia at CalConnect XXV in Zurich 2012-09-12 Announcements Current events Spe"
+    },
+    {
+      "path": "/news/2012-09-27-dhl-express-joins-calconnect/",
+      "title": "DHL Express Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "DHL Express Joins CalConnect 2012-09-27 Announcements Current events General inf"
+    },
+    {
+      "path": "/news/2012-10-18-calconnect-roundtable-xxv-in-zurich/",
+      "title": "CalConnect Roundtable XXV in Zurich | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Roundtable XXV in Zurich 2012-10-18 Announcements Current events Gene"
+    },
+    {
+      "path": "/news/2012-10-18-interoperability-testing-at-calconnect-xxv-in-zurich/",
+      "title": "Interoperability Testing at CalConnect XXV in Zurich | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing at CalConnect XXV in Zurich 2012-10-18 Current events G"
+    },
+    {
+      "path": "/news/2012-10-26-vtodo-ad-hoc-committee-established/",
+      "title": "VTODO Ad Hoc Committee Established | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "VTODO Ad Hoc Committee Established 2012-10-26 Announcements Current events Gener"
+    },
+    {
+      "path": "/news/2012-11-16-interoperability-testing-at-calconnect-xxvi-january-28-30-2013/",
+      "title": "Interoperability Testing at CalConnect XXVI, January 28-30, 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing at CalConnect XXVI, January 28-30, 2013 2012-11-16 Anno"
+    },
+    {
+      "path": "/news/2012-11-16-registration-is-now-open-for-calconnect-xxvi-january-28-february-1-2013/",
+      "title": "Registration is now open for CalConnect XXVI, January 28-February 1, 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XXVI, January 28-February 1, 2013 2012-1"
+    },
+    {
+      "path": "/news/2012-12-13-calconnect-consensus-scheduling-workshop-january-30-2013-at-calconnect-roundtable-xxvi/",
+      "title": "CalConnect Consensus Scheduling Workshop -- January 30, 2013, at CalConnect Roundtable XXVI | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Consensus Scheduling Workshop -- January 30, 2013, at CalConnect Roun"
+    },
+    {
+      "path": "/news/2012-12-26-calendaring-and-scheduling-glossary-of-terms-updated/",
+      "title": "Calendaring and Scheduling Glossary of Terms Updated | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Glossary of Terms Updated 2012-12-26 Announcements Ge"
+    },
+    {
+      "path": "/news/2012/",
+      "title": "News Archive 2012 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2012 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2013-01-10-calws-soap-soap-web-services-protocol-for-calendaring-v1-0-published/",
+      "title": "CalWS-SOAP SOAP Web Services Protocol for Calendaring V1.0 published | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalWS-SOAP SOAP Web Services Protocol for Calendaring V1.0 published 2013-01-10 "
+    },
+    {
+      "path": "/news/2013-01-14-interoperable-calendaring-means-never-never-ever-having-to-enter-an-appointment-on-more-than-one-machine/",
+      "title": "Interoperable Calendaring means never, never, ever having to enter an appointment on more than one machine | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperable Calendaring means never, never, ever having to enter an appointmen"
+    },
+    {
+      "path": "/news/2013-01-23-vpoll-consensus-scheduling-component-for-icalendar/",
+      "title": "VPOLL; Consensus Scheduling Component for iCalendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "VPOLL; Consensus Scheduling Component for iCalendar 2013-01-23 Announcements Cur"
+    },
+    {
+      "path": "/news/2013-02-10-veterans-administration-medical-appointment-scheduling-contest/",
+      "title": "Veterans' Administration Medical Appointment Scheduling Contest | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Veterans' Administration Medical Appointment Scheduling Contest 2013-02-10 Annou"
+    },
+    {
+      "path": "/news/2013-02-11-calconnect-establishes-tc-tasks-technical-committee/",
+      "title": "CalConnect Establishes TC TASKS Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Establishes TC TASKS Technical Committee 2013-02-11 Announcements Cur"
+    },
+    {
+      "path": "/news/2013-02-11-calconnect-returns-to-europe-and-to-prague/",
+      "title": "CalConnect Returns to Europe and to Prague | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Returns to Europe and to Prague 2013-02-11 Announcements General info"
+    },
+    {
+      "path": "/news/2013-02-15-calconnect-calendar-developers-and-system-administrators-public-discussion-lists/",
+      "title": "CalConnect Calendar Developers and System Administrators Public Discussion Lists | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Calendar Developers and System Administrators Public Discussion Lists"
+    },
+    {
+      "path": "/news/2013-02-19-calconnect-establishes-calscale-ad-hoc-committee-to-consider-non-gregorian-calendar-rules/",
+      "title": "CalConnect establishes CALSCALE Ad Hoc Committee to consider non-Gregorian calendar rules | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect establishes CALSCALE Ad Hoc Committee to consider non-Gregorian calen"
+    },
+    {
+      "path": "/news/2013-02-22-reports-on-calconnect-xxvi/",
+      "title": "Reports on CalConnect XXVI | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Reports on CalConnect XXVI 2013-02-22 Announcements Current events General infor"
+    },
+    {
+      "path": "/news/2013-03-06-on-a-recent-petition-to-eliminate-the-time-change-caused-by-daylight-saving-time/",
+      "title": "On a recent petition to eliminate the time change caused by Daylight Saving Time | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "On a recent petition to eliminate the time change caused by Daylight Saving Time"
+    },
+    {
+      "path": "/news/2013-04-15-calconnect-announces-new-membership-categories-and-interoperability-test-event-fees/",
+      "title": "CALCONNECT ANNOUNCES NEW MEMBERSHIP CATEGORIES AND INTEROPERABILITY TEST EVENT FEES | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CALCONNECT ANNOUNCES NEW MEMBERSHIP CATEGORIES AND INTEROPERABILITY TEST EVENT F"
+    },
+    {
+      "path": "/news/2013-04-15-registration-is-open-for-calconnect-xxvii-june-3-7-2013-hosted-by-the-university-of-wisconsin-in-madison-wisconsin/",
+      "title": "REGISTRATION IS OPEN FOR CALCONNECT XXVII, JUNE 3-7, 2013, HOSTED BY THE UNIVERSITY OF WISCONSIN IN MADISON, WISCONSIN | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "REGISTRATION IS OPEN FOR CALCONNECT XXVII, JUNE 3-7, 2013, HOSTED BY THE UNIVERS"
+    },
+    {
+      "path": "/news/2013-04-17-about-calconnect-s-new-membership-categories-and-fees/",
+      "title": "About CalConnect's New Membership Categories and Fees | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "About CalConnect's New Membership Categories and Fees 2013-04-17 Announcements C"
+    },
+    {
+      "path": "/news/2013-05-02-making-digital-calendars-smarter/",
+      "title": "Making Digital Calendars Smarter | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Making Digital Calendars Smarter 2013-05-02 General information Member news The "
+    },
+    {
+      "path": "/news/2013-05-07-calconnect-welcomes-busymac/",
+      "title": "CalConnect Welcomes BusyMac | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes BusyMac 2013-05-07 Announcements General information Member "
+    },
+    {
+      "path": "/news/2013-05-15-calconnect-welcomes-schedjoules/",
+      "title": "CalConnect Welcomes SchedJoules | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes SchedJoules 2013-05-15 Announcements General information Mem"
+    },
+    {
+      "path": "/news/2013-05-21-calconnect-welcomes-software-ag/",
+      "title": "CalConnect Welcomes Software AG | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Software AG 2013-05-21 Announcements General information Mem"
+    },
+    {
+      "path": "/news/2013-05-24-7-things-you-should-know-about-tasks/",
+      "title": "7 Things You Should Know About Tasks | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Tasks 2013-05-24 Announcements General informatio"
+    },
+    {
+      "path": "/news/2013-06-06-making-google-s-caldav-and-carddav-apis-available-for-everyone/",
+      "title": "“Making Google's CalDAV and CardDAV APIs available for everyone” | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "“Making Google's CalDAV and CardDAV APIs available for everyone” 2013-06-06 Anno"
+    },
+    {
+      "path": "/news/2013-06-28-calconnect-welcomes-atlas/",
+      "title": "CalConnect Welcomes Atlas | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Atlas 2013-06-28 Announcements General information Member fo"
+    },
+    {
+      "path": "/news/2013-07-23-calconnect-the-calendaring-and-scheduling-consortium-is-returning-to-europe-for-its-third-european-event/",
+      "title": "CalConnect -- The Calendaring and Scheduling Consortium -- is returning to Europe for its third European event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect -- The Calendaring and Scheduling Consortium -- is returning to Europ"
+    },
+    {
+      "path": "/news/2013-08-13-calconnect-welcomes-ribose/",
+      "title": "CalConnect Welcomes Ribose | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Ribose 2013-08-13 Announcements General information Member f"
+    },
+    {
+      "path": "/news/2013-08-15-is-calconnect-right-for-you-are-you-right-for-calconnect/",
+      "title": "Is CalConnect Right for You? Are you Right for CalConnect? | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Is CalConnect Right for You? Are you Right for CalConnect? 2013-08-15 Announceme"
+    },
+    {
+      "path": "/news/2013-08-21-calconnect-welcomes-fruux-and-stylite/",
+      "title": "CalConnect Welcomes fruux and Stylite | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes fruux and Stylite 2013-08-21 Announcements Current events Ge"
+    },
+    {
+      "path": "/news/2013-09-26-cyrus-daboo-of-apple-third-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Cyrus Daboo of Apple Third Recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Cyrus Daboo of Apple Third Recipient of CalConnect Distinguished Service Award 2"
+    },
+    {
+      "path": "/news/2013-09-27-interoperability-testing-at-calconnect-xxviii/",
+      "title": "Interoperability Testing at CalConnect XXVIII | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interoperability Testing at CalConnect XXVIII 2013-09-27 Current events Special "
+    },
+    {
+      "path": "/news/2013-10-02-exploring-new-work-areas-for-calconnect/",
+      "title": "Exploring New Work Areas for CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Exploring New Work Areas for CalConnect 2013-10-02 Announcements Current events "
+    },
+    {
+      "path": "/news/2013-10-07-calconnect-welcomes-softly-software/",
+      "title": "CalConnect welcomes Softly Software | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect welcomes Softly Software 2013-10-07 Announcements Current events Memb"
+    },
+    {
+      "path": "/news/2013-10-09-calconnect-closes-xml-technical-committee-work-completed/",
+      "title": "CalConnect closes XML Technical Committee; work completed | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect closes XML Technical Committee; work completed 2013-10-09 Announcemen"
+    },
+    {
+      "path": "/news/2013-11-12-registration-is-open-for-calconnect-xxix-in-san-francisco-february-3-7-2014/",
+      "title": "REGISTRATION IS OPEN FOR CALCONNECT XXIX IN SAN FRANCISCO, FEBRUARY 3-7, 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "REGISTRATION IS OPEN FOR CALCONNECT XXIX IN SAN FRANCISCO, FEBRUARY 3-7, 2014 20"
+    },
+    {
+      "path": "/news/2013-11-25-calconnect-seeks-assistance-from-travel-industry-technology-experts/",
+      "title": "CalConnect seeks assistance from travel industry technology experts | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect seeks assistance from travel industry technology experts 2013-11-25 A"
+    },
+    {
+      "path": "/news/2013-12-16-calconnect-establishes-technical-committee-to-develop-push-for-caldav-and-carddav/",
+      "title": "CalConnect establishes technical committee to develop PUSH for CalDAV (and CardDAV) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect establishes technical committee to develop PUSH for CalDAV (and CardD"
+    },
+    {
+      "path": "/news/2013/",
+      "title": "News Archive 2013 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2013 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2014-01-16-calconnect-welcomes-milton-io/",
+      "title": "CalConnect Welcomes Milton.io | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Milton.io 2014-01-16 Announcements Current events General in"
+    },
+    {
+      "path": "/news/2014-01-27-a-chance-to-observe-calconnect-in-san-francisco-next-week/",
+      "title": "A chance to observe -- CalConnect in San Francisco next week | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "A chance to observe -- CalConnect in San Francisco next week 2014-01-27 Announce"
+    },
+    {
+      "path": "/news/2014-02-27-observations-from-calconnect-xxix-in-san-francisco/",
+      "title": "Observations from CalConnect XXIX in San Francisco | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observations from CalConnect XXIX in San Francisco 2014-02-27 Announcements Curr"
+    },
+    {
+      "path": "/news/2014-03-18-registration-opens-for-calconnect-xxx-at-aol-in-dulles-virginia-may-19-23-2014/",
+      "title": "Registration Opens for CalConnect XXX at AOL in Dulles, Virginia -- May 19-23 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration Opens for CalConnect XXX at AOL in Dulles, Virginia -- May 19-23 20"
+    },
+    {
+      "path": "/news/2014-05-07-calconnect-workshop-on-the-veterans-administration-scheduling-system-background-and-update/",
+      "title": "CalConnect Workshop on the Veterans Administration Scheduling System -- background and update | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Workshop on the Veterans Administration Scheduling System -- backgrou"
+    },
+    {
+      "path": "/news/2014-05-12-workshop-on-veterans-administration-scheduling-system-at-calconnect-xxx-on-may-21-2014-agenda-participants/",
+      "title": "Workshop on Veterans Administration Scheduling System at CalConnect XXX on May 21, 2014 -- Agenda & Participants | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Workshop on Veterans Administration Scheduling System at CalConnect XXX on May 2"
+    },
+    {
+      "path": "/news/2014-05-27-mimi-mugler-of-the-university-of-california-berkeley-fourth-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Mimi Mugler of the University of California, Berkeley, Fourth Recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Mimi Mugler of the University of California, Berkeley, Fourth Recipient of CalCo"
+    },
+    {
+      "path": "/news/2014-05-27-starter-list-of-caldav-and-carddav-standards-and-specifications/",
+      "title": "Starter List of CalDAV and CardDAV Standards and Specifications | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Starter List of CalDAV and CardDAV Standards and Specifications 2014-05-27 Annou"
+    },
+    {
+      "path": "/news/2014-06-10-calconnect-welcomes-medred/",
+      "title": "CalConnect welcomes MedRed | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect welcomes MedRed 2014-06-10 Announcements Current events General infor"
+    },
+    {
+      "path": "/news/2014-06-13-developers-guides-for-caldav-and-carddav-clients/",
+      "title": "Developers' Guides for CalDAV and CardDAV clients | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Developers' Guides for CalDAV and CardDAV clients 2014-06-13 Announcements Curre"
+    },
+    {
+      "path": "/news/2014-06-17-calconnect-welcomes-1-1/",
+      "title": "CalConnect Welcomes 1&1 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes 1&1 2014-06-17 Announcements Current events General informat"
+    },
+    {
+      "path": "/news/2014-06-19-rrules-and-rscale-examples-for-non-gregorian-recurring-events-in-icalendar/",
+      "title": "RRULES and RSCALE examples for Non-Gregorian Recurring Events in iCalendar | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "RRULES and RSCALE examples for Non-Gregorian Recurring Events in iCalendar 2014-"
+    },
+    {
+      "path": "/news/2014-06-24-observations-from-calconnect-xxx-in-dulles-virginia/",
+      "title": "Observations from CalConnect XXX in Dulles, Virginia | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observations from CalConnect XXX in Dulles, Virginia 2014-06-24 Announcements Cu"
+    },
+    {
+      "path": "/news/2014-07-17-calconnect-the-calendaring-and-scheduling-consortium-is-returning-to-europe-this-autumn/",
+      "title": "CalConnect -- The Calendaring and Scheduling Consortium -- is returning to Europe this autumn | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect -- The Calendaring and Scheduling Consortium -- is returning to Europ"
+    },
+    {
+      "path": "/news/2014-08-26-calconnect-welcomes-burbio/",
+      "title": "CalConnect Welcomes Burbio | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Burbio 2014-08-26 Announcements Current events General infor"
+    },
+    {
+      "path": "/news/2014-09-04-less-than-four-weeks-to-calconnect-xxxi-in-bedford-september-29-october-3-2014/",
+      "title": "Less than Four Weeks to CalConnect XXXI in Bedford, September 29 -- October 3, 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Less than Four Weeks to CalConnect XXXI in Bedford, September 29 -- October 3, 2"
+    },
+    {
+      "path": "/news/2014-09-18-calconnect-welcomes-smoothsync/",
+      "title": "CalConnect Welcomes SmoothSync | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes SmoothSync 2014-09-18 Announcements Current events General i"
+    },
+    {
+      "path": "/news/2014-10-10-mike-douglass-of-rensselaer-polytechnic-institute-fifth-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Mike Douglass of Rensselaer Polytechnic Institute Fifth Recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Mike Douglass of Rensselaer Polytechnic Institute Fifth Recipient of CalConnect "
+    },
+    {
+      "path": "/news/2014-10-20-observations-from-calconnect-xxxi-in-bedford-united-kingdom/",
+      "title": "Observations from CalConnect XXXI in Bedford, United Kingdom | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observations from CalConnect XXXI in Bedford, United Kingdom 2014-10-20 Announce"
+    },
+    {
+      "path": "/news/2014-11-17-calconnect-celebrates-its-tenth-anniversary-in-january-2015/",
+      "title": "CalConnect Celebrates its Tenth Anniversary in January 2015! | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Celebrates its Tenth Anniversary in January 2015! 2014-11-17 Announce"
+    },
+    {
+      "path": "/news/2014-12-16-calconnect-welcomes-fastmail/",
+      "title": "CalConnect Welcomes FastMail | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes FastMail 2014-12-16 Announcements Current events General inf"
+    },
+    {
+      "path": "/news/2014/",
+      "title": "News Archive 2014 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2014 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2015-01-19-only-a-week-until-calconnect-xxxii-and-our-10th-anniversary-celebration/",
+      "title": "Only a week until CalConnect XXXII and our 10th Anniversary Celebration | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only a week until CalConnect XXXII and our 10th Anniversary Celebration 2015-01-"
+    },
+    {
+      "path": "/news/2015-02-05-calconnect-welcomes-zeezide/",
+      "title": "CalConnect Welcomes ZeeZide | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes ZeeZide 2015-02-05 Announcements Current events Member news "
+    },
+    {
+      "path": "/news/2015-02-13-kerio-technologies-press-release-about-calconnect-xxxii-our-tenth-anniversary-event/",
+      "title": "Kerio Technologies Press Release about CalConnect XXXII -- our Tenth Anniversary Event | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Kerio Technologies Press Release about CalConnect XXXII -- our Tenth Anniversary"
+    },
+    {
+      "path": "/news/2015-02-19-observations-from-calconnect-xxxii-in-san-jose-california/",
+      "title": "Observations from CalConnect XXXII in San Jose, California | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Observations from CalConnect XXXII in San Jose, California 2015-02-19 Announceme"
+    },
+    {
+      "path": "/news/2015-03-16-calconnect-s-fifth-european-event-is-this-spring-you-re-invited-to-join-us-in-bucharest-romania-at-1and1-may-18-22-2015/",
+      "title": "CalConnect's fifth European event is this spring! You're invited to join us in Bucharest, Romania, at 1and1, May 18-22, 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect's fifth European event is this spring! You're invited to join us in B"
+    },
+    {
+      "path": "/news/2015-04-27-highlighted-sessions-at-the-calconnect-xxxiii-conference-in-bucharest/",
+      "title": "Highlighted Sessions at the CalConnect XXXIII Conference in Bucharest | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Highlighted Sessions at the CalConnect XXXIII Conference in Bucharest 2015-04-27"
+    },
+    {
+      "path": "/news/2015-05-04-calconnect-welcomes-jorte/",
+      "title": "CalConnect Welcomes Jorte | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Jorte 2015-05-04 Announcements General information Member ne"
+    },
+    {
+      "path": "/news/2015-06-24-calconnect-welcomes-spherical-cow-group/",
+      "title": "CalConnect Welcomes Spherical Cow Group | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Spherical Cow Group 2015-06-24 Announcements General informa"
+    },
+    {
+      "path": "/news/2015-07-22-calconnect-welcomes-open-xchange/",
+      "title": "CalConnect Welcomes Open-Xchange | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Open-Xchange 2015-07-22 Announcements General information Me"
+    },
+    {
+      "path": "/news/2015-07-30-registration-is-open-for-calconnect-xxxiv-in-amsterdam-28-september-2-october-2015/",
+      "title": "Registration is open for CalConnect XXXIV in Amsterdam 28 September -- 2 October 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XXXIV in Amsterdam 28 September -- 2 October"
+    },
+    {
+      "path": "/news/2015-09-16-highlighted-sessions-at-calconnect-xxiv-in-amsterdam/",
+      "title": "Highlighted Sessions at CalConnect XXIV in Amsterdam | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Highlighted Sessions at CalConnect XXIV in Amsterdam 2015-09-16 Announcements Cu"
+    },
+    {
+      "path": "/news/2015-11-03-registration-is-open-for-calconnect-xxxv-at-aol-in-palo-alto-california-january-11-15-2016/",
+      "title": "Registration is open for CalConnect XXXV at AOL in Palo Alto, California, January 11-15, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for CalConnect XXXV at AOL in Palo Alto, California, Januar"
+    },
+    {
+      "path": "/news/2015-12-15-calconnect-welcomes-eventable/",
+      "title": "CalConnect Welcomes Eventable | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Welcomes Eventable 2015-12-15 CalConnect Welcomes Eventable CalConnec"
+    },
+    {
+      "path": "/news/2015-12-17-only-three-weeks-to-calconnect-xxxv-january-11-15-2016/",
+      "title": "Only three weeks to CalConnect XXXV January 11-15 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only three weeks to CalConnect XXXV January 11-15 2016 2015-12-17 Announcements "
+    },
+    {
+      "path": "/news/2015/",
+      "title": "News Archive 2015 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2015 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2016-01-28-calconnect-implements-new-website/",
+      "title": "CalConnect Implements New Website | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Implements New Website 2016-01-28 Announcements Current events The wo"
+    },
+    {
+      "path": "/news/2016-02-02-calconnect-s-first-asian-event-calconnect-xxxvi-in-hong-kong/",
+      "title": "CalConnect's first Asian event; CalConnect XXXVI in Hong Kong | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect's first Asian event; CalConnect XXXVI in Hong Kong 2016-02-02 Announc"
+    },
+    {
+      "path": "/news/2016-02-28-calconnect-blog-superceded-by-new-website-news-feed/",
+      "title": "CalConnect Blog Superceded by New Website News Feed | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Blog Superceded by New Website News Feed 2016-02-28 Announcements Cur"
+    },
+    {
+      "path": "/news/2016-02-29-calconnect-specifications-in-ietf-calext-working-group-last-call/",
+      "title": "CalConnect Specifications in IETF CALEXT Working Group Last Call | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Specifications in IETF CALEXT Working Group Last Call 2016-02-29 Anno"
+    },
+    {
+      "path": "/news/2016-03-22-only-four-weeks-to-calconnect-xxxvi-in-hong-kong/",
+      "title": "Only Four Weeks To CalConnect XXXVI in Hong Kong | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only Four Weeks To CalConnect XXXVI in Hong Kong 2016-03-22 Announcements Curren"
+    },
+    {
+      "path": "/news/2016-04-02-two-calconnect-specifications-have-become-ietf-rfcs-proposed-standards/",
+      "title": "Two CalConnect Specifications have become IETF RFCs (proposed standards) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Two CalConnect Specifications have become IETF RFCs (proposed standards) 2016-04"
+    },
+    {
+      "path": "/news/2016-04-06-interview-with-ronald-tse-of-ribose-about-the-calconnect-event-in-hong-kong-in-two-weeks/",
+      "title": "Interview with Ronald Tse of Ribose about the CalConnect event in Hong Kong in two weeks | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Interview with Ronald Tse of Ribose about the CalConnect event in Hong Kong in t"
+    },
+    {
+      "path": "/news/2016-04-27-cronofy-joins-calconnect/",
+      "title": "Cronofy Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Cronofy Joins CalConnect 2016-04-27 Announcements Current events Member news Cro"
+    },
+    {
+      "path": "/news/2016-05-10-cronofy-on-joining-calconnect/",
+      "title": "Cronofy On Joining CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Cronofy On Joining CalConnect 2016-05-10 Announcements Current events Member new"
+    },
+    {
+      "path": "/news/2016-06-27-registration-open-for-calconnect-xxxvii-in-dresden-september-12-16-2016/",
+      "title": "Registration Open for CalConnect XXXVII in Dresden, September 12-16, 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration Open for CalConnect XXXVII in Dresden, September 12-16, 2016 2016-0"
+    },
+    {
+      "path": "/news/2016-07-11-announcing-the-calconnect-calendaring-developer-s-guide/",
+      "title": "Announcing the CalConnect Calendaring Developer's Guide | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Announcing the CalConnect Calendaring Developer's Guide 2016-07-11 Announcements"
+    },
+    {
+      "path": "/news/2016-07-22-calconnect-s-first-non-north-american-president/",
+      "title": "CalConnect's First non-North American President | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect's First non-North American President 2016-07-22 Announcements Current"
+    },
+    {
+      "path": "/news/2016-08-03-calconnect-revises-membership-categories-and-dues-event-fees/",
+      "title": "CalConnect Revises Membership Categories and Dues, Event Fees | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Revises Membership Categories and Dues, Event Fees 2016-08-03 Announc"
+    },
+    {
+      "path": "/news/2016-08-17-vavailability-calendar-availability-announced-as-rfc-7953/",
+      "title": "VAVAILABILITY (Calendar Availability) Announced as RFC 7953 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "VAVAILABILITY (Calendar Availability) Announced as RFC 7953 2016-08-17 Announcem"
+    },
+    {
+      "path": "/news/2016-09-20-simpliday-joins-calconnect/",
+      "title": "Simpliday joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Simpliday joins CalConnect 2016-09-20 Announcements Current events Member news S"
+    },
+    {
+      "path": "/news/2016-09-28-new-chair-of-tc-chairs/",
+      "title": "New Chair of TC CHAIRS | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "New Chair of TC CHAIRS 2016-09-28 Announcements Current events Special focus The"
+    },
+    {
+      "path": "/news/2016-10-05-from-our-president-calconnect-xxxvii-in-dresden/",
+      "title": "From Our President CalConnect XXXVII in Dresden | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "From Our President CalConnect XXXVII in Dresden 2016-10-05 Announcements Current"
+    },
+    {
+      "path": "/news/2016-10-14-caldav-and-carddav-protocol-implementations-websites-superceded/",
+      "title": "CalDAV and CardDAV Protocol/Implementations Websites Superceded | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalDAV and CardDAV Protocol/Implementations Websites Superceded 2016-10-14 Annou"
+    },
+    {
+      "path": "/news/2016-10-19-calconnect-announces-tester-technical-committee/",
+      "title": "CalConnect Announces TESTER Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces TESTER Technical Committee 2016-10-19 Announcements General"
+    },
+    {
+      "path": "/news/2016-10-26-calconnect-announces-vcard-technical-committee/",
+      "title": "CalConnect Announces VCARD Technical Committee | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces VCARD Technical Committee 2016-10-26 Announcements Current "
+    },
+    {
+      "path": "/news/2016-10-28-new-properties-for-icalendar-announced-as-rfc-7986/",
+      "title": "New Properties for iCalendar Announced as RFC 7986 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "New Properties for iCalendar Announced as RFC 7986 2016-10-28 Announcements Curr"
+    },
+    {
+      "path": "/news/2016-11-14-registration-open-for-calconnect-xxxviii-in-irvine-california-february-13-17-2017/",
+      "title": "Registration Open for CalConnect XXXVIII in Irvine, California, February 13-17, 2017 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration Open for CalConnect XXXVIII in Irvine, California, February 13-17, "
+    },
+    {
+      "path": "/news/2016-12-11-calconnect-announces-liaison-with-iso-tc-211/",
+      "title": "CalConnect Announces Liaison with ISO TC 211 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces Liaison with ISO TC 211 2016-12-11 Announcements Current ev"
+    },
+    {
+      "path": "/news/2016-12-13-after-attending-calconnect-xxxvii-in-dresden-simpliday-became-a-calconnect-member-time-to-get-to-know-simpliday-better/",
+      "title": "After attending CalConnect XXXVII in Dresden Simpliday became a CalConnect member. Time to get to know Simpliday better. | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "After attending CalConnect XXXVII in Dresden Simpliday became a CalConnect membe"
+    },
+    {
+      "path": "/news/2016/",
+      "title": "News Archive 2016 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2016 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2017-01-16-only-four-weeks-to-calconnect-xxxviii-at-university-of-california-irvine/",
+      "title": "Only four weeks to CalConnect XXXVIII at University of California Irvine | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only four weeks to CalConnect XXXVIII at University of California Irvine 2017-01"
+    },
+    {
+      "path": "/news/2017-01-24-meet-cronofy/",
+      "title": "Meet Cronofy | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Meet Cronofy 2017-01-24 General information Member focus Special focus The world"
+    },
+    {
+      "path": "/news/2017-01-30-what-is-calendar-spam/",
+      "title": "What is Calendar spam? | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "What is Calendar spam? 2017-01-30 General information Special focus The world of"
+    },
+    {
+      "path": "/news/2017-02-15-an-ode-to-webdav-caldav-and-carddav/",
+      "title": "An Ode to WebDAV, CalDAV and CardDAV | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "An Ode to WebDAV, CalDAV and CardDAV 2017-02-15 Announcements Current events Gen"
+    },
+    {
+      "path": "/news/2017-03-03-gary-schwartz-eighth-recipient-of-calconnect-distingushed-service-award/",
+      "title": "Gary Schwartz Eighth Recipient of CalConnect Distingushed Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Gary Schwartz Eighth Recipient of CalConnect Distingushed Service Award 2017-03-"
+    },
+    {
+      "path": "/news/2017-03-10-from-our-president-calconnect-xxxviii-in-irvine-california/",
+      "title": "From Our President CalConnect XXXVIII in Irvine, California | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "From Our President CalConnect XXXVIII in Irvine, California 2017-03-10 Current e"
+    },
+    {
+      "path": "/news/2017-04-12-registration-is-now-open-for-calconnect-xxxix-seattle-washington-june-12-16-2017-hosted-by-tandem/",
+      "title": "Registration is now open for CalConnect XXXIX Seattle, Washington, June 12-16, 2017, hosted by Tandem | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XXXIX Seattle, Washington, June 12-16, 2"
+    },
+    {
+      "path": "/news/2017-06-12-calconnect-to-submit-new-work-item-proposal-to-iso-tc-211/",
+      "title": "CalConnect to submit New Work Item Proposal to ISO/TC 211 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect to submit New Work Item Proposal to ISO/TC 211 2017-06-12 Announcemen"
+    },
+    {
+      "path": "/news/2017-06-29-calconnect-xxxix-in-seattle-washington/",
+      "title": "CalConnect XXXIX in Seattle, Washington | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XXXIX in Seattle, Washington 2017-06-29 Current events General inform"
+    },
+    {
+      "path": "/news/2017-07-12-egroupware-joins-calconnect/",
+      "title": "EGroupware Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "EGroupware Joins CalConnect 2017-07-12 Current events Member news EGroupware Joi"
+    },
+    {
+      "path": "/news/2017-07-20-registration-is-now-open-for-calconnect-xl-cologne-germany-september-25-29-2017-hosted-by-open-xchange/",
+      "title": "Registration is now open for CalConnect XL Cologne, Germany, September 25-29, 2017, hosted by Open-Xchange | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XL Cologne, Germany, September 25-29, 20"
+    },
+    {
+      "path": "/news/2017-07-24-ronald-tse-of-ribose-new-calconnect-director/",
+      "title": "Ronald Tse of Ribose New CalConnect Director | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ronald Tse of Ribose New CalConnect Director 2017-07-24 Announcements Current ev"
+    },
+    {
+      "path": "/news/2017-09-18-oath-joins-calconnect/",
+      "title": "Oath Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Oath Joins CalConnect 2017-09-18 Announcements Current events Member focus Membe"
+    },
+    {
+      "path": "/news/2017-09-27-mimi-mugler-an-appreciation/",
+      "title": "Mimi Mugler; An Appreciation | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Mimi Mugler; An Appreciation 2017-09-27 Special focus Mimi Mugler: An Appreciati"
+    },
+    {
+      "path": "/news/2017-11-10-calconnect-xl-hosted-by-open-xchange-in-cologne-germany/",
+      "title": "CalConnect XL hosted by Open-Xchange in Cologne Germany | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XL hosted by Open-Xchange in Cologne Germany 2017-11-10 Current event"
+    },
+    {
+      "path": "/news/2017-11-15-registration-is-now-open-for-calconnect-xli-in-sunnyvale-california-january-29-february-2-2018-hosted-by-oath/",
+      "title": "Registration is now open for CalConnect XLI in Sunnyvale, California, January 29 - February 2, 2018, hosted by Oath | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLI in Sunnyvale, California, January 29"
+    },
+    {
+      "path": "/news/2017-12-26-what-fastmail-is-up-to-at-calconnect/",
+      "title": "What FastMail is up to at CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "What FastMail is up to at CalConnect 2017-12-26 Announcements Current events Mem"
+    },
+    {
+      "path": "/news/2017/",
+      "title": "News Archive 2017 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2017 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2018-01-27-audriga-joins-calconnect/",
+      "title": "audriga Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "audriga Joins CalConnect 2018-01-27 Announcements Current events Member news The"
+    },
+    {
+      "path": "/news/2018-02-02-ken-murchison-9th-recipient-of-calconnect-distingushed-service-award/",
+      "title": "Ken Murchison 9th Recipient of CalConnect Distingushed Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ken Murchison 9th Recipient of CalConnect Distingushed Service Award 2018-02-02 "
+    },
+    {
+      "path": "/news/2018-02-28-tc-calspam-new-technical-committee-on-calendar-spam/",
+      "title": "TC CALSPAM - New Technical Committee on Calendar Spam | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "TC CALSPAM - New Technical Committee on Calendar Spam 2018-02-28 Announcements C"
+    },
+    {
+      "path": "/news/2018-03-09-registration-is-now-open-for-calconnect-xlii-in-tokyo-japan-june-4-8-2018-hosted-by-jorte/",
+      "title": "Registration is now open for CalConnect XLII in Tokyo, Japan, June 4-8, 2018, hosted by Jorte | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLII in Tokyo, Japan, June 4-8, 2018, ho"
+    },
+    {
+      "path": "/news/2018-04-02-the-challenge-of-calendaring/",
+      "title": "The Challenge of Calendaring | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The Challenge of Calendaring 2018-04-02 The world of calendaring Current events "
+    },
+    {
+      "path": "/news/2018-04-05-calconnect-m3aawg-liaison/",
+      "title": "Taking on Calendar Spam, Scheduling Developers Organization CalConnect Collaborates with Messaging Anti-Abuse M3AAWG | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Taking on Calendar Spam, Scheduling Developers Organization CalConnect Collabora"
+    },
+    {
+      "path": "/news/2018-04-05-calconnect-teams-up-with-m3aawg-to-combat-calendar-spam/",
+      "title": "CalConnect teams up with M3AAWG to combat calendar spam | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect teams up with M3AAWG to combat calendar spam 2018-04-05 Announcements"
+    },
+    {
+      "path": "/news/2018-05-17-jorte-hosts-calconnect-42/",
+      "title": "Jorte to host CalConnect 42nd meeting in Tokyo | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Jorte to host CalConnect 42nd meeting in Tokyo 2018-05-17 Press releases Jorte t"
+    },
+    {
+      "path": "/news/2018-05-29-jorte-press-release-about-calconnect-xlii-and-jedc/",
+      "title": "Jorte Press Release about CalConnect XLII and JEDC | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Jorte Press Release about CalConnect XLII and JEDC 2018-05-29 Jorte Press Releas"
+    },
+    {
+      "path": "/news/2018-07-23-calconnect-xlii-in-tokyo-and-the-data-event-summit-with-jedc/",
+      "title": "CalConnect XLII in Tokyo and the Data Event Summit with JEDC | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLII in Tokyo and the Data Event Summit with JEDC 2018-07-23 Announce"
+    },
+    {
+      "path": "/news/2018-07-24-registration-is-now-open-for-calconnect-xliii-in-karlsruhe-germany-september-24-27-2018-hosted-by-1-1/",
+      "title": "Registration is now open for CalConnect XLIII in Karlsruhe, Germany, September 24-27, 2018, hosted by 1&1 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLIII in Karlsruhe, Germany, September 2"
+    },
+    {
+      "path": "/news/2018-08-17-dhl-express-joins-calconnect/",
+      "title": "DHL Express Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "DHL Express Joins CalConnect 2018-08-17 Announcements Current events Member focu"
+    },
+    {
+      "path": "/news/2018-08-23-ribose-wins-six-gold-silver-and-bronze-stevie-awards-at-2018-international-business-awards/",
+      "title": "Ribose wins Six Gold, Silver and Bronze Stevie® Awards at 2018 International Business Awards® | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Ribose wins Six Gold, Silver and Bronze Stevie® Awards at 2018 International Bus"
+    },
+    {
+      "path": "/news/2018-09-14-only-10-days-to-calconnect-xliii-in-karlsruhe-september-24-27/",
+      "title": "Only 10 days to CalConnect XLIII in Karlsruhe September 24-27 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Only 10 days to CalConnect XLIII in Karlsruhe September 24-27 2018-09-14 Announc"
+    },
+    {
+      "path": "/news/2018-10-22-calconnect-announces-60-day-public-review-and-comment-of-calendar-spam-best-current-practices/",
+      "title": "CalConnect Announces 60 Day Public Review and Comment of Calendar Spam Best Current Practices | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Announces 60 Day Public Review and Comment of Calendar Spam Best Curr"
+    },
+    {
+      "path": "/news/2018-10-30-calconnect-calls-on-eu-to-reconsider-timeline-for-proposed-seasonal-time-changes/",
+      "title": "CalConnect calls on EU to reconsider timeline for proposed seasonal time changes | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect calls on EU to reconsider timeline for proposed seasonal time changes"
+    },
+    {
+      "path": "/news/2018-11-01-registration-is-now-open-for-calconnect-xliv-in-zurich-switzerland-february-4-8-2019-hosted-by-google/",
+      "title": "Registration is now open for CalConnect XLIV in Zurich, Switzerland, February 4-8, 2019, hosted by Google | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLIV in Zurich, Switzerland, February 4-"
+    },
+    {
+      "path": "/news/2018/",
+      "title": "News Archive 2018 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2018 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2019-01-18-calconnect-publishes-calendar-spam-best-current-practices/",
+      "title": "CalConnect publishes Calendar Spam Best Current Practices | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect publishes Calendar Spam Best Current Practices 2019-01-18 The world o"
+    },
+    {
+      "path": "/news/2019-01-21-calconnect-is-now-listed-as-an-official-international-standards-body-by-the-wto/",
+      "title": "CalConnect is now listed as an official international standards body by the WTO | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect is now listed as an official international standards body by the WTO "
+    },
+    {
+      "path": "/news/2019-03-15-findings-from-calconnect-s-eu-timezone-workshop/",
+      "title": "Findings from CalConnect's EU Timezone workshop | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Findings from CalConnect's EU Timezone workshop 2019-03-15 Press releases Findin"
+    },
+    {
+      "path": "/news/2019-04-17-registration-is-now-open-for-calconnect-xlv-in-bedford-united-kingdom-june-3-7-2019-hosted-by-youcanbook-me/",
+      "title": "Registration is now open for CalConnect XLV in Bedford, United Kingdom, June 3-7, 2019, hosted by Youcanbook.me | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLV in Bedford, United Kingdom, June 3-7"
+    },
+    {
+      "path": "/news/2019-06-13-calconnect-to-have-two-conferences-in-2020/",
+      "title": "CalConnect to have two conferences in 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect to have two conferences in 2020 2019-06-13 CalConnect to have two con"
+    },
+    {
+      "path": "/news/2019-07-30-registration-is-now-open-for-calconnect-xlvi-in-philadelphia-pennsylvania-usa-october-7-11-2019-hosted-by-fastmail/",
+      "title": "Registration is now open for CalConnect XLVI in Philadelphia, Pennsylvania USA, October 7-11, 2019, hosted by FastMail | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLVI in Philadelphia, Pennsylvania USA, "
+    },
+    {
+      "path": "/news/2019/",
+      "title": "News Archive 2019 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2019 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2020-01-07-registration-is-now-open-for-calconnect-xlvii-in-nottingham-united-kingdom-april-20-24-2020-hosted-by-cronofy/",
+      "title": "Registration is now open for CalConnect XLVII in Nottingham, United Kingdom, April 20-24, 2020, hosted by Cronofy | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for CalConnect XLVII in Nottingham, United Kingdom, Apr"
+    },
+    {
+      "path": "/news/2020-02-28-calconnect-xlvii-rescheduled-to-june-15-19-2020/",
+      "title": "CalConnect XLVII Rescheduled to June 15-19 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLVII Rescheduled to June 15-19 2020 2020-02-28 The world of calendar"
+    },
+    {
+      "path": "/news/2020-03-15-thunderbird-joins-calconnect/",
+      "title": "Thunderbird Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Thunderbird Joins CalConnect 2020-03-15 The world of calendaring General informa"
+    },
+    {
+      "path": "/news/2020-04-12-calconnect-xlvii-rescheduled-to-october-12-16-2020/",
+      "title": "CalConnect XLVII Rescheduled to October 12-16, 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect XLVII Rescheduled to October 12-16, 2020 2020-04-12 The world of cale"
+    },
+    {
+      "path": "/news/2020-05-15-calconnect-virtual-sessions-in-june/",
+      "title": "CalConnect Virtual Sessions in June | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Virtual Sessions in June 2020-05-15 The world of calendaring Special "
+    },
+    {
+      "path": "/news/2020-05-20-thomas-sch-fer-10th-recipient-of-calconnect-distinguished-service-award/",
+      "title": "Thomas Schäfer 10th Recipient of CalConnect Distinguished Service Award | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Thomas Schäfer 10th Recipient of CalConnect Distinguished Service Award 2020-05-"
+    },
+    {
+      "path": "/news/2020-07-20-calconnect-nottingham-rescheduled-to-april-19-23-2021/",
+      "title": "CalConnect Nottingham Rescheduled to April 19-23, 2021 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Nottingham Rescheduled to April 19-23, 2021 2020-07-20 The world of c"
+    },
+    {
+      "path": "/news/2020-09-08-the-university-of-wisconsin-madison-joins-calconnect/",
+      "title": "The University of Wisconsin Madison joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The University of Wisconsin Madison joins CalConnect 2020-09-08 The world of cal"
+    },
+    {
+      "path": "/news/2020-09-17-registration-is-now-open-for-the-calconnect-virtual-conference-october-12-15-2020/",
+      "title": "Registration is now open for the CalConnect Virtual Conference October 12-15, 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for the CalConnect Virtual Conference October 12-15, 20"
+    },
+    {
+      "path": "/news/2020-09-18-patricia-egen-an-appreciation/",
+      "title": "Patricia Egen, An Appreciation | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Patricia Egen, An Appreciation 2020-09-18 The world of calendaring Special focus"
+    },
+    {
+      "path": "/news/2020-10-25-calconnect-nottingham-rescheduled-to-october-18-22-2021/",
+      "title": "CalConnect Nottingham Rescheduled to October 18-22, 2021 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Nottingham Rescheduled to October 18-22, 2021 2020-10-25 The world of"
+    },
+    {
+      "path": "/news/2020-11-29-new-calconnect-membership-category-small-organizational-member/",
+      "title": "New CalConnect Membership Category; Small Organizational Member | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "New CalConnect Membership Category; Small Organizational Member 2020-11-29 Speci"
+    },
+    {
+      "path": "/news/2020-12-08-registration-is-now-open-for-the-calconnect-virtual-conference-2021-april-12-15-2021/",
+      "title": "Registration is now open for the CalConnect Virtual Conference 2021, April 12-15, 2021 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is now open for the CalConnect Virtual Conference 2021, April 12-15"
+    },
+    {
+      "path": "/news/2020/",
+      "title": "News Archive 2020 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2020 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2021-01-19-bedework-commercial-services-joins-calconnect/",
+      "title": "Bedework Commercial Services joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Bedework Commercial Services joins CalConnect 2021-01-19 The world of calendarin"
+    },
+    {
+      "path": "/news/2021-01-19-caldav-synchronizer-joins-calconnect/",
+      "title": "CalDav Synchronizer Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalDav Synchronizer Joins CalConnect 2021-01-19 The world of calendaring Member "
+    },
+    {
+      "path": "/news/2021-02-18-april-conference-schedule-and-highlighted-sessions/",
+      "title": "April Conference Schedule and Highlighted Sessions | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "April Conference Schedule and Highlighted Sessions 2021-02-18 Special focus Curr"
+    },
+    {
+      "path": "/news/2021-05-06-marketcircle-joins-calconnect/",
+      "title": "Marketcircle joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Marketcircle joins CalConnect 2021-05-06 The world of calendaring Member focus M"
+    },
+    {
+      "path": "/news/2021-07-07-conferences-rescheduled-nottingham-now-may-2022/",
+      "title": "Conferences Rescheduled; Nottingham now May 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Conferences Rescheduled; Nottingham now May 2022 2021-07-07 The world of calenda"
+    },
+    {
+      "path": "/news/2021-09-02-registration-is-open-for-the-october-2021-calconnect-virtual-conference/",
+      "title": "Registration is open for the October 2021 CalConnect Virtual Conference | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is open for the October 2021 CalConnect Virtual Conference 2021-09-"
+    },
+    {
+      "path": "/news/2021-10-14-calendar-fest-2021-call-for-contributions/",
+      "title": "Call for contributions for the CalendarFest 2021 (Autumn 2021) | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Call for contributions for the CalendarFest 2021 (Autumn 2021) 2021-10-14 The wo"
+    },
+    {
+      "path": "/news/2021-12-27-heylife-joins-calconnect/",
+      "title": "HeyLife Joins CalConnect | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "HeyLife Joins CalConnect 2021-12-27 The world of calendaring Member focus Announ"
+    },
+    {
+      "path": "/news/2021/",
+      "title": "News Archive 2021 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2021 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2022-01-20-conferences-rescheduled-again-nottingham-will-be-in-october-2022/",
+      "title": "Conferences rescheduled again; Nottingham will be in October 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Conferences rescheduled again; Nottingham will be in October 2022 2022-01-20 The"
+    },
+    {
+      "path": "/news/2022-02-17-virtual-session-caldav-standards-implementation-q-a/",
+      "title": "Virtual Session CalDAV Standards, Implementation, Q&A | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Virtual Session CalDAV Standards, Implementation, Q&A 2022-02-17 The world of ca"
+    },
+    {
+      "path": "/news/2022-03-19-registration-is-open-for-the-calconnect-virtual-conference-spring-2022/",
+      "title": "Registration is Open for the CalConnect Virtual Conference Spring 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Registration is Open for the CalConnect Virtual Conference Spring 2022 2022-03-1"
+    },
+    {
+      "path": "/news/2022-08-02-calconnect-joins-the-metaverse-standards-forum/",
+      "title": "CalConnect joins the Metaverse Standards Forum | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect joins the Metaverse Standards Forum 2022-08-02 Announcements CalConne"
+    },
+    {
+      "path": "/news/2022-09-11-establishing-tc-units-adopting-unitsml/",
+      "title": "Establishing TC UNITS and adopting UnitsML | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Establishing TC UNITS and adopting UnitsML 2022-09-11 Announcements Establishing"
+    },
+    {
+      "path": "/news/2022/",
+      "title": "News Archive 2022 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2022 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2023-01-09-a-tribute-to-dave-thewlis/",
+      "title": "A Tribute to Dave Thewlis | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "A Tribute to Dave Thewlis 2023-01-09 The world of calendaring Special focus Anno"
+    },
+    {
+      "path": "/news/2023/",
+      "title": "News Archive 2023 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2023 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2025-07-08-passing-of-dave-thewlis/",
+      "title": "The passing of Dave Thewlis | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The passing of Dave Thewlis 2025-07-08 The world of calendaring Special focus An"
+    },
+    {
+      "path": "/news/2025/",
+      "title": "News Archive 2025 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2025 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/2026-05-11-devguide-refreshed-with-new-theme/",
+      "title": "The CalConnect Developer's Guide gets a fresh new look | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The CalConnect Developer's Guide gets a fresh new look 2026-05-11 Announcements "
+    },
+    {
+      "path": "/news/2026-05-13-standards-registry-refreshed/",
+      "title": "The CalConnect Standards Registry gets a new look | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "The CalConnect Standards Registry gets a new look 2026-05-13 Announcements The w"
+    },
+    {
+      "path": "/news/2026/",
+      "title": "News Archive 2026 | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "News from 2026 Filter by category: Announcements The World of Calendaring Genera"
+    },
+    {
+      "path": "/news/announcements/",
+      "title": "announcements | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "announcements Announcements The CalConnect Standards Registry gets a new look Po"
+    },
+    {
+      "path": "/news/category/announcements/",
+      "title": "Announcements | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Category: Announcements Showing all posts in the \"announcements\" category. 2026-"
+    },
+    {
+      "path": "/news/category/current-events/",
+      "title": "Current Events | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Category: Current events Showing all posts in the \"current events\" category. 202"
+    },
+    {
+      "path": "/news/category/general-information/",
+      "title": "General Information | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Category: General information Showing all posts in the \"general information\" cat"
+    },
+    {
+      "path": "/news/category/press-releases/",
+      "title": "Press Releases | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Category: Press releases Showing all posts in the \"press releases\" category. 202"
+    },
+    {
+      "path": "/news/category/the-world-of-calendaring/",
+      "title": "The World of Calendaring | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Category: The world of calendaring Showing all posts in the \"the world of calend"
+    },
+    {
+      "path": "/news/current-events/",
+      "title": "current-events | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "current-events Current Events Registration is Open for the CalConnect Virtual Co"
+    },
+    {
+      "path": "/news/general-information/",
+      "title": "general-information | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "general-information General Information Conferences rescheduled again; Nottingha"
+    },
+    {
+      "path": "/news/member-focus/",
+      "title": "member-focus | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "member-focus Member Focus HeyLife Joins CalConnect Posted 27 Dec 2021 HeyLife, b"
+    },
+    {
+      "path": "/news/member-news/",
+      "title": "member-news | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "member-news Member News Marketcircle joins CalConnect Posted 06 May 2021 Marketc"
+    },
+    {
+      "path": "/news/press-releases/",
+      "title": "press-releases | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "press-releases Press Releases Conferences Rescheduled; Nottingham now May 2022 P"
+    },
+    {
+      "path": "/news/special-focus/",
+      "title": "special-focus | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "special-focus Special Focus The passing of Dave Thewlis Posted 08 Jul 2025 The p"
+    },
+    {
+      "path": "/news/the-world-of-calendaring/",
+      "title": "the-world-of-calendaring | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "the-world-of-calendaring The World Of Calendaring The CalConnect Standards Regis"
+    },
+    {
+      "path": "/resources/",
+      "title": "Resources | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Resources Welcome to the CalConnect resources hub. Use the sidebar to navigate t"
+    },
+    {
+      "path": "/resources/7-things-you-should-know-about/",
+      "title": "7 Things You Should Know About... | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About... General CalConnect has initiated a new series "
+    },
+    {
+      "path": "/resources/abstract-calendaring-api/",
+      "title": "7 Things You Should Know About the Abstract Calendaring API | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About the Abstract Calendaring API What is it? An abstr"
+    },
+    {
+      "path": "/resources/architectural-diagrams/",
+      "title": "Architectural and Related Diagrams | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Architectural and Related Diagrams This page links to architectural and other re"
+    },
+    {
+      "path": "/resources/bug-reporting-links/",
+      "title": "Calendaring Systems Bug Reporting | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring Systems Bug Reporting Page last updated 05 October 2015 The followin"
+    },
+    {
+      "path": "/resources/caldav-and-carddav/",
+      "title": "Starter List of CalDAV and CardDAV Standards and Specifications | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Starter List of CalDAV and CardDAV Standards and Specifications This page is int"
+    },
+    {
+      "path": "/resources/calendar-and-contacts-sharing/",
+      "title": "7 Things You Should Know About Calendar and Contacts Sharing | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Calendar and Contacts Sharing 1. What is it? Cale"
+    },
+    {
+      "path": "/resources/calendaring-standards/",
+      "title": "An Introduction to Internet Calendaring and Scheduling | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "An Introduction to Internet Calendaring and Scheduling Table of Contents Introdu"
+    },
+    {
+      "path": "/resources/calws-soap-wsdl-and-schema/",
+      "title": "CalWS-SOAP Schema | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalWS-SOAP Schema This page provides links to the XML schemas and WSDL for the C"
+    },
+    {
+      "path": "/resources/code-artifacts/",
+      "title": "Code Artifacts and Schemas | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Code Artifacts and Schemas This page provides the necessary links to CalConnect "
+    },
+    {
+      "path": "/resources/conference/",
+      "title": "Getting Started at the CalConnect Conference | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Getting Started at the CalConnect Conference This page is intended for individua"
+    },
+    {
+      "path": "/resources/consensus-scheduling/",
+      "title": "7 Things You Should Know About Consensus Scheduling | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Consensus Scheduling 1. What is it? Consensus sch"
+    },
+    {
+      "path": "/resources/daylight-saving-time/",
+      "title": "Daylight saving time and time zones | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Daylight saving time and time zones General interest CalConnect time zone discus"
+    },
+    {
+      "path": "/resources/developers-list/",
+      "title": "Calendaring and Scheduling Developers' Discussion List | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Developers' Discussion List CalConnect has implemente"
+    },
+    {
+      "path": "/resources/digital-travel-itineraries/",
+      "title": "7 Things You Should Know About Digital Travel Itineraries | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Digital Travel Itineraries 1. What is it? Itinera"
+    },
+    {
+      "path": "/resources/discussion-lists/",
+      "title": "Public Discussion Lists | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Public Discussion Lists Last updated 18 October 2018 In addition to internal dis"
+    },
+    {
+      "path": "/resources/event-reading-list/",
+      "title": "Event Reading Lists | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Event Reading Lists Last Updated September 2019 Introduction The Reading Lists a"
+    },
+    {
+      "path": "/resources/extended-daylight-saving-time-links-advisories-and-changes/",
+      "title": "Extended Daylight Saving Time Links, Advisories and Changes | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Extended Daylight Saving Time Links, Advisories and Changes This document is a c"
+    },
+    {
+      "path": "/resources/extended-daylight-saving-time-review-and-considerations/",
+      "title": "Extended Daylight Saving Time Review and Considerations | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Extended Daylight Saving Time Review and Considerations This document provides a"
+    },
+    {
+      "path": "/resources/getting-started/",
+      "title": "Getting Started | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Getting Started The Getting Started pages are intended for individuals who are n"
+    },
+    {
+      "path": "/resources/icalendar-xml-schema/",
+      "title": "iCalendar in XML Schema | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "iCalendar in XML Schema This schema set is intended to provide a full, accurate "
+    },
+    {
+      "path": "/resources/interop/",
+      "title": "Getting Started at the Interoperability Test Event and Developers Forum | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Getting Started at the Interoperability Test Event and Developers Forum Importan"
+    },
+    {
+      "path": "/resources/introduction-internet-calendaring/",
+      "title": "An Introduction to Internet Calendaring and Scheduling | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "An Introduction to Internet Calendaring and Scheduling CALCONNECT DOCUMENT CD 10"
+    },
+    {
+      "path": "/resources/member-services-and-resources/",
+      "title": "Member Services and Resources | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Member Services and Resources This is a list of external services and resources "
+    },
+    {
+      "path": "/resources/presentations/",
+      "title": "Public Presentations | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Public Presentations These Public Presentations include both CalConnect presenta"
+    },
+    {
+      "path": "/resources/public-review-and-comment/",
+      "title": "CalConnect Public Review and Comment List | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Public Review and Comment List Last Updated 15 August 2018 This publi"
+    },
+    {
+      "path": "/resources/public-review/",
+      "title": "Public Review Documents | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Public Review Documents CalConnect Public Review documents are in-progress docum"
+    },
+    {
+      "path": "/resources/push/",
+      "title": "7 Things You Should Know About Push | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Push 1. What is it? Push notifications allow serv"
+    },
+    {
+      "path": "/resources/related-blogs/",
+      "title": "Related blogs | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Related blogs Calendar Weblog http://weblogs.mozillazine.org/calendar/ A blog fo"
+    },
+    {
+      "path": "/resources/resources/",
+      "title": "Resources | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Resources Welcome to the CalConnect resources hub. Use the sidebar to navigate t"
+    },
+    {
+      "path": "/resources/sysadmin-list/",
+      "title": "Calendaring and Scheduling Sysadmin Discussion List | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Calendaring and Scheduling Sysadmin Discussion List CalConnect has implemented i"
+    },
+    {
+      "path": "/resources/tasks/",
+      "title": "7 Things You Should Know About Tasks | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "7 Things You Should Know About Tasks 1. What is it? A \"task\" is a representation"
+    },
+    {
+      "path": "/resources/time-zone-discussion/",
+      "title": "CalConnect Time Zone Discussion List | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "CalConnect Time Zone Discussion List Created 18 October 2018 CalConnect has impl"
+    },
+    {
+      "path": "/resources/timezone-changes/",
+      "title": "Timezone changes knowledge base | CalConnect: The Calendaring and Scheduling Consortium",
+      "marker": "Timezone changes knowledge base This document is supposed to be a collection for"
+    }
+  ]
+}
