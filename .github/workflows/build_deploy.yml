@@ -45,9 +45,8 @@ jobs:
       - name: Build with Astro (pagefind + NewsML emit + validate)
         run: npm run build
 
-      - name: Page parity check against legacy build
-        if: github.event_name == 'pull_request'
-        run: node scripts/parity-check.mjs || true
+      - name: Acceptance suite (route map, theme, 404, JS budget)
+        run: node tests/acceptance/run.mjs
 
       - name: Upload artifact
         # Automatically uploads an artifact from the './dist' directory
