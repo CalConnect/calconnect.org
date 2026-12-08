@@ -12,6 +12,20 @@ const { item, url } = Astro.props
 const isActive = (itemUrl: string | undefined): boolean =>
   itemUrl != null && url.replace(/\/$/, '') === itemUrl.replace(/\/$/, '')
 
+// Prefix match for `class="active"` on anchors: replicates the legacy
+// _frontend/js/navigation.js header-highlight loop, which selected every
+// `nav a[href]` (the sidebar is nested inside a <nav>) and marked anchors
+// whose href string-prefixes the current path (pagePath.indexOf(linkPath) === 0,
+// root '/' excluded). Exact match is a subset of this, so prefix is the net
+// rendered behavior of the legacy build. The collapsible open/collapsed state
+// keeps the exact-match isActive — do not widen `open` with this.
+const isActiveLink = (itemUrl: string | undefined): boolean => {
+  if (itemUrl == null) return false
+  const linkPath = itemUrl.replace(/\/$/, '')
+  if (linkPath === '') return false // root '/' never prefix-activates
+  return url.replace(/\/$/, '').indexOf(linkPath) === 0
+}
+
 const sortedDocs = () => {
   const docs = docByCollection(item.collection ?? '')
   if (item.sort_field === 'date' && item.sort_order === 'desc') {
@@ -41,12 +55,12 @@ const open =
 ---
 {item.type === 'link' || item.type == null ? (
   <li>
-    <a href={item.url} class={isActive(item.url) ? 'active' : undefined}>{item.label}</a>
+    <a href={item.url} class={isActiveLink(item.url) ? 'active' : undefined}>{item.label}</a>
   </li>
 ) : item.type === 'collection' ? (
   sortedDocs().map((doc) => (
     <li>
-      <a href={doc.url} class={isActive(doc.url) ? 'active' : undefined}>{doc.title}</a>
+      <a href={doc.url} class={isActiveLink(doc.url) ? 'active' : undefined}>{doc.title}</a>
     </li>
   ))
 ) : item.type === 'collapsible' ? (
@@ -54,14 +68,14 @@ const open =
     <span class:list={['nav-toggle', open && 'open']}>{item.label}</span>
     <ul class:list={['nav-subsection', !open && 'collapsed']}>
       {item.first_child_label && item.url && (
-        <li><a href={item.url} class={isActive(item.url) ? 'active' : undefined}>{item.first_child_label}</a></li>
+        <li><a href={item.url} class={isActiveLink(item.url) ? 'active' : undefined}>{item.first_child_label}</a></li>
       )}
       {(item.children
         ? item.children.map((child) => (
-            <li><a href={child.url} class={isActive(child.url) ? 'active' : undefined}>{child.label}</a></li>
+            <li><a href={child.url} class={isActiveLink(child.url) ? 'active' : undefined}>{child.label}</a></li>
           ))
         : filteredDocs().map((doc) => (
-            <li><a href={doc.url} class={isActive(doc.url) ? 'active' : undefined}>{doc.title}</a></li>
+            <li><a href={doc.url} class={isActiveLink(doc.url) ? 'active' : undefined}>{doc.title}</a></li>
           ))
       )}
     </ul>
