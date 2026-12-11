@@ -12,7 +12,7 @@ excerpt: Registration is now open and hotel reservations may be made for CalConn
 
 Registration is now open and hotel reservations may be made for CalConnect XXXV in Palo Alto, California, January 11-15, 2016, hosted by AOL.
 
-The CalConnect XXXV web page is located at link:{{'/calconnect35' | relative_url}}[/calconnect35] and contains hotel information and booking, airport and transfer information, meeting venue, international travel information, etc.
+The CalConnect XXXV web page is located at link:{{'/events/calconnect-xxxv-january-11-15-2016/' | relative_url}}[/calconnect35] and contains hotel information and booking, airport and transfer information, meeting venue, international travel information, etc.
 
 We have moved the event forward two weeks because the Superbowl will be in Santa Clara in early February, which means that hotel bookings are already getting difficult and rates are going up even for our new dates of 11-15 January. Therefore, if you are planning or considering coming to this event we strongly encourage you to book your hotel as soon as possible! And you are encouraged to register at the same time.
 

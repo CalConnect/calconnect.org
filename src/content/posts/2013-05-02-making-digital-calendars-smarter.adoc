@@ -14,7 +14,7 @@ Earlier this week, Jason Snell posted an article on Macworld titled http://www.m
 
 In some of these areas, CalConnect is already working to provide standards-based mechanisms which can be used to implement these and other capabilities in an interoperable way. For example, meeting overload could be a logical extension to VAVAILABILITY, which allows you to control when you are available to be scheduled, and vary when you are available by who is trying to schedule with you. Travel time and locality are both related to work we are scoping on Travel Itineraries and will be discussing at our next meeting in June. We have started looking at regenerating tasks ("`Why is this a surprise?`"), and extending the capabilities of tasks is a variety of ways.
 
-For those interested, a list of what we re currently doing is at link:{{'/currentwork' | relative_url}}[CalConnect Major Work Projects].
+For those interested, a list of what we re currently doing is at link:{{'/about/major-work-projects/' | relative_url}}[CalConnect Major Work Projects].
 
 Jason has also identified some things we hadn t thought of, and which we will look at adding to our future plans. Our thanks to him for an interesting and thought-provoking article.
 

@@ -41,9 +41,9 @@ International Visitors
 
 Citizens of the United States do not require a visa to visit Switzerland.
 
-For all others, see the Federal Office for Migration FAQ: http://www.bfm.admin.ch/content/bfm/en/home/themen/einreise/faq.html[].
+For all others, see the Federal Office for Migration FAQ: https://web.archive.org/web/20140713214716/https://www.bfm.admin.ch/content/bfm/en/home/themen/einreise/faq.html[].
 
-In particular, the "Overview of ID and visa provisions according to nationality": http://www.bfm.admin.ch/content/dam/data/migration/rechtsgrundlagen/weisungen_und_kreisschreiben/weisungen_visa/bfm-anh01-liste1_vorschriften-nach-staat-e.pdf
+In particular, the "Overview of ID and visa provisions according to nationality": https://web.archive.org/web/20120802080241/http://www.bfm.admin.ch/content/dam/data/migration/rechtsgrundlagen/weisungen_und_kreisschreiben/weisungen_visa/bfm-anh01-liste1_vorschriften-nach-staat-e.pdf
 
 [[registration]]
 == Registration Information
@@ -77,15 +77,15 @@ All prices quoted below are inclusive of service, most taxes* and VAT, and inclu
 *May not include city tax of about CHF 2.50 per day.
 
 *ENGIMATT*_(Primary hotel for CalConnect attendees)_ +
-http://www.worldhotels.com/en/Hotel-Engimatt +
+\http://www.worldhotels.com/en/Hotel-Engimatt +
 Rates from: CHF 235
 
 *B2 BOUTIQUE HOTEL & SPA* +
-http://www.synergyhotels.ch/BookNow.asp?pd=www.b2boutiquehotels.com +
+\http://www.synergyhotels.ch/BookNow.asp?pd=www.b2boutiquehotels.com +
 Rates from: CHF 280
 
 *FOUR POINTS BY SHERATON SIHLCITY* +
-http://www.starwoodhotels.com/fourpoints/property/overview/index.html?propertyID=1782 +
+https://web.archive.org/web/20170801112352/http://www.starwoodhotels.com/fourpoints/property/overview/index.html?propertyID=1782 +
 Rates from: CHF 292
 
 There are also many other hotels, short-residence apartments, and so forth a few tram stops away, and even a few about the same distance from Google as the three mentioned above. Here are a couple of walkable options; please note that we don't know anything about them but what is presented on their website.
@@ -95,7 +95,7 @@ http://www.hotel-st-georges.ch/ +
 Rates from: CHF 99; CHF 128 for en suite rooms
 
 *SEESTRASE-APARTMENTS DREI KNIGE* +
-http://www.seestrasse-apartments.ch/ +
+\http://www.seestrasse-apartments.ch/ +
 Self-catering apartments; Rates from: CHF 133.50
 
 [[test-schedule]]

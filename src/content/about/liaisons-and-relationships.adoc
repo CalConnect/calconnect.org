@@ -138,7 +138,7 @@ of ITU.
 Website: https://www.m3aawg.org/[M3AAWG]
 
 * Reciprocal Membership
-* Joint development of https://standards.calconnect.org/csd/cc-18003.html[Best Practices Document on Calendar Spam]
+* Joint development of https://standards.calconnect.org/docs/cc-r-18003/2019/[Best Practices Document on Calendar Spam]
 
 == Organization for the Advancement of Structured Information Systems (OASIS)
 

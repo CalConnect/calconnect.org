@@ -14,7 +14,7 @@ CalConnect held its thirtieth Interoperability Test Event and Conference (former
 
 The week led off with the Interoperability test Event on Monday, which had 12 participants from 9 organizations onsite. On Wednesday afternoon, the Conference opened with a very productive workshop about calendaring & scheduling in health care, which included 21 participants from 8 non-member organizations in addition to the regular conference attendees.
 
-We are very excited about the interest in the conference, and about the growing intersection between calendaring and scheduling (especially the scheduling part) and the health care sector. A brief report on the workshop and links to the presentations may be found at link:{{'/vachallengeworkshopreport' | relative_url}}[VA Scheduling System Workshop Report].
+We are very excited about the interest in the conference, and about the growing intersection between calendaring and scheduling (especially the scheduling part) and the health care sector. A brief report on the workshop and links to the presentations may be found at VA Scheduling System Workshop Report.
 
 Here's what's trending from CalConnect XXX:
 
@@ -24,7 +24,7 @@ In the weeks immediately following CalConnect XXX, two organizations which had a
 
 * http://www.1und1.de/[1&1 Internet AG]
 , based in Montbaur, Germany, attended as an observer. 1&1 offers internet and portal services to customers in Europe and elsewhere. 1&1 is a member of United Internet.
-* http://medred.com/[MedRed LLC]
+* https://web.archive.org/web/20160506124555/http://medred.com/[MedRed LLC]
 , based in Washington, DC, participated in the Health Care Scheduling Workshop at the invitation of CalConnect. MedRed led the winning proposal for the Veterans Administration Scheduling System Challenge. MedRed also registered as observers for the rest of the conference.
 
 It is always very gratifying for any organization to pick up new members, but it is especially so for us when organizations choose to join after interacting with our membership, and experiencing what CalConnect has to offer.
@@ -38,7 +38,7 @@ provided a live demo of VPOLL (consensus scheduling) interoperability across thr
 
 *Trending  Interoperability testing*
 
-The interoperability testing was very successful, with 12 participants from 9 organizations, plus two remote participants. In addition to the regular interoperability testing, the live demo (mentioned previously) was developed and tested. A more detailed accounting of the interoperability testing is available at link:{{'/eventreports#ioptestevents' | relative_url}}[CalConnect Interoperability Test Event Reports].
+The interoperability testing was very successful, with 12 participants from 9 organizations, plus two remote participants. In addition to the regular interoperability testing, the live demo (mentioned previously) was developed and tested. A more detailed accounting of the interoperability testing is available at link:{{'/events/past-events/#ioptestevents' | relative_url}}[CalConnect Interoperability Test Event Reports].
 
 *Trending  Documents, Specifcations and Standards*
 
@@ -46,10 +46,10 @@ Much of the work in CalConnect is focused on specifications to be submitted as i
 
 *Recently published CalConnect documents:*
 
-* link:{{'/conference30rpt' | relative_url}}[Report on CalConnect Conference XXX]
-* link:{{'/ioptestevent30rpt' | relative_url}}[Report on Interoperability Test Event XXX]
+* Report on CalConnect Conference XXX
+* Report on Interoperability Test Event XXX
 * link:{{'/resources/push' | relative_url}}[7 Things You Should Know About PUSH]
-* link:{{'/starterlistcaldavcarddav' | relative_url}}[Starter List of CalDAV and CardDAV Standards and Specifications]
+* link:{{'/resources/caldav-and-carddav/' | relative_url}}[Starter List of CalDAV and CardDAV Standards and Specifications]
 
 *Recently updated internet drafts and published RFCs:*
 
@@ -63,7 +63,7 @@ Much of the work in CalConnect is focused on specifications to be submitted as i
 
 *Trending  Organizationally*
 
-Mimi Mugler of the University of California, Berkeley, was the fourth recipient of the link:{{'/dsa' | relative_url}}[CalConnect Distinguished Service Award]. Ms. Mugler has represented the University of California at CalConnect since 2007. She has been active in Technical Committees, strongly representing the needs and perspectives of the user community, and has twice been Chair of the Steering Committee.
+Mimi Mugler of the University of California, Berkeley, was the fourth recipient of the link:{{'/membership/distinguished-service-award/' | relative_url}}[CalConnect Distinguished Service Award]. Ms. Mugler has represented the University of California at CalConnect since 2007. She has been active in Technical Committees, strongly representing the needs and perspectives of the user community, and has twice been Chair of the Steering Committee.
 
 Following the success of the Workshop, CalConnect plans to begin determining what is needed in existing C&S specifications, or in new specifications, to better meet the scheduling needs of health care today and in the future. We look forward to participation from the health care sector in this endeavor, both in terms of resources and the necessary expertise in the area.
 

@@ -20,15 +20,15 @@ European companies were among CalConnect's founding members in 2005; as standard
 
 *Overview*
 
-Our venue is the http://www.hotel-majestic.cz/en/index[Hotel Majestic Plaza] in Prague. Prague (Praha  the name of the city in Czech), the Capital City of the Czech Republic, is known as the pearl of Europe; it is one of the most beautiful and unspoiled cities in Europe. For six centuries it has remained nearly untouched by war, leaving intact stunning examples from the Romanesque, Gothic, Renaissance, Baroque, and Rococo architectural styles. Prague is one of Europes most charming and affordable destinations.
+Our venue is the https://web.archive.org/web/20130114080403/http://www.hotel-majestic.cz/en/index[Hotel Majestic Plaza] in Prague. Prague (Praha  the name of the city in Czech), the Capital City of the Czech Republic, is known as the pearl of Europe; it is one of the most beautiful and unspoiled cities in Europe. For six centuries it has remained nearly untouched by war, leaving intact stunning examples from the Romanesque, Gothic, Renaissance, Baroque, and Rococo architectural styles. Prague is one of Europes most charming and affordable destinations.
 
-Full information about the conference may be found at link:{{'/calconnect22' | relative_url}}[CalConnect XXII] including schedules, registration, and logistics information.
+Full information about the conference may be found at link:{{'/events/calconnect-xxii-october-3-7-2011/' | relative_url}}[CalConnect XXII] including schedules, registration, and logistics information.
 
 The first 2.5 days (Monday, Tuesday, the morning of Wednesday) will be our Interoperability Test Event. The last 2.5 days (Wednesday afternoon, Thursday and Friday) will be our Technical Conference (Roundtable) which will include workshops, symposia, and technical committee sessions: briefings on what the CalConnect technical committees are doing, and discussions of problems, alternatives, and participation in the work of the Technical Committees.
 
 *Registration and Fees*
 
-You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/regtypes' | relative_url}}[Registration and Fees] for more information and registration forms.
+You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/events/event-registration-payment/' | relative_url}}[Registration and Fees] for more information and registration forms.
 
 *Special Fees for This Event:* $350 U.S. per person to non-members to cover either the Interoperability Test Event, the Roundtable Technical Conference, or both. Non-members may always participate in the Interoperability Test Events, and may attend a single Roundtable as observers to determine if they are interested in joining CalConnect. CalConnect is also offering a special Interoperability Test Event fee of $350 for one person for non-vendor members of CalConnect.
 
@@ -36,7 +36,7 @@ We encourage you to register as soon as possible. Upon registration you will be 
 
 *Who and What is CalConnect?*
 
-As stated above, we are a collaboration between calendaring and scheduling vendors and users, established to further interoperability between calendaring and scheduling implementations, and works towards this purpose by driving the evolution of calendaring and scheduling standards through technical committee work, holding regular interoperability testing events, and hosting regular conferences, workshops and symposia focused on calendaring and scheduling. See our current member list at link:{{'/mbrlist' | relative_url}}[CalConnect Members]. Learn more about CalConnect at our link:{{'/' | relative_url}}[website] and our link:{{'/blog' | relative_url}}[blog], and from our newsletter link:{{'/minutes' | relative_url}}[CalConnect Minutes], published after each CalConnect Roundtable (conference), in particular the latest newsletter reviewing link:{{'/minutes/CalConnect%20Minutes%20Jun2011.pdf' | relative_url}}[CalConnect XXI] in May at NASA Ames. You can find out more about membership in CalConnect at link:{{'/membership' | relative_url}}[CalConnect Membership].
+As stated above, we are a collaboration between calendaring and scheduling vendors and users, established to further interoperability between calendaring and scheduling implementations, and works towards this purpose by driving the evolution of calendaring and scheduling standards through technical committee work, holding regular interoperability testing events, and hosting regular conferences, workshops and symposia focused on calendaring and scheduling. See our current member list at link:{{'/membership/' | relative_url}}[CalConnect Members]. Learn more about CalConnect at our link:{{'/' | relative_url}}[website] and our link:{{'/news/' | relative_url}}[blog], and from our newsletter link:{{'/about/policies/policies-and-procedures/' | relative_url}}[CalConnect Minutes], published after each CalConnect Roundtable (conference), in particular the latest newsletter reviewing CalConnect XXI in May at NASA Ames. You can find out more about membership in CalConnect at link:{{'/membership' | relative_url}}[CalConnect Membership].
 
 *Questions and Feedback:*
 
@@ -49,7 +49,7 @@ Please join us in Prague!
 
 *More Information:*
 
-More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/calconnect22#schedule' | relative_url}}[CalConnect XXII Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/calconnect22' | relative_url}}[CalConnect XXII].
+More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/events/calconnect-xxii-october-3-7-2011/#schedule' | relative_url}}[CalConnect XXII Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/events/calconnect-xxii-october-3-7-2011/' | relative_url}}[CalConnect XXII].
 
 *Interoperability Testing*
 
@@ -68,7 +68,7 @@ CalWS, the link:{{'/publications/CD1011%20CalWS-Rest%20Restful%20Web%20Services%
 Mobile CalDAV client/server testing +
 If there is interest, synchronization testing for mobile clients in general
 
-Please see link:{{'/iop1110' | relative_url}}[CalConnect XXII IOP Test Event] for more information.
+Please see CalConnect XXII IOP Test Event for more information.
 
 **The existing REST specification will also have a SOAP version published before October. CalWS is being developed in support of the WS Calendar specification from OASIS as part of the NIST Smart Grid initiative; however it is a general implementation of calendaring and scheduling operations via web services.
 
@@ -82,11 +82,11 @@ Tasks/VTODOs  extensions needed to calendaring standards to more fully support t
 VAVAILABILITY, consensus scheduling and Office Hours +
 CalWS (web services protocol for calendaring)  technical overview and workshop
 
-The link:{{'/calconnect22.sthml#schedule' | relative_url}}[CalConnect XXII Schedule] will be updated with the topics and speakers for the workshops and symposia as they are identified.
+The CalConnect XXII Schedule will be updated with the topics and speakers for the workshops and symposia as they are identified.
 
 *Roundtable (Technical Conference*)
 
-At each CalConnect event, the Roundtable offers an opportunity for each of the CalConnect Technical Committees to present its work, invite suggestions, and conduct open discussions with the attendees on issues or topics under deliberation in the technical committee. In order to facilitate people in North America joining the Roundtable portion of the week's events, the Roundtable sessions will be held Wednesday, Thursday and Friday afternoons, as shown in the link:{{'/calconnect22.sthml#schedule' | relative_url}}[CalConnect XXII Schedule]. The schedule includes
+At each CalConnect event, the Roundtable offers an opportunity for each of the CalConnect Technical Committees to present its work, invite suggestions, and conduct open discussions with the attendees on issues or topics under deliberation in the technical committee. In order to facilitate people in North America joining the Roundtable portion of the week's events, the Roundtable sessions will be held Wednesday, Thursday and Friday afternoons, as shown in the CalConnect XXII Schedule. The schedule includes
 
 Opening and introduction to CalConnect +
 Report from the Interoperability Test Event +

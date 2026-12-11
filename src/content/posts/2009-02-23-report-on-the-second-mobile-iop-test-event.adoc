@@ -14,6 +14,6 @@ Since its inception, CalConnect has conducted Interoperability Test Events. They
 
 Last year, however, we held our first and second Mobile Calendaring Interoperability Test Events, the first in February and the second in November. In another landmark for CalConnect, the second event was held in Plzen, Czech Republic, hosted by Kerio Technologies.
 
-The public report on this test event has just been published, and may be found at link:{{'/interop/Nov%202008%20Mobile%20Interop%20Report%20-%20Public%202-0.doc' | relative_url}}[Second Mobile Calendaring IOP Test Event].
+The public report on this test event has just been published, and may be found at link:{{'https://web.archive.org/web/20130330021338/http://www.calconnect.org/interop/Nov%202008%20Mobile%20Interop%20Report%20-%20Public%202-0.doc' | relative_url}}[Second Mobile Calendaring IOP Test Event].
 
 

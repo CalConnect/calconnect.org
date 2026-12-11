@@ -16,7 +16,7 @@ We are using the recent VA Scheduling System Contest as a jump point to explore 
 
 Please note that this information is current as of Monday 12 May 2014. We expect that there may be additions and changes to the participant list and possibly to the presenters or panelists.
 
-The workshop is open to the public by advance registration. To register please see link:{{'/workshopreg' | relative_url}}[CalConnect Workshop Registration]. Lunch will be served at 1230; the CalConnect Conference will open at 13:30 and the workshop will begin at 14:15 as noted below. For more information about the location and other details please see link:{{'/calconnect30' | relative_url}}[CalConnect Conference].
+The workshop is open to the public by advance registration. To register please see link:{{'/events/event-registration-payment/' | relative_url}}[CalConnect Workshop Registration]. Lunch will be served at 1230; the CalConnect Conference will open at 13:30 and the workshop will begin at 14:15 as noted below. For more information about the location and other details please see CalConnect Conference.
 
 *Agenda and Schedule (Workshop Only)*
 

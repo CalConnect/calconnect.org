@@ -16,7 +16,7 @@ In our conversations with Ribose's leadership, we learned that Ribose had been a
 
 CalConnect does need the "`really big players`", however one might reasonably define them, for a number of reasons, but CalConnect cannot succeed, cannot meet its mission, with only the "`really big players`", the "`really small players`", or only the "`really anything-else players`".
 
-As we note on our "`link:{{'/whyjoin' | relative_url}}[Why Join]`" page,
+As we note on our "`link:{{'/membership/why-join/' | relative_url}}[Why Join]`" page,
 
 ____
 We are a partnership between vendors of calendaring & scheduling systems and tools, and users of those tools. Our membership includes some of the world's largest software development organizations, as well as emergent vendors and startups, end user organizations, interested individuals, and research universities¦

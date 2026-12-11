@@ -17,7 +17,7 @@ excerpt: |
 
 NOTE: This is a very free translation into English of an earlier draft of the press release.
 
-PDF: link:{{ '/assets/press-releases/JortePressRelease-redrafted-v2.1.pdf' | relative_url }}[JortePressRelease-redrafted-v2.1.pdf]
+PDF: link:{{ '/docs/press-releases/JortePressRelease-redrafted-v2.1.pdf' | relative_url }}[JortePressRelease-redrafted-v2.1.pdf]
 
 *May 17, 2018*
 
@@ -126,7 +126,7 @@ by 1&1), and February 2019 in Zurich, Switzerland (hosted by Google).
 
 === CalConnect member list
 
-link:{{'/members' | relative_url}}[CalConnect members]
+link:{{'/membership/' | relative_url}}[CalConnect members]
 
 
 === Summary of the event

@@ -47,7 +47,7 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 |===
 
-*Local Information*: Our hosts have provided a website with specific local information for us including accommodation options, travel, restaurants, and a map of the central Bedford area. Please see http://calconnect31.youcanbookme.com/[]. Specific pages are also linked from the relevant sections below.
+*Local Information*: Our hosts have provided a website with specific local information for us including accommodation options, travel, restaurants, and a map of the central Bedford area. Please see https://web.archive.org/web/20190804012053/http://calconnect31.youcanbookme.com/[]. Specific pages are also linked from the relevant sections below.
 
 International Visitors
 
@@ -63,7 +63,7 @@ Please see link:{{'/events/event-registration-payment' | relative_url}}[Registra
 [[location]]
 == Location
 
-The Interoperability Test Event and the Conference will take place in the Castle Room at http://www.thehigginsbedford.org.uk[The Higgins Art Gallery and Museum], Castle Lane, Bedford, United Kingdom. The venue is a few minutes walk of the conference hotel. See http://calconnect31.youcanbookme.com/venue.html for a view of The Higgins and a map of the central Bedford area.
+The Interoperability Test Event and the Conference will take place in the Castle Room at http://www.thehigginsbedford.org.uk[The Higgins Art Gallery and Museum], Castle Lane, Bedford, United Kingdom. The venue is a few minutes walk of the conference hotel. See https://web.archive.org/web/20160326182814/http://calconnect31.youcanbookme.com/venue.html for a view of The Higgins and a map of the central Bedford area.
 
 [[transportation]]
 == Transportation
@@ -82,7 +82,7 @@ For those arriving from more distant locations, you would probably fly into eith
 
 *From London Heathrow:* There is no direct train service from Heathrow. If you wish public transportation take the London Express to Paddington Station, transfer to St. Pancras Station, and take the train north to Bedford.
 
-*Additional Information:* Our hosts have provided a page on transportation alternatives with more detailed information; see http://calconnect31.youcanbookme.com/transport.html[]. They are also willing to help arrange shared rides for those arriving at compatible times, a link is available from the page to provide them your arrival information. If a shared ride cannot be arranged, we will inform you in time to make other arrangements.
+*Additional Information:* Our hosts have provided a page on transportation alternatives with more detailed information; see https://web.archive.org/web/20160326182218/http://calconnect31.youcanbookme.com/transport.html[]. They are also willing to help arrange shared rides for those arriving at compatible times, a link is available from the page to provide them your arrival information. If a shared ride cannot be arranged, we will inform you in time to make other arrangements.
 
 *Returning from Bedford:* We will attempt to arrange shared transport back to the major departure locations after the event and will poll everyone during the week to identify departure information and sharing possibilities.
 
@@ -91,7 +91,7 @@ For those arriving from more distant locations, you would probably fly into eith
 
 The conference hotel for this event is the Bedford Swan, The Embankment, Bedford. There is no guaranteed room rate, so you may book directly via their website at http://www.bedfordswanhotel.co.uk/[]. If you wish to stay at the conference hotel we recommend booking as soon as possible; rates will undoubtedly rise closer to the event. (The hotel cancellation policy is 4 p.m. date of arrival.) The Swan is about a 5 minute walk from the conference venue.
 
-*Alternative Accommodation:* If the Swan is not available or you prefer an alternative, our hosts have provided information about several hotels and B&Bs: http://calconnect31.youcanbookme.com/accommodation.html[]. All offer free Wifi. Be sure you book a room with breakfast or plan to otherwise have breakfast before you arrive at The Higgins each morning as we are not serving breakfast at the event.
+*Alternative Accommodation:* If the Swan is not available or you prefer an alternative, our hosts have provided information about several hotels and B&Bs: https://web.archive.org/web/20160326182723/http://calconnect31.youcanbookme.com/accommodation.html[]. All offer free Wifi. Be sure you book a room with breakfast or plan to otherwise have breakfast before you arrive at The Higgins each morning as we are not serving breakfast at the event.
 
 [[test-schedule]]
 == Test Event Schedule

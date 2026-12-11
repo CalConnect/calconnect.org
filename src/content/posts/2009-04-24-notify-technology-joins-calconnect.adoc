@@ -10,6 +10,6 @@ excerpt: I'm delighted to announce that Notify Technology has joined The Calenda
 
 == Notify Technology joins CalConnect
 
-I'm delighted to announce that http://www.notifycorp.com[Notify Technology] has joined The Calendaring and Scheduling Consortium.
+I'm delighted to announce that https://web.archive.org/web/20201201080150/http://www2.notifycorp.com/[Notify Technology] has joined The Calendaring and Scheduling Consortium.
 
 

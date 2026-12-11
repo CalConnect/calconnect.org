@@ -16,7 +16,7 @@ link:{{'/events/event-registration-payment' | relative_url}}[]. Please note that
 non-members can come as observers and participate in the entire meeting.
 
 There is also a one-day registration:
-link:{{'/events/event-one-day-registration' |
+link:{{'/events/event-registration-payment/' |
 relative_url}}[/events/event-one-day-registration] - check out the schedule of
 sessions at link:{{'/events/calconnect-xliii-september-2018#conference-schedule'
 | relative_url}}[/events/calconnect-xliii-september-2018#conference-schedule] to

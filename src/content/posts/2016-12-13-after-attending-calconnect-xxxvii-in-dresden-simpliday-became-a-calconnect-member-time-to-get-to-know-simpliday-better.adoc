@@ -40,10 +40,10 @@ Simpliday was started in 2014 in Sweden by co-founders Johan Gunnars and Sebasti
 
 ==== Where can we find you online?
 
-Web: http://www.simpliday.com/[http://www.simpliday.com] +
-iTunes US store: https://itunes.apple.com/us/app/simpliday-all-in-one-calendar/id979859196?l=sv&ls=1&mt=8 +
+Web: \http://www.simpliday.com +
+iTunes US store: \https://itunes.apple.com/us/app/simpliday-all-in-one-calendar/id979859196?l=sv&ls=1&mt=8 +
 Twitter: https://twitter.com/Simpliday +
 FB: https://www.facebook.com/simpliday/ +
-Linkedin: https://www.linkedin.com/company/simpliday
+Linkedin: \https://www.linkedin.com/company/simpliday
 
 

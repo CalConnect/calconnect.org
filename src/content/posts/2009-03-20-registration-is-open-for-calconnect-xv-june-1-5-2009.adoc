@@ -12,7 +12,7 @@ excerpt: Registration is now open for CalConnect XV comprised of Roundtable XV a
 
 *Registration is now open* for CalConnect XV comprised of Roundtable XV and a CalConnect Interoperability Test Event, hosted by Oracle in Redwood Shores, California, on June 1-5, 2009.
 
-Please see link:{{'/calconnect15' | relative_url}}[CalConnect XV] for logistics information and links to registration for the Roundtable and for the CalConnect Interoperability Test Event. We will meet in the Oracle Conference Center at 350 Oracle Parkway, Redwood Shores.
+Please see link:{{'/events/calconnect-xv-june-1-5-2009/' | relative_url}}[CalConnect XV] for logistics information and links to registration for the Roundtable and for the CalConnect Interoperability Test Event. We will meet in the Oracle Conference Center at 350 Oracle Parkway, Redwood Shores.
 
 If you are planning on participating in the CalConnect Interoperability Test Event, it begins with breakfast on Monday morning the 1st at 08:00 and runs to noon on Wednesday the 3rd. As usual the Roundtable will begin with lunch at 12:30 on Wednesday the 3rd and run until early Friday afternoon the 5th.
 

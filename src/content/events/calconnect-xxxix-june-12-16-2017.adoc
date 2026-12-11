@@ -49,7 +49,7 @@ CalConnect XXXIX, consisting of a CalConnect Interoperability Test Event and Dev
 
 _Please Note: You do not need finished or polished code to participate in the testing; in fact as soon as you have something working at all, testing against other participants can help debugging and code development, especially in identifying red herrings and wrong decisions._
 
-*Public Workshop:* A link:{{"/misc/calconnect-public-workshop-june-14-2017-calconnect-xxxix-seattle/" | relative_url}}[public workshop, Introduction to Calendaring and to Scheduling], Wednesday afternoon 14 June from 14:00 to 18:00.
+*Public Workshop:* A link:{{"/events/calconnect-xxxix-june-12-16-2017/" | relative_url}}[public workshop, Introduction to Calendaring and to Scheduling], Wednesday afternoon 14 June from 14:00 to 18:00.
 
 *Conference:* The Conference will offer a variety of sessions on technical and higher-level topics, informal BOFs (Birds of a Feather sessions), plus additional sessions and committee meetings. All attending member representatives and link:{{'/events/observers' | relative_url }}[observers] are welcome.
 
@@ -57,7 +57,7 @@ The last session on Friday afternoon will be the full Plenary meeting of the Con
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 Conference Details
 
@@ -260,7 +260,7 @@ _Welcome, Logistics, Introductions_
 
 | 1400-1530
 a| Public Workshop - Introduction to Calendaring and to Scheduling +
-_Please see link:{{"/misc/calconnect-public-workshop-june-14-2017-calconnect-xxxix-seattle/" | relative_url}}[Public Workshop at CalConnect XXXIX] for details._
+_Please see link:{{"/events/calconnect-xxxix-june-12-16-2017/" | relative_url}}[Public Workshop at CalConnect XXXIX] for details._
 |
 
 | 1530-1600 | Break and Refreshments |

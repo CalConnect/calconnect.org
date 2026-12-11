@@ -83,7 +83,7 @@ Other than using a taxi between the airport and the conference hotel, taxi is a 
 [[lodging]]
 == Lodging
 
-The conference hotel for this event is the Caro Golf Hotel http://carohotel.ro/bucharest-hotels/4-star-hotel-bucharest/[].
+The conference hotel for this event is the Caro Golf Hotel https://web.archive.org/web/20160508161826/http://carohotel.ro:80/bucharest-hotels/4-star-hotel-bucharest/[].
 
 The Caro Hotel is located 500 meters from Sky Tower, so it is easy to walk between the hotel and the conference location.
 
@@ -96,7 +96,7 @@ The Caro Hotel is located 500 meters from Sky Tower, so it is easy to walk betwe
 2nd Distrrict +
 020285 Bucharest +
 Romania +
-http://carohotel.ro/bucharest-hotels/4-star-hotel-bucharest/
+https://web.archive.org/web/20160508161826/http://carohotel.ro:80/bucharest-hotels/4-star-hotel-bucharest/
 
 |===
 
@@ -139,7 +139,7 @@ As breakfast is offered by the hotel we will not be offering a breakfast at the 
 1600-1800 Testing
 
 1900-2100 Interop Test Dinner +
-_http://trattoriailcalcio.ro/barbu-vacarescu-2/[Trattoria Il Calcio]_ +
+_https://web.archive.org/web/20161025224539/http://trattoriailcalcio.ro/barbu-vacarescu-2/[Trattoria Il Calcio]_ +
 Strada Glodeni 1-3, BucureÅti 023824, Romania +
  (within the Pescariu Sports & SPA)
 .<a| *Tuesday 19 May* +
@@ -254,7 +254,7 @@ _We now have members/member reps in ten time zones and soon more. What means of 
 .<| 1930-2200
 |
 .<a| Conference Dinner^4^ +
-_http://www.carucubere.ro/en/[Caru' cu bere]_ +
+_https://web.archive.org/web/20260915001841/https://www.carucubere.ro/en/[Caru' cu bere]_ +
 Strada Stavropoleos, BucureÅti, Romania
 
 3+|

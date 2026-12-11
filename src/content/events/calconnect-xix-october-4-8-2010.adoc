@@ -37,7 +37,7 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 Please be aware that Boston Logan is an International Airport and offers direct arrivals from and departures to international locations. Manchester is a regional airport and does not offer customs and immigration services.
 
@@ -60,7 +60,7 @@ The Interoperability Test Event and the Roundtable will take place at the IBM/Lo
 
 *Airport Information:* Littleton is served by both Boston's http://www.massport.com/logan/[Boston Logan International Airport], and by Manchester, New Hampshire's https://www.flymanchester.com[Manchester Boston Regional Airport], and is approximately 30 miles from either. Logan will have more flights and possibly better fares, but it is a bit more complicated to get to and from the airport and may require more time.
 
-*Ground Transportation:* Some information on rental cars, shuttles, and public transportation is available from the airport websites. http://www.harrislimousines.com/home/[Harris Limosines] and http://www.flightlineinc.com/[Flightline Inc.] provide service from and to both airports for about $65 for Logan and $55 for Manchester one way; reservations are required. Taxi fare is approximately $75 from either airport.
+*Ground Transportation:* Some information on rental cars, shuttles, and public transportation is available from the airport websites. Harris Limosines and http://www.flightlineinc.com/[Flightline Inc.] provide service from and to both airports for about $65 for Logan and $55 for Manchester one way; reservations are required. Taxi fare is approximately $75 from either airport.
 
 From Boston you can also take the MBTA commuter rail Fitchburg line, which has a stop in Littleton about 2.5 miles from IBM and about 5 miles from the hotels. See http://www.mbta.com/schedules_and_maps/rail/lines/stations/?stopId=105[].
 
@@ -164,7 +164,7 @@ A downloadable iCalendar.ics file with the entire schedule is also available for
 1700-1800 IBM: Calendaring Overview; Engineers Q&A
 
 1830-2030 Welcome Reception^4^ +
-_http://westfordregency.com[Westford Regency, Hildreth Room]_ +
+_https://web.archive.org/web/20260815184936/https://www.westfordregency.com/[Westford Regency, Hildreth Room]_ +
 219 Littleton Road, Westford, MA
 .<a| *Thursday 7 October* +
 0800-0830 Breakfast +

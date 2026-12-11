@@ -12,14 +12,14 @@ excerpt: During the past year, calendaring has taken hold on the campus at Duke 
 
 During the past year, calendaring has taken hold on the campus at Duke University, with the launch of its institutional events calendar, Events@Duke (calendar.duke.edu), last July and the launch of a student calendar, buzz (buzz.duke.edu), this past January. To get an idea of the types of things they re doing, the following are stories about their calendaring efforts.
 
-http://www.news.duke.edu/2009/03/bedework.html A number of universities that have implemented, or are implementing, the http://www.bedework.org/bedework/[Bedework] software as their event calendars have been collaborating as they discover they share many of the same functional requirements for a public event calendar.
+http://www.news.duke.edu/2009/03/bedework.html A number of universities that have implemented, or are implementing, the Bedework software as their event calendars have been collaborating as they discover they share many of the same functional requirements for a public event calendar.
 
-http://news.duke.edu/2009/01/buzz.html Using the same Bedework software used for its institutional calendar, Duke launches an event calendar for students.
+https://web.archive.org/web/20100816153448/http://news.duke.edu/2009/01/buzz.html Using the same Bedework software used for its institutional calendar, Duke launches an event calendar for students.
 
-http://news.duke.edu/2009/02/widgets.html Facebook and Google calendar widgets add new functionality to Duke's event calendars.
+https://web.archive.org/web/20100816153834/http://news.duke.edu/2009/02/widgets.html Facebook and Google calendar widgets add new functionality to Duke's event calendars.
 
-http://news.duke.edu/2009/03/mobileinternal.html Duke introduces customized applications, including its public events calendar, for mobile devices
+https://web.archive.org/web/20100816153918/http://news.duke.edu/2009/03/mobileinternal.html Duke introduces customized applications, including its public events calendar, for mobile devices
 
-http://www.oit.duke.edu/web-multimedia/web/calendar/ Website provides Duke departments and calendar admins with tools for generating and consuming RSS and XML files of events from its calendars.
+https://web.archive.org/web/20090421155806/http://www.oit.duke.edu:80/web-multimedia/web/calendar/ Website provides Duke departments and calendar admins with tools for generating and consuming RSS and XML files of events from its calendars.
 
 

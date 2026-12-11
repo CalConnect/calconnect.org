@@ -48,10 +48,10 @@ The workshop will be held from 1:30 to 4:00 Wednesday afternoon, May 25th, at th
 
 *Registration and information:*
 
-To register for the workshop only, please see link:{{'/workshopreg' | relative_url}}[].
+To register for the workshop only, please see link:{{'/events/event-registration-payment/' | relative_url}}[].
 
-To register for the CalConnect Roundtable and/or Interoperability Test Event, please see link:{{'/regtypes' | relative_url}}[].
+To register for the CalConnect Roundtable and/or Interoperability Test Event, please see link:{{'/events/event-registration-payment/' | relative_url}}[].
 
-For more information and logistics including the location of the Conference Center, please see link:{{'/calconnect21' | relative_url}}[].
+For more information and logistics including the location of the Conference Center, please see link:{{'/events/calconnect-xxi-may-23-27-2011/' | relative_url}}[].
 
 

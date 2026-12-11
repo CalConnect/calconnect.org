@@ -19,6 +19,9 @@ const pageTitle = title ?? ''
 const raw = (description ?? SITE.description).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim()
 const metaDescription = raw.length > 160 ? raw.slice(0, 160 - 3) + '...' : raw
 const canonical = new URL(Astro.url.pathname, Astro.site).href
+// The 404 page is served for arbitrary missing paths; its own /404/ URL does
+// not exist, so it must not advertise a canonical or be indexed.
+const isNotFound = Astro.url.pathname === '/404/'
 ---
 <!DOCTYPE html>
 <html lang="en" class="">
@@ -66,11 +69,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href
       main{padding-top:64px!important}
     </style>
 
-    <link rel="canonical" href={canonical} />
+    {isNotFound ? (
+      <meta name="robots" content="noindex" />
+    ) : (
+      <>
+        <link rel="canonical" href={canonical} />
+        <meta property="og:url" content={canonical} />
+      </>
+    )}
     <link rel="alternate" type="application/atom+xml" title={SITE.shortTitle} href={`${SITE.url}/feed.xml`} />
     <meta property="og:title" content={pageTitle || SITE.title} />
     <meta property="og:description" content={metaDescription} />
-    <meta property="og:url" content={canonical} />
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE.shortTitle} />
     <meta name="twitter:card" content="summary" />

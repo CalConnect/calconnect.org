@@ -10,6 +10,6 @@ excerpt: CalConnect welcomes Oath LLC as a member of the Consortium. Oath, based
 
 == Oath Joins CalConnect
 
-CalConnect welcomes http://www.oath.com[Oath LLC] as a member of the Consortium. Oath, based in New York City, is a Verizon company formed from AOL and several other companies. AOL is now a brand of Oath, which will be the CalConnect member going forward.
+CalConnect welcomes https://web.archive.org/web/20230714004705/https://www.oath.com/[Oath LLC] as a member of the Consortium. Oath, based in New York City, is a Verizon company formed from AOL and several other companies. AOL is now a brand of Oath, which will be the CalConnect member going forward.
 
 

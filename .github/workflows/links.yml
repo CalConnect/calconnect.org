@@ -7,16 +7,18 @@ on:
     - staging
   pull_request:
 
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   link_checker:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
     steps:
     - uses: actions/checkout@v4
-
-    - uses: ruby/setup-ruby@v1
-      with:
-        ruby-version: '3.3'
-        bundler-cache: true
 
     - name: Setup Node.js
       uses: actions/setup-node@v6
@@ -42,13 +44,20 @@ jobs:
       id: lychee
       uses: lycheeverse/lychee-action@v2
       with:
-        args: --base './dist' --root-dir "$GITHUB_WORKSPACE/dist" --no-progress 'dist/**/*.html'
+        # --base resolves root-relative internal links against the built site.
+        # Never pass --root-dir here: combined with --base it turns every
+        # internal link into an unresolvable file:// URL.
+        args: --config .lychee.toml --base ./dist --no-progress 'dist/**/*.html'
         fail: false
 
-    - name: Create Issue From File
-      if: steps.lychee.outputs.exit_code != 0
+    # One rolling issue instead of a new report per run. Updates issue #129
+    # in place on every push to main (so it also reflects an all-clear); PR
+    # runs still check links but never file.
+    - name: Update rolling link report
+      if: github.event_name == 'push' && github.ref == 'refs/heads/main'
       uses: peter-evans/create-issue-from-file@v5
       with:
         title: Link Checker Report
         content-filepath: ./lychee/out.md
         labels: report, automated issue
+        issue-number: 129

@@ -44,11 +44,11 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 *Workshop on Tasks*: The workshop will be held Wednesday afternoon from 1330-1530 as part of the Roundtable; however it is open to non-Roundtable attendees by invitation and registration. The goal of the CalConnect workshop is to examine the key use cases for tasks with the goal of promoting use of iCalendar and CalDAV as a standards-based solution to task management and synchronization. We expect that extensions to both iCalendar and possibly CalDAV may be needed to support the key features that application developers require. For more information about the Workshop please see http://calconnect.wordpress.com/2011/04/27/calconnect-workshop-on-tasks-may-25-2011/[].
 
-*NASA Ames Research Center Tour*: NASA is offering us a tour of the FutureFlight Centra and Crew-Vehicle Systems Research Facility after the close of the Roundtabler on Friday afternoon. The tour will take about an hour; we will leave from the Conference Center at 1330 and we should be back before 1500. For more information about these simulation simulation labs in the Aviation Systems Division at NASA Ames see: http://www.aviationsystemsdivision.arc.nasa.gov/facilities/index[].
+*NASA Ames Research Center Tour*: NASA is offering us a tour of the FutureFlight Centra and Crew-Vehicle Systems Research Facility after the close of the Roundtabler on Friday afternoon. The tour will take about an hour; we will leave from the Conference Center at 1330 and we should be back before 1500. For more information about these simulation simulation labs in the Aviation Systems Division at NASA Ames see: \http://www.aviationsystemsdivision.arc.nasa.gov/facilities/index.
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued. San Francisco is the most practical airport for international arrivals and departures although the other two offer some international service.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued. San Francisco is the most practical airport for international arrivals and departures although the other two offer some international service.
 
 *Special Considerations for non-U.S. Citizens at NASA Ames*: NASA Ames is a government facility and has security restrictions to enter the Ames area, which includes the Conference Center. U.S. citizens and non-citizen permanent residents ("Green Card" holders) must show a Driver's License or proof of citienship and, if a non-citizen, your green card to enter. If you are not a U.S. citizen or permanent resident as defined above, you must have applied for an official visitor invitiation and visitor pass. CalConnect has initiated this process for all member representatives who may attend and who would fall into this category. *If you are considering attending CalConnect XXI, are not a U.S. citizen or permanent resident, and have not heard from us already, you must contact us immediately to apply for a visitor pass. You will not be able to enter the NASA Ames area without a visitor pass.* If you have any questions please contact Dave Thewlis at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org] as soon as possible; it can take up to 8 weeks to receive a visitor pass and we have to arrange this through NASA's international visitors department.
 
@@ -71,7 +71,7 @@ The Interoperability Test Event and the Roundtable will take place at the http:/
 [[transportation]]
 == Transportation
 
-*Airport Information:* The San Francisco Bay Area is served by three airports: http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
+*Airport Information:* The San Francisco Bay Area is served by three airports: https://web.archive.org/web/20130620231659/http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
 
 The nearest airport is San Jose Mineta International Airport, which is about 8 miles from NASA and the conference hotel. However, San Francisco International (about 30 miles) is likely to have more flights (especially more international flights) and possibly less expensive flights.
 
@@ -94,7 +94,7 @@ _Please be aware that this is a courtesy rate based on availability. It is only 
 1100 North Mathilda Avenue +
 Sunnyvale, CA 94089 +
  (408) 745-6000 +
-http://www.starwoodhotels.com/sheraton/property/overview/index.html?propertyID=754
+https://web.archive.org/web/20180214173656/http://www.starwoodhotels.com/sheraton/property/overview/index.html?propertyID=754
 
 A number of other hotels in the area are listed in the "Concierge" section of the NASA Ames Conference Center at http://naccenter.arc.nasa.gov/links.php[].
 

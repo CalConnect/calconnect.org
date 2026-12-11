@@ -14,5 +14,5 @@ excerpt: |
 *eSchool News*: A fairly in-depth article with comments from interviews
 of several Members explaining the Consortium, and the issues we are
 trying to address.
-http://www.eschoolnews.com/news/showStory.cfm?ArticleID=5489&page=1[CalConnect
+https://web.archive.org/web/20070714234655/http://www.eschoolnews.com:80/news/showStory.cfm?ArticleID=5489&page=1[CalConnect
 aims for better electronic calendars].

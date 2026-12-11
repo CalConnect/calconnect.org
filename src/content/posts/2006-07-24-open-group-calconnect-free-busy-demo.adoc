@@ -93,8 +93,8 @@ functionality and applicability of the solutions.
 A presentation describing the process and the demonstration may be found
 at:
 
-* http://www.calconnect.org/presentations/Federated or
-* http://www.opengroup.org/messaging/public/jul-2006/freebusydemo.pdf
+* link:{{'/docs/presentations/Federated FREEBUSY Demo.pdf' | relative_url}}[Federated FREEBUSY Demo] or
+* \http://www.opengroup.org/messaging/public/jul-2006/freebusydemo.pdf
 
 === The Calendaring and Scheduling Consortium (www.calconnect.org)*
 
@@ -118,7 +118,9 @@ technological university in the U.S. See http://www.rpi.edu for more information
 Rensselaer.
 
 Bedework is an open source, standards-based, calendaring system. For
-more information about Bedework, see http://www.bedework.orgTimeBridge is a venture-backed start up that is building an innovative
+more information about Bedework, see \http://www.bedework.org
+
+TimeBridge is a venture-backed start up that is building an innovative
 meeting scheduling and collaboration service for busy professionals.
 Based in San Francisco, the company is currently in stealth mode and
 expects to launch its services later this year. TimeBridge is currently

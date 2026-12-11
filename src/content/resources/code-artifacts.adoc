@@ -33,7 +33,7 @@ CalWS-SOAP service as defined in the specification
 link:{{'/publications/CD1202%20CalWS-SOAP%20SOAP%20Web%20Services%20Protocol%20for%20Calendaring%20V1.0.pdf' | relative_url }}[CD1202 CalWS-SOAP SOAP Web Services Protocol for Calendaring V1.0]. In addition
 this page provides a directory of references to the specification itself
 and related documents using
-http://www.rddl.org/[Resource Directory Description Language].
+https://web.archive.org/web/20261207233911/http://rddl.org/[Resource Directory Description Language].
 
 
 ==== Other Code Artifacts

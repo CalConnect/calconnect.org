@@ -37,7 +37,7 @@ On behalf of CalConnect, OGCIO, and Ribose,
 
 Gary Schwartz, President, https://www.calconnect.org[The Calendaring & Scheduling Consortium] (CalConnect) +
 Ir. Allen Yeung, CIO http://www.ogcio.gov.hk/[OGCIO] +
-Ronald Tse, CEO, https://www.ribose.com/home[Ribose]
+Ronald Tse, CEO, https://web.archive.org/web/20230922215155/https://www.ribose.com/home[Ribose]
 
 image::/assets/images/calconnect-hk-host-logos.png[OGCIO, Ribose, CalConnect,744,212]
 
@@ -59,7 +59,7 @@ Hong Kong Convention and Exhibition Centre +
 1 Harbour Road, Wan Chai, Hong Kong +
 Wednesday, April 20, 2016
 
-https://www.hkcec.com/sites/all/themes/hkcec/templates/venue_panorama/HKCEC_s221/S221.html[Panoramic view of Meeting Room S221]
+https://web.archive.org/web/20210509021125/https://www.hkcec.com/sites/all/themes/hkcec/templates/venue_panorama/HKCEC_s221/S221.html[Panoramic view of Meeting Room S221]
 
 [[transportation]]
 == Transportation
@@ -68,7 +68,7 @@ https://www.hkcec.com/sites/all/themes/hkcec/templates/venue_panorama/HKCEC_s221
 
 ==== dmfs GmbH (CalConnect member)
 
-http://smoothsync.org[image::/assets/images/SmoothSyncLogo.jpg[SmoothSync]]
+\image::/assets/images/SmoothSyncLogo.jpg[SmoothSync]
 
 dmfs, formerly SmoothSync, is the developer of the Android apps: CardDAV-Sync a CardDAV client to synchronize contacts, CalDAV-Sync, a CalDAV client to synchronize events and tasks, and Contact Editor Pro, a contacts editor.
 
@@ -366,7 +366,7 @@ Hon. Charles Mok, JP, Legislative Councillor (IT)]
 
 ==== Special thanks to
 
-* https://www.ida.gov.sg/[Info-communications Development Authority (IDA) of Singapore]
+* Info-communications Development Authority (IDA) of Singapore
 * http://www.cad.gov.hk/[Civil Aviation Department]
 * http://www.mtr.com.hk/[Mass Transit Railways (MTR)]
 * http://www.hongkongairport.com/[Hong Kong International Airport]

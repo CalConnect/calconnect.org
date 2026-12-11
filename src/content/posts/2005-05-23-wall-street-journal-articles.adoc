@@ -12,7 +12,7 @@ excerpt: |
 
 *May 23, 2005* +
 *Wall Street Journal Articles*: Article in the WSJ Career Journal:
-http://www.careerjournal.com/myc/officelife/20050523-wagstaff.html[WSJ
+https://web.archive.org/web/20080123123208/http://www.careerjournal.com:80/myc/officelife/20050523-wagstaff.html[WSJ
 Career Journal Article]. This was preceeded on May 20th by a Wall Street
 Journal Online Article:
 http://online.wsj.com/article_email/article_print/0,,SB111653857974538467-IZjgINklah4nZ2rZH2Ib6WJm4,00.html[WSJ

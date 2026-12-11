@@ -81,7 +81,7 @@ In recognition of the level and closeness of the joint work done by the
 OASIS WS-Calendar Technical Committee and the CalConnect XML Technical
 Committee, OASIS and CalConnect are providing press releases in
 parallel; the OASIS release may be found at
-http://www.oasis-open.org/news/oasis-news-2010-09-13.php.
+https://web.archive.org/web/20110106165902/http://www.oasis-open.org:80/news/oasis-news-2010-09-13.php.
 
 == About CalConnect
 
@@ -114,4 +114,4 @@ OASIS WS-Calendar Technical Committee +
 http://www.oasis-open.org/committees/ws-calendar/
 
 CalConnect XML Technical Committee +
-http://www.calconnect.org/tc-xml
+https://www.calconnect.org/about/technical-committees/closed-tcs/

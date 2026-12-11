@@ -20,7 +20,7 @@ This technical committee will work on improvements and extensions to iCalendar, 
 
 == Deliverables
 
-- It will provide input to maintain the lists of outstanding CalConnect internet drafts at the IETF: link:{{'/resources/ietf-submissions/' | relative_url}}[IETF Submissions].
+- It will provide input to maintain the lists of outstanding CalConnect internet drafts at the IETF: IETF Submissions.
 
 == Begin and End Dates
 

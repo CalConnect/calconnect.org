@@ -26,6 +26,6 @@ We changed the ways we charge for the Developers Forum / Test Event. Instead of 
 Conference registration fee: $450 ($495 for late registration) +
 Developer's forum registration fee: $1000 per registrant for the first two participants and $250 per registration for any additional participants.
 
-You can find the new conference fee structure link:{{'/membership-categories-and-fees' | relative_url }}[here]. The event registration fee changes will be made after CalConnect XXXVII next month.
+You can find the new conference fee structure link:{{'/membership/membership-categories-and-fees/' | relative_url }}[here]. The event registration fee changes will be made after CalConnect XXXVII next month.
 
 

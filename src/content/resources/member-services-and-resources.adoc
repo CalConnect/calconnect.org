@@ -87,7 +87,7 @@ Directors
 * *Annual Reports* folder - Annual Reports from the Executive
 Director
 
-* https://oldlistarchives.calconnect.org/[*Old List Archives*] - Archives of Mailman Discussion Lists up to November 2016.  You must
+* https://www.calconnect.org/resources/discussion-lists/[*Old List Archives*] - Archives of Mailman Discussion Lists up to November 2016.  You must
 obtain login credentials from the Executive Director to access these
 archives.
 

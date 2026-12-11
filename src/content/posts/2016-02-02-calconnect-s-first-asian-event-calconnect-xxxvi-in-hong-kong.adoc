@@ -18,6 +18,6 @@ Our regular event schedule will be modified to enable us to offer the Public Day
 
 CalConnect's Asia/Pacific presence has begun to grow, with members in Hong Kong, Japan, and Australia, and it is our intent that CalConnect XXXVI will be the first, but by no means the only, CalConnect event in Asia.
 
-We encourage CalConnect members to join us in Hong Kong, and we encourage non-members to join us as http://\calconnect.org/observer[observers] at our conference, and perhaps to observe -- or participate -- in the interoperability test event. For mroe information about the event venue (Cyberport), hotels, registration information, and schedule, please see link:{{'/events/calconnect-xxxvi-april-18-22-2016' | relative_url }}[CalConnect XXXVI].
+We encourage CalConnect members to join us in Hong Kong, and we encourage non-members to join us as https://www.calconnect.org/events/observers/[observers] at our conference, and perhaps to observe -- or participate -- in the interoperability test event. For mroe information about the event venue (Cyberport), hotels, registration information, and schedule, please see link:{{'/events/calconnect-xxxvi-april-18-22-2016' | relative_url }}[CalConnect XXXVI].
 
 

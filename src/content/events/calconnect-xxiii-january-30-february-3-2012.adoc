@@ -38,7 +38,7 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 San Francisco is the most practical airport for international arrivals and departures although the other two offer some international service.
 
@@ -57,7 +57,7 @@ The Interoperability Test Event and the Roundtable will take place at Apple head
 [[transportation]]
 == Transportation
 
-*Airport Information:* The San Francisco Bay Area is served by three airports: http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
+*Airport Information:* The San Francisco Bay Area is served by three airports: https://web.archive.org/web/20130620231659/http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
 
 Cupertino is about 30 miles south of San Francisco International Airport, and quite close to San Jose International Airport. Oakland International is on the east side of San Francisco Bay and much less convenient to the South Bay area. SFO has the most flights and airlines serving it, but you might be able to find less expensive fares via SJC or OAK.
 
@@ -189,7 +189,7 @@ _Piano Bar, First Floor, Infinite Loop 4_
 1630-1800 Steering Committee^5^
 
 1900-2200 Group Dinner^6^ +
- _http://www.californiacafe.com/losgatos/index.php[California Cafe] +
+ _https://web.archive.org/web/20120118194057/http://www.californiacafe.com/losgatos/index.php[California Cafe] +
 50 University Avenue +
 Old Town Los Gatos, CA_
 .<a| *Friday 3 February* +

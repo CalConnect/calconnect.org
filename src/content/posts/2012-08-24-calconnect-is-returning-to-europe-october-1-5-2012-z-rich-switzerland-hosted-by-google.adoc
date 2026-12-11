@@ -10,7 +10,7 @@ excerpt: Our first European conference was last October, hosted by Kerio Technol
 
 == CalConnect is returning to Europe: October 1-5, 2012, Zürich, Switzerland, hosted by Google
 
-Our first European conference was last October, hosted by Kerio Technologies in Prague. It was very successful and the European attendees encouraged us to return the following year. Therefore, link:{{'/calconnect25' | relative_url}}[CalConnect XXV] will take place in Zürich, Switzerland on October 1-5, 2012  less than six weeks from now, hosted by link:{{'http://www.google.com' | relative_url}}[Google].
+Our first European conference was last October, hosted by Kerio Technologies in Prague. It was very successful and the European attendees encouraged us to return the following year. Therefore, link:{{'/events/calconnect-xxv-october-1-5-2012/' | relative_url}}[CalConnect XXV] will take place in Zürich, Switzerland on October 1-5, 2012  less than six weeks from now, hosted by link:{{'http://www.google.com' | relative_url}}[Google].
 
 We encourage our European colleagues and others interested in Calendaring and Scheduling to join us. We re working to make this event as attractive as possible to organizations that are not currently members but have thought about exploring CalConnect, and a European event is a chance for people to participate in a CalConnect member meeting without having to incur the travel costs and time of coming to North America.
 
@@ -20,7 +20,7 @@ European companies were among CalConnect's earliest members members, and as stan
 
 *Overview*
 
-Our venue will be Google's Zürich campus at Brandschenkestrasse 110, 8002 Zürich. All events of the CalConnect week, October 1-5, except for the Monday IOP test event dinner and the Thursday Roundtable dinner will take place on Google's campus. Full information about the conference may be found at link:{{'/calconnect25' | relative_url}}[CalConnect XXV] including the week's schedules, registration, and logistics information including accommodation.
+Our venue will be Google's Zürich campus at Brandschenkestrasse 110, 8002 Zürich. All events of the CalConnect week, October 1-5, except for the Monday IOP test event dinner and the Thursday Roundtable dinner will take place on Google's campus. Full information about the conference may be found at link:{{'/events/calconnect-xxv-october-1-5-2012/' | relative_url}}[CalConnect XXV] including the week's schedules, registration, and logistics information including accommodation.
 
 Monday, Tuesday, and Wednesday morning, October 1-3, will be our Interoperability Test Event, ending with lunch on Wednesday. Wednesday afternoon (beginning with lunch), Thursday, and Friday, October 3-5, will be the Technical Conference (Roundtable) which will include workshops, symposia, and technical committee sessions: briefings on what the CalConnect technical committees are doing, and discussions of problems, alternatives, and participation in the work of the Technical Committees.
 
@@ -28,7 +28,7 @@ We are delighted to announce that Google, our host, will be actively participati
 
 *Registration and Fees*
 
-You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/regtypes' | relative_url}}[Registration and Fees] for more information and registration forms.
+You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/events/event-registration-payment/' | relative_url}}[Registration and Fees] for more information and registration forms.
 
 Special Fees for This Event: $350 U.S. per person for non-members to cover either the Interoperability Test Event, the Technical Conference, or both. (Non-members may always participate in the Interoperability Test Events, although the registration fee is usually greater for non-members), and may attend a single Roundtable as observers to determine if they are interested in joining CalConnect. CalConnect is also offering a special Interoperability Test Event fee of $350 for one person for non-vendor members of CalConnect.
 
@@ -36,11 +36,11 @@ We encourage you to register as soon as possible. Upon registration you will be 
 
 *Who and What is CalConnect?*
 
-We are a collaboration between calendaring and scheduling vendors and users, established to further interoperability between calendaring and scheduling implementations, and work towards this purpose by driving the evolution of calendaring and scheduling standards through technical committee work, holding regular interoperability testing events, and hosting regular conferences, workshops and symposia focused on calendaring and scheduling. See our current member list at link:{{'/mbrlist' | relative_url}}[CalConnect Members]. Learn more about CalConnect at our link:{{'/' | relative_url}}[website] and our link:{{'/blog' | relative_url}}, and from our newsletter link:{{'/minutes' | relative_url}}[CalConnect Minutes], published after each CalConnect Technical Conference (Roundtable). You can find out more about membership in CalConnect at link:{{'/membership' | relative_url}}[CalConnect Membership].
+We are a collaboration between calendaring and scheduling vendors and users, established to further interoperability between calendaring and scheduling implementations, and work towards this purpose by driving the evolution of calendaring and scheduling standards through technical committee work, holding regular interoperability testing events, and hosting regular conferences, workshops and symposia focused on calendaring and scheduling. See our current member list at link:{{'/membership/' | relative_url}}[CalConnect Members]. Learn more about CalConnect at our link:{{'/' | relative_url}}[website] and our link:{{'/news/' | relative_url}}, and from our newsletter link:{{'/about/policies/policies-and-procedures/' | relative_url}}[CalConnect Minutes], published after each CalConnect Technical Conference (Roundtable). You can find out more about membership in CalConnect at link:{{'/membership' | relative_url}}[CalConnect Membership].
 
 *What is CalConnect currently focused on?*
 
-You may find brief descriptions of the current work items of our Technical Committees at link:{{'/currentwork' | relative_url}}[Current Work].
+You may find brief descriptions of the current work items of our Technical Committees at link:{{'/about/major-work-projects/' | relative_url}}[Current Work].
 
 *Questions and Feedback:*
 
@@ -55,7 +55,7 @@ Please join us in Zürich!
 
 *More Information:*
 
-More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/calconnect25#schedule' | relative_url}}[CalConnect XXV Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/calconnect25' | relative_url}}[CalConnect XXV].
+More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/events/calconnect-xxv-october-1-5-2012/#schedule' | relative_url}}[CalConnect XXV Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/events/calconnect-xxv-october-1-5-2012/' | relative_url}}[CalConnect XXV].
 
 *Interoperability Testing*
 
@@ -73,7 +73,7 @@ The new Timezone Service Protocol +
 CalWS, the Web Services protocol for calendaring** +
 If there is interest, synchronization testing for mobile clients in general
 
-Please see link:{{'/iop1210' | relative_url}}[CalConnect XXV IOP Test Event] for more information.
+Please see CalConnect XXV IOP Test Event for more information.
 
 **CalWS is being developed in part to support of the WS Calendar specification from OASIS as part of the NIST Smart Grid initiative; however it is a general implementation of calendaring and scheduling operations via web services. CalWS testing is dependent upon at least two implementations participating.
 
@@ -86,7 +86,7 @@ Best practices for publishing iCalendar data to ensure optimum interoperability 
 Internationalization/Localization for Calendaring data +
 Calendaring Futures and CalConnect directions
 
-The link:{{'/calconnect25#schedule' | relative_url}}[CalConnect XXV Schedule] will be updated with the topics and speakers for the workshops and symposia as they are identified.
+The link:{{'/events/calconnect-xxv-october-1-5-2012/#schedule' | relative_url}}[CalConnect XXV Schedule] will be updated with the topics and speakers for the workshops and symposia as they are identified.
 
 *Roundtable (Technical Conference)*
 

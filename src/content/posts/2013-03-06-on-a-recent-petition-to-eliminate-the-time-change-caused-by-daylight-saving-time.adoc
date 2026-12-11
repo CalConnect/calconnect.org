@@ -10,7 +10,7 @@ excerpt: A petition has been initiated on the White House petition site to elimi
 
 == On a recent petition to eliminate the time change caused by Daylight Saving Time
 
-A petition has been initiated on the https://petitions.whitehouse.gov/petition/eliminate-bi-annual-time-change-caused-daylight-savings-time/ShChxpKh[White House petition site] to eliminate the twice-yearly time shift caused by Daylight Saving Time, either by eliminating it completely or imposing it all year.
+A petition has been initiated on the White House petition site to eliminate the twice-yearly time shift caused by Daylight Saving Time, either by eliminating it completely or imposing it all year.
 
 CalConnect has no stance either for or against the suggestion itself. However, we strongly advise that any decision to change the current DST rules be made long in advance to allow enough time for the necessary changes to software and computer systems which accommodate DST.
 
@@ -27,7 +27,7 @@ two months in the year, regions of the US will have a local time one hour
 different than similar regions in other countries.
 ____
 
-The law allowed 18 months before the new rules went into effect in March of 2007. During that time, CalConnect published a link:{{'/dstreview' | relative_url}}[Review and Considerations] document and followed it with a set of link:{{'/dstlinks' | relative_url}}[Links, Advisories and Changes], noting:
+The law allowed 18 months before the new rules went into effect in March of 2007. During that time, CalConnect published a link:{{'/resources/daylight-saving-time/' | relative_url}}[Review and Considerations] document and followed it with a set of link:{{'/resources/daylight-saving-time/' | relative_url}}[Links, Advisories and Changes], noting:
 
 ____
 This document is a compilation of links to vendor-provided advisories, technical notes, change documents, and the like. Its primary purpose is to try and consolidate in one place links to references for Calendaring and Scheduling systems and major underlying operating systems, but links for related products and services will be provided when possible.

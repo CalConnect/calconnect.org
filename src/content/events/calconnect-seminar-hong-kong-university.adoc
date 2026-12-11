@@ -95,7 +95,7 @@ Hon. Charles Mok, JP, Legislative Councillor (IT)]
 
 ==== Special thanks to
 
-* https://www.ida.gov.sg/[Info-communications Development Authority (IDA) of Singapore]
+* Info-communications Development Authority (IDA) of Singapore
 * http://www.cad.gov.hk/[Civil Aviation Department]
 * http://www.mtr.com.hk/[Mass Transit Railways (MTR)]
 * http://www.hongkongairport.com/[Hong Kong International Airport]

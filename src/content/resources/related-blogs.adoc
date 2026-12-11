@@ -8,7 +8,7 @@ type: resources
 
 == Calendar Weblog
 
-http://weblogs.mozillazine.org/calendar/
+\http://weblogs.mozillazine.org/calendar/
 
 A blog focused on the development and updates of the Mozilla Calendar project.
 

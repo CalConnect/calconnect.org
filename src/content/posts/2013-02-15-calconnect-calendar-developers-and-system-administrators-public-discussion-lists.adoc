@@ -14,13 +14,13 @@ CalConnect offers two general public discussion lists for calendaring and schedu
 
 CalConnect public discussion lists are moderated, and new subscription requests must be approved to be activated. Only subscribers may post to lists, or receive postings from the list. The list archives are publicly available.
 
-link:{{'/caldeveloperlist' | relative_url}}[Calendar and Scheduling Developer List]
+link:{{'/resources/discussion-lists/' | relative_url}}[Calendar and Scheduling Developer List]
 
 CalConnect has implemented this public discussion list (mailto:caldeveloper-l@lists.calconnect.org[caldeveloper-l@lists.calconnect.org]) for discussion of calendaring and scheduling developers  issues and questions. The Charter and Rules of Use for this list are given on the list's web page at the link above. We invite all calendar developers and other interested parties to subscribe to this list and make use of it.
 
 The primary audience and expected participants are calendaring and scheduling system developers, and others working on calendaring-related and scheduling-related projects. However, the list is open to any and all participants that agree to and adhere to the rules of use.
 
-link:{{'/caladminlist' | relative_url}}[Calendaring and Scheduling Sysadmin List]
+link:{{'/resources/discussion-lists/' | relative_url}}[Calendaring and Scheduling Sysadmin List]
 
 The Calendaring and Scheduling Admin Mailing List (mailto:caladmin-l@lists.calconnect.org[caladmin-l@lists.calconnect.org]) exists to foster discussion about all aspects of calendaring and scheduling system administration and management. This includes, but is not limited to, C&S platforms and applications, emerging C&S standards, message flows, access control, unsolicited or bulk agenda invitations (SPCAL), account management, virus vectors, disaster recovery, and interactions with closely related collaborative technologies.
 

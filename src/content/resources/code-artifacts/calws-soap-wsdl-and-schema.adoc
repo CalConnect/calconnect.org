@@ -34,7 +34,7 @@ These files are available from the CalConnect GitHub repositories.
 
 == Additional Information
 
-This page uses http://www.rddl.org/[Resource Directory Description Language]
+This page uses https://web.archive.org/web/20261207233911/http://rddl.org/[Resource Directory Description Language]
 to provide a directory of references to the specification itself and
 related documents.
 

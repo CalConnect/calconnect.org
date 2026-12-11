@@ -17,4 +17,4 @@ Educause recently interviewed Gary Schwartz, the Director of
 Communications and Middleware Technologies at the Rensselaer Polytechnic
 Institute, about their Bedework open source calendar project. Listen to
 the podcast at:
-http://www.podzinger.com/results.jsp?q=bedework&s=PZSID_pod1_0_8_0003&sname=&col=en-all-pod-ep&il=en&format=xml[Gary Schwartz Interview].
+Gary Schwartz Interview.

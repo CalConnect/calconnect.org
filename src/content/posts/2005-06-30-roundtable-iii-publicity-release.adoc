@@ -14,5 +14,5 @@ excerpt: |
 *Roundtable III Publicity Release*: The publicity release issued by the
 Consortium following Roundtable III at Duke University, 1-3 June, 2005:
 
-HTML: link:{{'/news/2005/06/30/roundtable-iii-publicity-release' | relative_url }}[Roundtable III Publicity Release].
+HTML: link:{{'/news/2005-06-30-roundtable-iii-publicity-release/' | relative_url }}[Roundtable III Publicity Release].
 

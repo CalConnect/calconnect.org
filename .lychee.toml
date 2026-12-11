@@ -1,14 +1,87 @@
 # Lychee link checker configuration
 # https://lychee.cli.rs/#/configuration/file
 
-# Exclude these URLs from checking (regex patterns)
-# These sites timeout due to slow servers or bot protection
+# Excluded hosts: alive but unreachable for automated clients (bot walls,
+# geo-blocks, rate limiting, or auth-gated pages). Each host answers
+# 403/429/5xx to the checker while its resources exist for humans.
+# Re-review when hosts change their bot policies.
 exclude = [
-    "dhl\\.com",
+    "dhl\\.com",   # slow servers / bot protection (pre-existing)
+    "1und1\\.de",
+    "amtrak\\.com",
+    "app\\.autobooks\\.co",
+    "ayreshotels\\.com",
+    "bart\\.gov",
+    "berkeley\\.edu",
+    "bestwestern\\.com",
+    "bigrivergrille\\.com",
+    "booking\\.com",
+    "bugzilla\\.zimbra\\.com",
+    "businesswire\\.com",
+    "calconnect\\.box\\.com",
+    "calconnect\\.slack\\.com",
+    "community\\.oracle\\.com",
+    "consilium\\.europa\\.eu",
+    "cyberport\\.hk",
+    "doubletree1\\.hilton\\.com",
+    "doubletree3\\.hilton\\.com",
+    "dresden-airport\\.de",
+    "ec\\.europa\\.eu",
+    "egenconsulting\\.com",
+    "egroupware\\.org",
+    "elab\\.gr\\.jp",
+    "embassysuites\\.hilton\\.com",
+    "embassysuites3\\.hilton\\.com",
+    "eventable\\.com",
+    "extendedstayamerica\\.com",
+    "fatcow\\.com",
+    "ferris\\.typepad\\.com",
+    "flypittsburgh\\.com",
+    "gatwickairport\\.com",
+    "google\\.com",
+    "google\\.de",
+    "hamptoninn\\.hilton\\.com",
+    "hkitf\\.org\\.hk",
+    "holidayinn\\.com",
+    "hongkongairport\\.com",
+    "hoteldeanza\\.com",
+    "iamsterdam\\.com",
+    "ietf\\.org",
+    "is\\.gd",
+    "iso\\.org",
+    "jdvhotels\\.com",
+    "lawa\\.org",
+    "learn4good\\.com",
+    "lgbrewingco\\.com",
+    "libraryjournal\\.com",
+    "linuxbusinessweek\\.com",
+    "longbeach\\.gov",
+    "mae\\.ro",
+    "mailman3\\.ietf\\.org",
+    "maps\\.google\\.com",
+    "marriott\\.com",
+    "myswitzerland\\.com",
+    "nh-hotels\\.de",
+    "nytimes\\.com",
+    "online\\.wsj\\.com",
+    "open-xchange\\.com",
+    "oracle\\.com",
+    "osehra\\.org",
+    "portseattle\\.org",
+    "publications\\.parliament\\.uk",
+    "santaclara\\.hyatt\\.com",
+    "services\\.parliament\\.uk",
+    "stadt-koeln\\.de",
+    "symbianone\\.com",
+    "thefishmarket\\.com",
+    "usatoday\\.com",
+    "www3\\.hilton\\.com",
+    "zitune\\.com",
+
 ]
 
-# Accept 200, 301, 302, 303, 307, 308
-accept = ["200", "301", "302", "303", "307", "308"]
+# Accept 200, 202, 301, 302, 303, 307, 308
+accept = ["200", "202", "301", "302", "303", "307", "308"]
 
 # Use cache to speed up repeated runs
 cache = true

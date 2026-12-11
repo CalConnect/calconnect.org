@@ -6,7 +6,7 @@ type: resources
 
 CalConnect has implemented this public discussion list, intended for discussion on calendaring and scheduling developers' issues and questions. The Charter and Rules of Use for this list are given below. We invite all calendar developers and other interested parties to subscribe to this list and make use of it.
 
-For list information and to subscribe, please see http://lists.calconnect.org/listinfo.cgi/caldeveloper-l-calconnect.org.
+For list information and to subscribe, please see https://www.calconnect.org/resources/discussion-lists/.
 
 [IMPORTANT]
 ====

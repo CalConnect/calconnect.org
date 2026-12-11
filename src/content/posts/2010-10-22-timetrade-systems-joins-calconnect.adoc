@@ -10,5 +10,5 @@ excerpt: The Calendaring and Scheduling Consortium welcomes TimeTrade Systems as
 
 == TimeTrade Systems Joins CalConnect
 
-The Calendaring and Scheduling Consortium welcomes http://www.timetrade.com[TimeTrade Systems] as a member of the consortium.
+The Calendaring and Scheduling Consortium welcomes https://web.archive.org/web/20220711220225/https://www.timetrade.com/[TimeTrade Systems] as a member of the consortium.
 

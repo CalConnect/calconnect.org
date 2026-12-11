@@ -47,7 +47,7 @@ See this link for a map of the area: https://mapsengine.google.com/map/edit?hl=e
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 As noted above, San Francisco is the most practical airport for international arrivals and departures although the other two offer some international service.
 
@@ -66,7 +66,7 @@ Wednesday through Friday, comprising the last part of the test event, all 10th A
 [[transportation]]
 == Transportation
 
-*Airport Information:* The San Francisco Bay Area is served by three airports: http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
+*Airport Information:* The San Francisco Bay Area is served by three airports: https://web.archive.org/web/20130620231659/http://www.flysfo.com/default.asp[San Francisco International (SFO)], https://www.oaklandairport.com/[Oakland International (OAK)], and http://www.sjc.org/[San Jose Mineta Airport (SJC)].
 
 San Jose Mineta International Airport is the closest to Kerio Technologies and to the Hotel De Anza (which is about 3 miles from the airport). Unfortunately the hotel does not offer a shuttle service and recommends taking a taxi from the San Jose airport. San Francisco International has the most flights and airlines serving it and is probably the only realistic option for international travelers but is further from San Jose; you will need to drive or use a shuttle service. Oakland International is on the east side of San Francisco Bay and much less convenient to the South Bay area but might offer attractive fares.
 
@@ -118,7 +118,7 @@ The Interoperability Test Event begins at 0800 Monday morning and runs all day M
 1600-1800 Testing
 
 1915-2130 Interoperability Test Event Dinner +
-http://www.britanniaarmsdowntown.com/[_The Britannia Arms_] +
+https://web.archive.org/web/20250508051330/https://www.britanniaarmsdowntown.com/[_The Britannia Arms_] +
 173 W. Santa Clara Street, San Jose
 .<a| *Tuesday 27 January* +
 *Kerio Technologies, 111 N. Market Street* +
