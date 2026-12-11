@@ -24,6 +24,6 @@ With only two weeks to go before the Workshop (and CalConnect Conference), we ar
 
 The program consists of some brief presentations to introduce and contextualize healthcare scheduling, followed by a panel discussion moderated by Scott Mace, Senior Editor  Technology at HealthLeaders Media and a member of the CalConnect board of directors. Following the panel discussion is the conference reception, intended as an informal and more social opportunity to continue the engaged interaction and participation we anticipate that the Workshop will engender.
 
-It is not too late to register for the workshop. If you would like to join us, please see link:{{'/workshopreg' | relative_url}}[CalConnect Workshop Registration].
+It is not too late to register for the workshop. If you would like to join us, please see link:{{'/events/event-registration-payment/' | relative_url}}[CalConnect Workshop Registration].
 
 

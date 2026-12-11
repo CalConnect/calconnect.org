@@ -41,7 +41,7 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 Dane County Regional Airport does not offer international service, so international travelers will have to clear customs and immigration at a transit point, such as Chicago O'Hare.
 
@@ -64,9 +64,9 @@ This map shows the location of the Doubletree Hotel, the Union South Building, a
 
 *Airport Information:* Madison is served by http://www.msnairport.com[Dane County Regional Airport], which is less than ten miles from the University. This is a regional airport and most travelers will have to route though a larger airport. You may also fly to O'Hare International Airport (Chicago) and drive, but it is at least a three hour drive from the airport to Madison.
 
-*Ground Transportation:* Taxi fare between the airport and the conference hotel is approximately $20 and takes about 15 minutes. The hotel also offers a shuttle service between 7:00 a.m. and 10:30 p.m. - call the hotel at 1-608-251-5511 when you land to arrange pickup. A public metro bus is also available. See http://www.msnairport.com/guide/ground_transport.aspx[].
+*Ground Transportation:* Taxi fare between the airport and the conference hotel is approximately $20 and takes about 15 minutes. The hotel also offers a shuttle service between 7:00 a.m. and 10:30 p.m. - call the hotel at 1-608-251-5511 when you land to arrange pickup. A public metro bus is also available. See https://web.archive.org/web/20091101162014/http://www.msnairport.com:80/guide/ground_transport.aspx[].
 
-Major rental car companies are available onsite at Dane County Airport; see http://www.msnairport.com/guide/car_rentals.aspx[]. However, due to the closeness of the conference hotel and the meeting site, and the lack of available parking at the meeting site, we recommend that you not bother with a rental car at all unless you have special circumstances.
+Major rental car companies are available onsite at Dane County Airport; see https://web.archive.org/web/20091102223300/http://www.msnairport.com:80/guide/car_rentals.aspx[]. However, due to the closeness of the conference hotel and the meeting site, and the lack of available parking at the meeting site, we recommend that you not bother with a rental car at all unless you have special circumstances.
 
 [[lodging]]
 == Lodging

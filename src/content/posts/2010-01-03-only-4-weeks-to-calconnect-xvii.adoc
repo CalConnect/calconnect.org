@@ -18,5 +18,5 @@ The logistics page (see below) will be updated shortly with the actual schedule 
 
 This Interoperability Test Event will actually be comprised of both a regular IOP Test Event (we expect to be doing CardDAV testing in addition to iCalendar and CalDAV testing) and a Mobile Calendaring IOP Test Event primarily focused on calendaring via synchronization (ActiveSync and SyncML).
 
-Please see link:{{'/calconnect17' | relative_url}} for logistics and planning information, plus link:{{'/regtypes' | relative_url}}[registration links]. For more information specifically about the Mobile Interop including the testing schedule, see link:{{'/miop1002' | relative_url}}[].
+Please see link:{{'/events/calconnect-xvii-february-1-5-2010/' | relative_url}} for logistics and planning information, plus link:{{'/events/event-registration-payment/' | relative_url}}[registration links]. For more information specifically about the Mobile Interop including the testing schedule, see .
 

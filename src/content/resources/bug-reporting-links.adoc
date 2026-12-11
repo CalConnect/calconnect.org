@@ -28,7 +28,7 @@ contacts and CardDAV.
 |BusyMac does not have a formal public-facing site for reporting/tracking bugs
 at this time. Please send any bug reports to the mailto:support@busymac.com[support e-mail address].
 
-|*CMU* |http://cyrusimap.org[Cyrus] | https://git.cyrus.foundation/maniphest/[Report bugs]
+|*CMU* |http://cyrusimap.org[Cyrus] | Report bugs
 
 |*FastMail* | http://www.fastmail.com[FastMail] |File support
 ticket at http://www.fastmail.com/help/[Fastmail Help]; will be routed to
@@ -54,7 +54,7 @@ https://bugzilla.mozilla.org/enter_bug.cgi?product=Calendar[Report bugs for Ligh
 
 |*SchedJoules* |http://www.schedjoules.com[SchedJoules] | http://www.schedjoules.com/about/contact/[Contacts page], or send mailto:support@schedjoules.com[Comments and Remarks].
 
-|*SmoothSync* | https://smoothsync.org[SmoothSync], CalDAV-Sync, CardDAV-Sync |
+|*SmoothSync* | SmoothSync, CalDAV-Sync, CardDAV-Sync |
 Contact mailto:support@dmfs.org[support@dmfs.org] or mailto:support@smoothsync.org[support@smoothsync.org]. CalConnect Members may also e-mail Marten directly.
 
 |*Zimbra* | https://www.zimbra.com[Zimbra Calendar Server]

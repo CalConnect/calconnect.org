@@ -65,9 +65,9 @@ Thomas SchÃ¤fer is chair of TC chairs at CalConnect and is affiliated with 1&1
 
 Tags:
 
-link:{{'/tags/calendar' | relative_url}}[calendar]
+calendar
 
-link:{{'/tags/spam' | relative_url}}[spam]
+spam
 
-link:{{'/tags/mail' | relative_url}}[mail]
+mail
 

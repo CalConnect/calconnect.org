@@ -10,6 +10,6 @@ excerpt: CalConnect welcomes SmoothSync as a member of the Consortium. SmoothSyn
 
 == CalConnect Welcomes SmoothSync
 
-CalConnect welcomes http://smoothsync.org/test[SmoothSync] as a member of the Consortium. SmoothSync, based in Dresden, Germany, offers a synchronization tool for Android apps syncing with iCloud and Yahoo.
+CalConnect welcomes https://web.archive.org/web/20150409062744/http://smoothsync.org:80/test/[SmoothSync] as a member of the Consortium. SmoothSync, based in Dresden, Germany, offers a synchronization tool for Android apps syncing with iCloud and Yahoo.
 
 

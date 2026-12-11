@@ -23,7 +23,7 @@ As noted previously on this blog, the European events are restructured to move t
 
 Following the BOF on VTODOs, a VTODO Ad Hoc Committee was formed to examine requirements and ongooing work on VTODOs and recommend future activity in this area to CalConnect. The Ad Hoc committee will report out at Roundtable XXVI.
 
-More detail about the event may be found at link:{{'/roundtable25rpt' | relative_url}}[Report on Roundtable XXV] and in the newsletter which will shortly be linked from that page.
+More detail about the event may be found at Report on Roundtable XXV and in the newsletter which will shortly be linked from that page.
 
 Next CalConnect events:
 

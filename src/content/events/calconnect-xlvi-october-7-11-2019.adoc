@@ -91,7 +91,7 @@ Here are some other possibilities. Please see the https://www.google.com/maps/d/
 
 https://www.thewindsorsuites.com/[Windsor Suites]
 
-https://home2suites3.hilton.com/en/hotels/pennsylvania/home2-suites-by-hilton-philadelphia-convention-center-pa-PHLCCHT/index.html[Home2]
+Home2
 
 https://www.conwellinn.com/[Conwell Inn] - further afield but a straight shot on the BSL Subway
 
@@ -256,7 +256,7 @@ _JSContacts defines a data model and JSON representation of contact information 
 
 | 1430-1530
 a| JMAP Contacts Working Session +
-_The JMAP Contacts specification will define a data model for synchronising JSContacts between a client and a server using JMAP. https://jmap.io/spec-contacts.htm_
+_The JMAP Contacts specification will define a data model for synchronising JSContacts between a client and a server using JMAP. \https://jmap.io/spec-contacts.htm_
 
 | 1530-1600 | Break and refreshments
 | 1600-1645

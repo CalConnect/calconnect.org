@@ -26,3 +26,4 @@ _site
 dist/
 .astro/
 .render-cache/
+.lycheecache

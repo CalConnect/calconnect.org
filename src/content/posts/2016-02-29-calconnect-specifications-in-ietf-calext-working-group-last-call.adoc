@@ -22,11 +22,11 @@ Time is of the essence as the Last Call opened several days ago. It's really imp
 
 Tags:
 
-link:{{'/tags/vavailability' | relative_url}}[VAVAILABILITY]
+VAVAILABILITY
 
-link:{{'/tags/icalendar-extensions' | relative_url}}[iCalendar Extensions]
+iCalendar Extensions
 
-link:{{'/tags/last-call' | relative_url}}[Last Call]
+Last Call
 
-link:{{'/tags/ietf' | relative_url}}[IETF]
+IETF
 

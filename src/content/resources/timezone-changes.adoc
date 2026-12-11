@@ -79,13 +79,13 @@ link:https://en.wikipedia.org/wiki/Daylight_saving_time_in_the_United_States#200
 * 2018-08-31 Summertime Consultation: 84% want Europe to stop changing the clock
 * 2018-09-12 Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL discontinuing seasonal changes of time and repealing Directive 2000/84/EC
 * 2018-09-12 State of the Union 2018: Commission proposes to put an end to seasonal clock changes
-* State of the Union 2018 link:http://europa.eu/rapid/press-release_MEMO-18-5641_en.htm[subpage on Seasonal Clock Changes]
+* State of the Union 2018 subpage on Seasonal Clock Changes
 * 2018-10-29-30 Initial secretary-level link:https://www.consilium.europa.eu/en/meetings/tte/2018/10/29-30/[discussion]
 * 2019-03-31 Under the Commission's plan, countries need to notify Brussels by March 31, 2019 what they want to do
 * 2019-10 Last possible switch from DST to standard time
 
 == Press
-* link:https://www.stuttgarter-nachrichten.de/inhalt.eu-abschaffung-der-zeitumstellung-braucht-mehr-zeit.7a2c1f71-0dc7-4a3f-a2be-e7653f36948c.html[2018-10-16 Stuttgarter Nachrichten]
+* 2018-10-16 Stuttgarter Nachrichten
 * link:https://www.heise.de/newsticker/meldung/Ewige-Sommerzeit-Widerstand-aus-EU-Staaten-gegen-Ende-der-Zeitumstellung-4184638.html[2018-10-09]
 
 == General problems and issues

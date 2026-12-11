@@ -12,7 +12,7 @@ Completed CalConnect documents, including CalConnect Standards, are published an
 
 During the development process, draft CalConnect Standards will be subject to public review and comment. In addition, a Technical Committee may, upon approval, make other draft documents available for public review and comment to seek as diverse an audience as possible. The Public Review and Comment mailing list is provided for those purposes. The audience is expected to be those interested in commenting and offering suggestions on a document; however the list is open to any and all participants that agree to and adhere to the rules of use.
 
-For list information and to subscribe, please see http://lists.calconnect.org/listinfo.cgi/pubcomment-l-calconnect.org-l.
+For list information and to subscribe, please see https://www.calconnect.org/resources/discussion-lists/.
 
 [IMPORTANT]
 ====

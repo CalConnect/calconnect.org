@@ -4,12 +4,12 @@ title: Kerio Interview with Dave Thewlis, CalConnect Executive Director
 date: 2011-09-23
 type: news
 categories: announcements current-events general-information
-excerpt: Kerio Technologies, our host for the next CalConnect meeting in Prague, October 3-7 2011, has posted a short Q&A interview with Dave Thewlis, the Executive Director of CalConnect. You can find the Q&A on their blog at http://www.kerio.com/blog/qa-dave-thewlis-calconnect.
+excerpt: Kerio Technologies, our host for the next CalConnect meeting in Prague, October 3-7 2011, has posted a short Q&A interview with Dave Thewlis, the Executive Director of CalConnect. You can find the Q&A on their blog at https://web.archive.org/web/20260129194119/http://www.kerio.com/blog/qa-dave-thewlis-calconnect.
 ---
 :page-liquid:
 
 == Kerio Interview with Dave Thewlis, CalConnect Executive Director
 
-http://www.kerio.com/[Kerio Technologies], our host for the next link:{{'/calconnect22' | relative_url}}[CalConnect meeting in Prague], October 3-7 2011, has posted a short Q&A interview with Dave Thewlis, the Executive Director of CalConnect. You can find the Q&A on their blog at http://www.kerio.com/blog/qa-dave-thewlis-calconnect[].
+http://www.kerio.com/[Kerio Technologies], our host for the next link:{{'/events/calconnect-xxii-october-3-7-2011/' | relative_url}}[CalConnect meeting in Prague], October 3-7 2011, has posted a short Q&A interview with Dave Thewlis, the Executive Director of CalConnect. You can find the Q&A on their blog at https://web.archive.org/web/20260129194119/http://www.kerio.com/blog/qa-dave-thewlis-calconnect[].
 
 

@@ -41,7 +41,7 @@ International Visitors
 Citizens of the United States, citizens of States of the Shengen Agreement, and U.K. citizens do not require a visa to visit. From some countries you may need a Schengen visa to stay in the Netherlands for up to 90 days. Information is available at:
 
 Visa requirements for traveling to the Netherlands: +
-http://www.government.nl/issues/visa-for-the-netherlands-and-the-caribbean-parts-of-the-kingdom/question-and-answer/which-visa-do-i-need-to-travel-to-the-netherlands[].
+\http://www.government.nl/issues/visa-for-the-netherlands-and-the-caribbean-parts-of-the-kingdom/question-and-answer/which-visa-do-i-need-to-travel-to-the-netherlands.
 
 Customs and Immigration information: +
 http://www.holland.com/global/tourism/article/visa-immigration.htm
@@ -64,7 +64,7 @@ Please see link:{{'/events/event-registration-payment' | relative_url}}[Registra
 
 The Interoperability Test Event, Conference and Wednesday evening Reception will take place at http://www.rosarium.net/[Rosarium Amsterdam], Amstelpark 1, Europaboulevard, 1083 HZ Amsterdam, The Netherlands. Meeting room information will be available on the LCD displays in the reception area at the venue.
 
-The venue is located in the Amstelpark (http://www.amsterdam.info/parks/amstelpark/), just behind the freeway and close to the RAI congress and exhibition halls. The park has been established since 1972, as one of the sites of the second world garden fair -- Floriade. Since the fair ended, the municipality strived to maintain some of it attractions, and today Amstelpark is one of the two most popular parks in Amsterdam.
+The venue is located in the Amstelpark (https://web.archive.org/web/20260928051920/https://www.amsterdam.info/parks/amstelpark/), just behind the freeway and close to the RAI congress and exhibition halls. The park has been established since 1972, as one of the sites of the second world garden fair -- Floriade. Since the fair ended, the municipality strived to maintain some of it attractions, and today Amstelpark is one of the two most popular parks in Amsterdam.
 
 Wireless and wired internet connectivity will be available for all visitors.
 
@@ -77,7 +77,7 @@ For a map of the area, please see https://www.google.com/maps/d/u/0/viewer?mid=z
 [[transportation]]
 == Transportation
 
-*Airport Information:* Amsterdam is served by Amsterdam Airport Schiphol. Amsterdam Airport Schiphol is the main international airport of the Netherlands, located 10 kilometers southwest of Amsterdam. Direct connections are available to ~300 destinations in 98 countries, see http://www.schiphol.nl/index_en.html[].
+*Airport Information:* Amsterdam is served by Amsterdam Airport Schiphol. Amsterdam Airport Schiphol is the main international airport of the Netherlands, located 10 kilometers southwest of Amsterdam. Direct connections are available to ~300 destinations in 98 countries, see https://web.archive.org/web/20161211151738/http://www.schiphol.nl/index_en.html[].
 
 *Ground Transportation:* Transfers to and from the airport are available by bus, train, hotel courtesy buses, taxis and rental cars. Typical travel time from the airport to the Amsterdam city center is about 20 minutes. The conference venue is located in the south part of the ciy, which is about 15 minutes from the airport.
 

@@ -10,7 +10,7 @@ excerpt: Our first two European conferences, in 2011 and 2012, were very success
 
 == CalConnect -- The Calendaring and Scheduling Consortium -- is returning to Europe for its third European event
 
-Our first two European conferences, in 2011 and 2012, were very successful, and our European colleagues attendees encouraged us to return again this autumn. Therefore, link:{{'/calconnect28' | relative_url}}[CalConnect XXVIII] will take place in Prague, Czech Republic, on September 23-27, 2013, hosted by https://www.dhl.com[DHL].
+Our first two European conferences, in 2011 and 2012, were very successful, and our European colleagues attendees encouraged us to return again this autumn. Therefore, link:{{'/events/calconnect-xxviii-september-23-27-2013/' | relative_url}}[CalConnect XXVIII] will take place in Prague, Czech Republic, on September 23-27, 2013, hosted by https://www.dhl.com[DHL].
 
 We encourage our European colleagues and others interested in Calendaring and Scheduling to join us. We re working to make this event as attractive as possible to organizations that are not currently members but have thought about exploring CalConnect, and a European event is a chance for people to participate in a CalConnect event without having to incur the travel costs and time of coming to North America.
 
@@ -20,13 +20,13 @@ European companies were among CalConnect's earliest members members, and as stan
 
 *Overview*
 
-Our venue will be the DHL facility in Prague, located at V Parku 2308/4117, Prague 4, 148 00, Czech Republic. The facility is a 5 minute walk from the Chodov metro station on Line C. All events of the CalConnect week, September 23-27, except for the Monday IOP test event dinner and the Thursday Roundtable dinner will take place at the DHL facility. Full information about the conference may be found at link:{{'/calconnect28' | relative_url}}[CalConnect XXVIII] including the week's schedules, registration, and logistics information including accommodation.
+Our venue will be the DHL facility in Prague, located at V Parku 2308/4117, Prague 4, 148 00, Czech Republic. The facility is a 5 minute walk from the Chodov metro station on Line C. All events of the CalConnect week, September 23-27, except for the Monday IOP test event dinner and the Thursday Roundtable dinner will take place at the DHL facility. Full information about the conference may be found at link:{{'/events/calconnect-xxviii-september-23-27-2013/' | relative_url}}[CalConnect XXVIII] including the week's schedules, registration, and logistics information including accommodation.
 
 Monday, Tuesday, and Wednesday morning, September 23-25, will be our Interoperability Test Event, ending with lunch on Wednesday. Wednesday afternoon (beginning with lunch), Thursday, and Friday, September 25-27, will be the Technical Conference (Roundtable) which will include workshops, and technical committee sessions: briefings on what the CalConnect technical committees are doing, and discussions of problems, alternatives, and participation in the work of the Technical Committees.
 
 *Registration and Fees*
 
-You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/regtypes' | relative_url}}[Registration and Fees] for more information and registration forms.
+You must register separately for the Interoperability Test Event and the Roundtable Technical Conference. Please see link:{{'/events/event-registration-payment/' | relative_url}}[Registration and Fees] for more information and registration forms.
 
 Special Registration Fee for This Event: $600 U.S. per person for first-time non-members to cover both the Interoperability Test Event and the Roundtable Technical Conference.
 
@@ -34,8 +34,8 @@ We encourage you to register as soon as possible. Upon registration you will be 
 
 *Conference Hotel*
 
-Our conference hotel is the http://corinthia.com/en/Prague/home/[Corinthia Hotel] in Prague. We have a block of rooms and a special rate of 85 Euros/night exclusive of VAT. The special rate is available through 31 August. More information including a link to the booking form for this event may be found on the logistics page: +
-link:{{'/calconnect28#hotel' | relative_url}}[/calconnect28#hotel] .
+Our conference hotel is the https://web.archive.org/web/20130824235820/http://corinthia.com/en/Prague/home/[Corinthia Hotel] in Prague. We have a block of rooms and a special rate of 85 Euros/night exclusive of VAT. The special rate is available through 31 August. More information including a link to the booking form for this event may be found on the logistics page: +
+link:{{'/events/calconnect-xxviii-september-23-27-2013/#hotel' | relative_url}}[/calconnect28#hotel] .
 
 *Who and What is CalConnect?*
 
@@ -43,7 +43,7 @@ We are a collaboration between calendaring and scheduling vendors and users, est
 
 *What is CalConnect currently focused on?*
 
-You may find brief descriptions of the current work items of our Technical Committees at link:{{'/currentwork' | relative_url}}[Current Work].
+You may find brief descriptions of the current work items of our Technical Committees at link:{{'/about/major-work-projects/' | relative_url}}[Current Work].
 
 *Questions and Feedback:*
 
@@ -62,7 +62,7 @@ The Calendaring and Scheduling Consortium
 
 *More Information:*
 
-More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/calconnect28#schedule' | relative_url}}[CalConnect XXVIII Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/calconnect28' | relative_url}}[CalConnect XXVIII].
+More information about the test event, the technical conference, and the workshops may be found below. The schedule for the week may be viewed at link:{{'/events/calconnect-xxviii-september-23-27-2013/#schedule' | relative_url}}[CalConnect XXVIII Schedule]. The entire set of logistics information, including travel, hotel booking, schedule, and as we get closer to the event, topical agendas and final topics for the workshops and symposia, may be viewed at link:{{'/events/calconnect-xxviii-september-23-27-2013/' | relative_url}}[CalConnect XXVIII].
 
 *Interoperability Testing*
 
@@ -81,7 +81,7 @@ The new Timezone Service Protocol +
 CalWS, the Web Services protocol for calendaring** +
 If there is interest, synchronization testing for mobile clients in general
 
-Please see link:{{'/iop1309' | relative_url}}[CalConnect XXVIII IOP Test Event] for more information.
+Please see CalConnect XXVIII IOP Test Event for more information.
 
 **CalWS is being developed iin part to support of the WS Calendar specification from OASIS as part of the NIST Smart Grid initiative; however it is a general implementation of calendaring and scheduling operations via web services. CalWS testing is dependent upon at least two implementations participating.
 

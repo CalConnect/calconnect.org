@@ -10,7 +10,7 @@ excerpt: The Interoperability Test Event will take place all day Monday and Tues
 
 == Interoperability Testing at CalConnect XXVI, January 28-30, 2013
 
-The Interoperability Test Event will take place all day Monday and Tuesday, January 28-29, and Wednesday morning January 30th during CalConnect XXVI, hosted by Oracle in Santa Clara, California. For information about event logistics please see link:{{'/calconnect26' | relative_url}}[].
+The Interoperability Test Event will take place all day Monday and Tuesday, January 28-29, and Wednesday morning January 30th during CalConnect XXVI, hosted by Oracle in Santa Clara, California. For information about event logistics please see link:{{'/events/calconnect-xxvi-january-28-february-1-2013/' | relative_url}}[].
 
 At this point we are planning testing in the following areas (Updated 30 November 2012):
 
@@ -55,6 +55,6 @@ In addition, participants may have other areas they wish to test and we will be 
 
 Your organization need not be a member of CalConnect to participate in an Interoperability Test Event.
 
-The information page for the Interoperability Test event is at link:{{'/iop1301' | relative_url}}[]. This page also includes any updates to the planned or confirmed testing areas since this blog post.
+The information page for the Interoperability Test event is at . This page also includes any updates to the planned or confirmed testing areas since this blog post.
 
 

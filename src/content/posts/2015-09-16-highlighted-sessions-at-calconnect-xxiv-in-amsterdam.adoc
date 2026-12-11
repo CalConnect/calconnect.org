@@ -47,6 +47,6 @@ _How RSCALE allows non-Gregorian recurrences to be specified as part of iCalenda
 *Publishing events with QRCODE and data URI* +
 _Formulate an approach to publishing events within the limitations of QRCODEs and data URIs; develop rules for publishing recurrences and instances._
 
-For the complete schedule of the CalConnect Conference please see link:{{'/calconnect34#schedule' | relative_url}}[].
+For the complete schedule of the CalConnect Conference please see link:{{'/events/calconnect-xxxiv-september-28-october-2-2015/#schedule' | relative_url}}[].
 
 

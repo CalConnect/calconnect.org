@@ -27,7 +27,7 @@ available as open source.
 The joint press release from
 CalConnect and The Open Group is at:
 
-* HTML: link:{{'/news/2006/07/24/open-group-calconnect-free-busy-demo' | relative_url }}[The Open Group and The Calendaring and Scheduling Consortium Move Closer to Solving Free/Busy Problem]
+* HTML: link:{{'/news/2006-07-24-open-group-calconnect-free-busy-demo/' | relative_url }}[The Open Group and The Calendaring and Scheduling Consortium Move Closer to Solving Free/Busy Problem]
 
 The presentation discussing the Freebusy
 challenge and how it was met is at:

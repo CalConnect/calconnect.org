@@ -10,7 +10,7 @@ excerpt: CalConnect, the Calendaring & Scheduling Consortium will hold an open W
 
 == CalConnect Consensus Scheduling Workshop -- January 30, 2013, at CalConnect Roundtable XXVI
 
-CalConnect, the Calendaring & Scheduling Consortium (link:{{'/),' | relative_url}}[/),] will hold an open Workshop on Consensus Scheduling in conjunction with its member meeting, Roundtable XXVI, on Wednesday afternoon, 30 January, 2013, at Oracle Corporation in Santa Clara.
+CalConnect, the Calendaring & Scheduling Consortium (link:{{'/' | relative_url}}[www.calconnect.org]) will hold an open Workshop on Consensus Scheduling in conjunction with its member meeting, Roundtable XXVI, on Wednesday afternoon, 30 January, 2013, at Oracle Corporation in Santa Clara.
 
 This workshop will examine the state of the art with respect to consensus scheduling, and explore directions to integrate consensus scheduling into calendaring and scheduling standards and products, to enable interoperability and make consensus scheduling part of the full functionality of calendaring and scheduling products. There will be a presentation and discussion on CalConnect's work in progress on VPOLL, a proposed new component for iCalendar in support of consensus scheduling.
 
@@ -50,9 +50,9 @@ The workshop will be held from 1:30 to 5:30 Wednesday afternoon, January 30th. W
 
 *Registration and information:*
 
-To register for the workshop only, please see link:{{'/workshopreg' | relative_url}}[]. To register for the CalConnect Roundtable and/or Interoperability Test Event, please see link:{{'/regtypes' | relative_url}}[].
+To register for the workshop only, please see link:{{'/events/event-registration-payment/' | relative_url}}[]. To register for the CalConnect Roundtable and/or Interoperability Test Event, please see link:{{'/events/event-registration-payment/' | relative_url}}[].
 
-Logistics information for the workshop and for the CalConnect event: link:{{'/calconnect26' | relative_url}}[].
+Logistics information for the workshop and for the CalConnect event: link:{{'/events/calconnect-xxvi-january-28-february-1-2013/' | relative_url}}[].
 
 *More About Consensus Scheduling*
 

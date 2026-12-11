@@ -49,7 +49,7 @@ The last session on Friday afternoon will be the full Plenary meeting of the Con
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 
 Conference Details
@@ -66,7 +66,7 @@ Please see link:{{'/events/event-registration-payment' | relative_url}}[Registra
 [[location]]
 == Location
 
-CalConnect XXXVIII will be held in the Student Center building, A, 311 W Peltason Dr, Irvine, CA 92697 The Test Event (Monday, Tuesday, and Wednesday morning) will be in Aliso Beach B (room A309) on the third floor. The Conference (Wednesday afternoon, Thursday and Friday) will be in Pacific Ballroom A (room G118A) on the first (ground) floor. More information about the conference center is at http://conferencecenter.uci.edu/event-facilities/conference-center/[Conference Center]. See https://www.google.com/maps/place/UCI+Student+Center+%26+Event+Services/@33.6489919,-117.8421662,15z/data=!4m5!3m4!1s0x0:0x54a63a5775b1ff92!8m2!3d33.6489919!4d-117.8421662[UCI Student Center] for a map of the area.
+CalConnect XXXVIII will be held in the Student Center building, A, 311 W Peltason Dr, Irvine, CA 92697 The Test Event (Monday, Tuesday, and Wednesday morning) will be in Aliso Beach B (room A309) on the third floor. The Conference (Wednesday afternoon, Thursday and Friday) will be in Pacific Ballroom A (room G118A) on the first (ground) floor. More information about the conference center is at Conference Center. See https://www.google.com/maps/place/UCI+Student+Center+%26+Event+Services/@33.6489919,-117.8421662,15z/data=!4m5!3m4!1s0x0:0x54a63a5775b1ff92!8m2!3d33.6489919!4d-117.8421662[UCI Student Center] for a map of the area.
 
 The Student Center Parking Structure is located on the corner of West Peltason Drive and Pereira Drive across from the Student Center. Parking is $10 for one day. For directions and other information, see http://www.parking.uci.edu/maps/imap.cfm?autolaunch=true&action=findLots&lotId=36&kioskId=9&pt=V&pid=G3&pl=1&b=1&ik=1&cs=0&zw=0&pd=1[Parking Structure].
 
@@ -88,7 +88,7 @@ The conference hotel offers a shuttle service between the hotel and UC Irvine, w
 
 The Conference Hotel is the http://www.hotelirvine.com[Hotel Irvine], 17900 Jamboree Road, Irvine, California 92614, 888-230-4452. Hotel Irvine is a large business-oriented hotel within a few miles from both John Wayne Airport and UC Irvine.
 
-We are offered a *special UC Irvine* rate of $119 for Friday and Saturday nights, $159 for Sunday-Thursday nights. The rate also includes breakfast, wifi throughout the hotel, etc. To obtain this rate, book your stay directly on http://http://www.hotelirvine.com/ucihttp://www.hotelirvine.com/uci/, by calling reservations at 949-225-6750 or emailing a dedicated reservationist at mailto:reservations@hotelirvine.com[reservations@hotelirvine.com].
+We are offered a *special UC Irvine* rate of $119 for Friday and Saturday nights, $159 for Sunday-Thursday nights. The rate also includes breakfast, wifi throughout the hotel, etc. To obtain this rate, book your stay directly on http://www.hotelirvine.com/uci, by calling reservations at 949-225-6750 or emailing a dedicated reservationist at mailto:reservations@hotelirvine.com[reservations@hotelirvine.com].
 
 *Please note*: if you book via http://www.hotelirvine.com/uci/ , be sure to select the "BOOK YOUR STAY" option to be offered the UCI rate. Alternatively you can use the booking code CR20258.
 

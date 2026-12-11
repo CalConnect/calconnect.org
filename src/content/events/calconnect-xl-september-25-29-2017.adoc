@@ -45,7 +45,7 @@ The last session on Friday afternoon will be the full Plenary meeting of the Con
 
 International Visitors
 
-In general most CalConnect participants will not require a Visa to visit Germany. However if you are unsure, please see http://href="http://www.germany-visa.org[German VISA Information].
+In general most CalConnect participants will not require a Visa to visit Germany. However if you are unsure, please see http://www.germany-visa.org[German VISA Information].
 
 [[registration]]
 == Registration Information
@@ -104,7 +104,7 @@ https://formular-server.de/Koeln_FS/findform?shortname=21-F32_KFAAbBeschEng&form
 
 A form-enabled PDF of this document may be found at
 
-link:{{"/sites/default/files/media/ENG%20Kulturf%C3%B6rderabgabe%20copy.pdf" | relative_url }}[ENG Kulturförderabgabe copy.pdf]
+ENG Kulturförderabgabe copy.pdf
 
 For more infomation on this please see http://www.stadt-koeln.de/politik-und-verwaltung/finanzen/kulturfoerderabgabe and
 http://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/tax-promotion-and-advancement-culture-frequently-asked-questions#ziel_0_55[]
@@ -131,7 +131,7 @@ a| *Monday 25 September* +
 1530-1600 Break and Refreshments +
 1600-1800 Testing and Discussions +
 1915-2100 Test Event Dinner +
-_http://www.gaffelamdom.de/en_GaD_brewhouse.html[Gaffel am Dom]_
+_https://web.archive.org/web/20191217070510/https://www.gaffelamdom.de/en_GaD_brewhouse.html[Gaffel am Dom]_
 a| *Tuesday 26 September* +
 0800-0830 Coffee & Rolls +
 0830-1030 Testing and Discussions +

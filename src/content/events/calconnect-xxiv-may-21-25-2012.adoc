@@ -38,7 +38,7 @@ Friday afternoon will be the full Plenary meeting of the Consortium, open to all
 
 International Visitors
 
-International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
+International visitors who are not U.S. Citizens or hold a valid U.S. passport should acquaint themselves with any changes in U.S. travel and visitor policy since their last visit to the U.S. at https://web.archive.org/web/20131029100851/http://www.cbp.gov/xp/cgov/travel/id_visa/[]. Attendees who require a Letter of Invitation to obtain a visa should contact Dave Thewlis, CalConnect Executive Director, at mailto:dave.thewlis@calconnect.org[Dave.Thewlis@calconnect.org]. Please be aware that you must have registered for the event before a Letter of Invitation can be issued.
 
 Chattanooga is is not an international airport and you will need to clear customs at your arrival airport in the United States prior to journeying on to Chattanooga.
 
@@ -57,11 +57,11 @@ The Interoperability Test Event and the Roundtable will take place in BALLROOM C
 [[transportation]]
 == Transportation
 
-*Airport Information:* Chattanooga is served by http://www.chattairport.com[Chattanooga Metropolitan Airport]. The airport is less than 10 miles from downtown and the conference hotel, and is served by several airlines. See http://www.chattairport.com/www/docs/6.274/chattanooga-airport-destinations.html[Chattanooga Airport Destinations] for current service from Chattanooga (and by inference, to Chattanooga).
+*Airport Information:* Chattanooga is served by http://www.chattairport.com[Chattanooga Metropolitan Airport]. The airport is less than 10 miles from downtown and the conference hotel, and is served by several airlines. See https://web.archive.org/web/20170331154623/http://www.chattairport.com:80/www/docs/6.274/chattanooga-airport-destinations.html[Chattanooga Airport Destinations] for current service from Chattanooga (and by inference, to Chattanooga).
 
 It may be more convenient for you to fly into Atlanta or Nashville than directly to Chattanooga (although Delta does fly between Atlanta and Chattanooga). There is an hourly shuttle between the Atlanta or Nashville airports and the Chattanooga Airport which takes about two hours; see htp://www.groometransportation.com[Groome Transportation]. The fare is less than $100 round trip.
 
-*Ground Transportation:* Information on rental cars, taxis and shuttles available at the Chattanooga airport may be found at http://www.chattairport.com/www/docs/6.28/ground-transportation-car-rental.html[Ground Transportation].
+*Ground Transportation:* Information on rental cars, taxis and shuttles available at the Chattanooga airport may be found at https://web.archive.org/web/20160328083835/http://www.chattairport.com/www/docs/6.28/ground-transportation-car-rental.html[Ground Transportation].
 
 Our hosts have also indicated they would be willing to provide transportation from the airport with advance notice. If you wish to take advantage of this please e-mail Patricia Egen directly with your arrival date, time, and airline, so they can consolidate trips as much as possible. We will sort out return trips to the airport during CalConnect week.
 
@@ -81,7 +81,7 @@ Chattanooga, TN 37402 +
 Tel: +1 423-756-5150. Fax: +1 423-752-6950 +
 http://doubletree1.hilton.com/en_US/dt/hotel/CHACHDT-DoubleTree-by-Hilton-Hotel-Chattanooga-Downtown-Tennessee/accommodations.do[Doubletree Hilton Chattanooga]
 
-To book at the CalConnect Rate: Call 423-756-5150 and ask for the CalConnect rate, or go to the following web page: http://doubletree.hilton.com/en/dt/groups/personalized/C/CHACHDT-PEC-20120520/index.jhtml?WT.mc_id=POG[Chattanooga Doubletree CalConnect Room Bookings]. _The web page will specify May 20-25 but you may book up to two days before and after those dates at the same rate_.
+To book at the CalConnect Rate: Call 423-756-5150 and ask for the CalConnect rate, or go to the following web page: Chattanooga Doubletree CalConnect Room Bookings. _The web page will specify May 20-25 but you may book up to two days before and after those dates at the same rate_.
 
 |===
 

@@ -4,12 +4,12 @@ title: Doug Day's iCalendar Validator
 date: 2010-04-21
 type: news
 categories: announcements general-information special-focus the-world-of-calendaring
-excerpt: Doug Day has provided an iCalendar Validator which will validate calendaring data against the iCalendar (RFC 5545) standard. See http://icalvalid.cloudapp.net/.
+excerpt: Doug Day has provided an iCalendar Validator which will validate calendaring data against the iCalendar (RFC 5545) standard.
 ---
 :page-liquid:
 
 == Doug Day's iCalendar Validator
 
-Doug Day has provided an iCalendar Validator which will validate calendaring data against the iCalendar (RFC 5545) standard. See http://icalvalid.cloudapp.net/[].
+Doug Day has provided an iCalendar Validator which will validate calendaring data against the iCalendar (RFC 5545) standard. See https://web.archive.org/web/20151003200150/http://icalvalid.cloudapp.net:80/[].
 
 

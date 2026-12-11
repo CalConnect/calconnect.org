@@ -55,10 +55,10 @@ CalConnect’s approach, and to develop consensus on an approach acceptable to
 all.
 
 To request an invitation to the event, go to
-http://www.calconnect.org/timezoneworkshopreq[Timezone Workshop Request for Invitation].
+https://www.calconnect.org/news/2008-12-18-timezone-workshop-at-microsoft/[Timezone Workshop Request for Invitation].
 
 CalConnect has established a public discussion list to allow workshop participants and others to discuss the topics in advance of the workshop. Go to
-http://www.calconnect.org/timezoneworkshoplist[CalConnect Timezone Workshop Discussion List] for more information and to sign up for the discussion list.
+https://www.calconnect.org/resources/discussion-lists/[CalConnect Timezone Workshop Discussion List] for more information and to sign up for the discussion list.
 
 == The Calendaring and Scheduling Consortium (www.calconnect.org)
 

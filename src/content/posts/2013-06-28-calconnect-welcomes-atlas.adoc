@@ -10,6 +10,6 @@ excerpt: CalConnect welcomes Atlas as a member of The Calendaring and Scheduling
 
 == CalConnect Welcomes Atlas
 
-CalConnect welcomes http://www.getatlas.com[Atlas] as a member of The Calendaring and Scheduling Consortium. Atlas, headquartered in Santa Monica, California, develops scheduling applications for IOS and Android.
+CalConnect welcomes http://web.archive.org/web/20210224134102/http://getatlas.com/[Atlas] as a member of The Calendaring and Scheduling Consortium. Atlas, headquartered in Santa Monica, California, develops scheduling applications for IOS and Android.
 
 

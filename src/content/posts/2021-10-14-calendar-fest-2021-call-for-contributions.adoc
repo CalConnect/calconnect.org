@@ -59,7 +59,7 @@ until **October, 4th**
 == Participation
 
 Participation at CalendarFest will be free for presenters of accepted talks. Other participants need to
-link:{{'/news/2021/09/02/registration-open-october-2021-calconnect-virtual-conference' | relative_url}}[register]
+register
 for a small organizational fee, which also allows for participation at the  “colocated” CalConnect Virtual Conference.
 
 == About

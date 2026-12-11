@@ -12,7 +12,7 @@ excerpt: CalConnect held its fourteenth members' meeting (Roundtable) and intero
 
 CalConnect held its fourteenth members  meeting (Roundtable) and interoperability test event last week (February 2-6) in Redmond, Washington, hosted by Microsoft.
 
-We have just started a Guest Speaker program, and our first Guest Speaker was Ben Fortuna, the author of http://wiki.modularity.net.au/ical4j/index.php?title=Main_Page[iCal4j]. (iCal4j is a Java API providing support for the iCalendar specification, RFC 2445, which defines the data schema for calendaring information.)
+We have just started a Guest Speaker program, and our first Guest Speaker was Ben Fortuna, the author of https://web.archive.org/web/20141019204702/http://wiki.modularity.net.au:80/ical4j/index.php?title=Main_Page[iCal4j]. (iCal4j is a Java API providing support for the iCalendar specification, RFC 2445, which defines the data schema for calendaring information.)
 
 Ben is from Melbourne, Australia, and came all the way to Redmond to be with us for the week, and to speak on iCal4j. You can find his presentation to CalConnect at link:{{'/docs/presentations/iCal4j_Calconnect.pdf' | relative_url}}[iCal4j_Calconnect.pdf]. We re delighted Ben was able to be with us.
 

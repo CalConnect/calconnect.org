@@ -10,9 +10,9 @@ excerpt: Registration is now open for CalConnect XXI, May 23-27, 2011, at NASA A
 
 == Registration is open for CalConnect XXI May 23-27 at NASA Ames Research Center
 
-Registration is now open for CalConnect XXI, May 23-27, 2011, at NASA Ames Research Center, Moffett Field, Mountain View, California. Please see link:{{'/calconnect21' | relative_url}}[/calconnect21] for logistics and registration information.
+Registration is now open for CalConnect XXI, May 23-27, 2011, at NASA Ames Research Center, Moffett Field, Mountain View, California. Please see link:{{'/events/calconnect-xxi-may-23-27-2011/' | relative_url}}[/calconnect21] for logistics and registration information.
 
-As usual, we will be conducting an Interoperability Test Event Monday-Wednesday, May 23-25. Information about the Test Event is at link:{{'/iop1105' | relative_url}}[]. The Roundtable Members  Meeting will be Wednesday-Friday May 25-27.
+As usual, we will be conducting an Interoperability Test Event Monday-Wednesday, May 23-25. Information about the Test Event is at . The Roundtable Members  Meeting will be Wednesday-Friday May 25-27.
 
 We will be conducting a Workshop on Tasks on Wednesday afternoon during the Roundtable from 1:30 to 3:30. This workshop is open to non-CalConnect members, and you do not have to register for the Roundtable to attend; however you do need to register for the workshop. See the logistics page noted above for more information. NASA will also offer a tour of the Ames Rsearch Center on Friday afternoon following the close of our meeting.
 

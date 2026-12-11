@@ -38,7 +38,7 @@ This means future improvements to the shared theme will benefit all CalConnect s
 
 == A resource built by the community, for the community
 
-The DevGuide was first https://calconnect.org/news/announcing-the-calconnect-calendaring-developer-s-guide[announced in 2016] as a community-driven effort to lower the barrier to entry for calendaring standards.
+The DevGuide was first https://www.calconnect.org/news/2016-07-11-announcing-the-calconnect-calendaring-developer-s-guide/[announced in 2016] as a community-driven effort to lower the barrier to entry for calendaring standards.
 Over the years, contributors have built up a comprehensive resource covering everything from the basics of iCalendar data to advanced topics like scheduling with iTIP and iMIP.
 
 But there is always more to do.

@@ -14,6 +14,6 @@ A new Technical Committee, VCARD, has been formed to extend the VCARD standards.
 
 
 
-Please see link:{{'/about/technical-committees/vcard-technical-committee' | relative_url }} for more information about the TC.
+Please see link:{{'https://web.archive.org/web/20241103033737/https://www.calconnect.org/about/technical-committees/vcard-technical-committee' | relative_url }} for more information about the TC.
 
 

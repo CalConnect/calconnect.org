@@ -18,7 +18,7 @@ The logistics page (see below) contains the actual schedule of sessions for Roun
 
 Note that the Interoperability Test Events will include both a regular IOP Test Event and a Mobile Calendaring IOP Test Event focused on ActiveSync. The Mobile Calendaring Test Event is the one that was originally scheduled for February.
 
-Please see link:{{'/calconnect18' | relative_url}}[CalConnect XVIII Logistics and Planning] for logistics, travel, hotels and venue information, plus sessions schedules and (later) the topical agendas. For registration information see link:{{'/regtypes' | relative_url}}[registration links]. For more information specifically about the IOP Test Events, see link:{{'/iop1005' | relative_url}}[IOP Test Event] and link:{{'/miop1005' | relative_url}}[Mobile Calendaring IOP Test Event].
+Please see link:{{'/events/calconnect-xviii-may-24-28-2010/' | relative_url}}[CalConnect XVIII Logistics and Planning] for logistics, travel, hotels and venue information, plus sessions schedules and (later) the topical agendas. For registration information see link:{{'/events/event-registration-payment/' | relative_url}}[registration links]. For more information specifically about the IOP Test Events, see IOP Test Event and Mobile Calendaring IOP Test Event.
 
 
 

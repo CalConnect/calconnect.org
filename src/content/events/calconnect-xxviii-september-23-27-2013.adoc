@@ -67,16 +67,16 @@ For a map of Prague showing the location of the Conference Hotel and the DHL fac
 
 If you wish you may request a hotel transfer from the airport as part of booking your hotel room (see below). This can be for 1-4 people, and costs CKZ 750. It will be billed to your hotel room.
 
-If you prefer to make your own arrangements, DHL recommends the Umbrella Travel limosine service, which may be booked online in advance: http://www.umtf.eu/en/objednavky/[Umbrella Travel]. The price from the airport to the Corinthia Towers hotel is CZK 700 (about $35); from the airport to the DHL office is CZK 800. You may pay the taxi with a credit card if you wish. When you order a car, you should say you are from DHL. Also the driver will hold a "DHL" sign in the arriving hall.
+If you prefer to make your own arrangements, DHL recommends the Umbrella Travel limosine service, which may be booked online in advance: Umbrella Travel. The price from the airport to the Corinthia Towers hotel is CZK 700 (about $35); from the airport to the DHL office is CZK 800. You may pay the taxi with a credit card if you wish. When you order a car, you should say you are from DHL. Also the driver will hold a "DHL" sign in the arriving hall.
 
 Taxis are also available at the airport for individuals or small groups.
 
 [[lodging]]
 == Lodging
 
-The conference hotel for this event is the Corinthia Hotel Prague http://corinthia.com/en/Prague/home/[].
+The conference hotel for this event is the Corinthia Hotel Prague https://web.archive.org/web/20130824235820/http://corinthia.com/en/Prague/home/[].
 
-http://corinthia.com/en/Prague/home/[Corinthia Hotel Prague] +
+https://web.archive.org/web/20130824235820/http://corinthia.com/en/Prague/home/[Corinthia Hotel Prague] +
 Kongresov¡ 1 +
 Prague 4, 140 69 +
 Czech Republic +
@@ -84,7 +84,7 @@ Tel: +420 261 191 111 +
 Fax: +420 261 225 011 +
 E-mail: mailto:prague@corinthia.com[prague@corinthia.com]
 
-We are offered a special rate of 85 euros/night exclusive of VAT for a single room (about $130 inclusive of VAT) or 100 euros/night for a double room. Breakfast and free wifi are included. In order to receive our special rate please book your room online at this link: https://prague.corinthia.cz/en/xdhl230913.asp[]. The booking form will also allow you to request an airport-hotel transfer for 1-4 people for CZK 750. You must request this at the time of booking your room.
+We are offered a special rate of 85 euros/night exclusive of VAT for a single room (about $130 inclusive of VAT) or 100 euros/night for a double room. Breakfast and free wifi are included. In order to receive our special rate please book your room online at this link: \https://prague.corinthia.cz/en/xdhl230913.asp. The booking form will also allow you to request an airport-hotel transfer for 1-4 people for CZK 750. You must request this at the time of booking your room.
 
 Our special rate and room block expires on **31 August**; after that date the room rate and room block are no longer guaranteed. You may still be able to book a room at the hotel at their regular rate by going to their home page.
 
@@ -174,7 +174,7 @@ _On Site_
 
 1930-2200 Group Dinner^6^ +
  _U MODRE KACHNICKY II +
-http://www.umodrekachnicky.cz/en/retro/welcome_
+https://web.archive.org/web/20140829062354/http://www.umodrekachnicky.cz/en/retro/welcome_
 .<a| *Friday 27 September* +
 0830-1000 Workshop: Federated Shared Calendars +
 1000-1030 Break and Refreshments +

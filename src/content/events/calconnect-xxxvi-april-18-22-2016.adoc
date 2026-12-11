@@ -65,7 +65,7 @@ Dress at all CalConnect events is casual to business casual.
 
 === Optional Tours following the CalConnect event
 
-For information about the two optional tours on Saturday after the close of the CalConnect event please see link:{{"/misc/calconnect-xxxvi-optional-tours-saturday-23-april-2016/" | relative_url}}[Optional Tours on Saturday 23 April 2016]
+For information about the two optional tours on Saturday after the close of the CalConnect event please see Optional Tours on Saturday 23 April 2016
 
 === CalConnect XXXVI Sponsors
 
@@ -98,7 +98,7 @@ image::/assets/images/sponsor-logos3.png[""]
 
 ==== Special thanks to
 
-* https://www.ida.gov.sg/[Info-communications Development Authority (IDA) of Singapore]
+* Info-communications Development Authority (IDA) of Singapore
 * http://www.cad.gov.hk/[Civil Aviation Department]
 * http://www.mtr.com.hk/[Mass Transit Railways (MTR)]
 * http://www.hongkongairport.com/[Hong Kong International Airport]
@@ -151,7 +151,7 @@ All hotel fees are inclusive of internet and offer a choice of king/double beds 
 
 Additionally, we have identified three additional hotels within a 10 minute taxi ride which may have availability.
 
-http://www.starwoodhotels.com/lemeridien/property/overview/index.html?propertyID=1826&language=en_US[*Le M©ridien Cyberport*] +
+https://web.archive.org/web/20171215163107/https://www.starwoodhotels.com/lemeridien/property/overview/index.html?language=en_US&propertyID=1826[*Le M©ridien Cyberport*] +
 Cyberport 1, 100 Cyberport Road, Hong Kong +
 +852 2980 7788
 
@@ -203,7 +203,7 @@ Hotel Jen (11 mins) which is opened by Shangri-La: +
 https://www.hoteljen.com/hongkong/westerndistrict/about/
 
 L'hotel which is quite new (10 mins): +
-http://www.lhotelgroup.com/en/hotel/lhotel-island-south/Home
+https://web.archive.org/web/20210117150854/https://www.lhotelgroup.com/en/hotel/lhotel-island-south/Home
 
 Ovolo Southside (12 mins): +
 http://www.ovolohotels.com/en/hotels/hongkong/ovolo-southside/
@@ -394,9 +394,9 @@ Please see link:{{'/events/conference-fees' | relative_url}}[CalConnect Interope
 
 for the CalConnect Interoperability Test Event.
 
-* link:{{'/events/event-registration-payment/interop-participant-registration' | relative_url}}[CalConnect Interoperability Test Event Participant Registration]: Register one to six people as participants for the CalConnect Interoperability Test Event, with a choice of payment options.
+* link:{{'/events/event-registration-payment/' | relative_url}}[CalConnect Interoperability Test Event Participant Registration]: Register one to six people as participants for the CalConnect Interoperability Test Event, with a choice of payment options.
 
-* link:{{'/events/event-registration-payment/interop-observer-registration' | relative_url}}[CalConnect Interoperability Test Event Observer Registration]: Register one to six people as link:{{'/events/observers' | relative_url}}[observers]
+* link:{{'/events/event-registration-payment/' | relative_url}}[CalConnect Interoperability Test Event Observer Registration]: Register one to six people as link:{{'/events/observers' | relative_url}}[observers]
 
 == Interoperability Event Scenarios
 If you are planning to participate, please contact us to let us know which interoperability event scenarios you wish to pursue or if you would like to propose a new scenario.CalConnect will invite all registered participants to two or three conference calls prior to the event to discuss logistics, testing scenarios, etc.

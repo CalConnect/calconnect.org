@@ -31,7 +31,7 @@ Recent Changes:
 
 08 September 2016 - Minor schedule revisions to Conference
 
-CalConnect XXXVII, consisting of a CalConnect Developers' Forum (Interoperability Testing and technical discussions of specifications and issues) and a CalConnect Conference (Members Meeting) will be held in Dresden on September 12-16, 2016, hosted by dmfs, makers of http://smoothsync.org[SmoothSync].
+CalConnect XXXVII, consisting of a CalConnect Developers' Forum (Interoperability Testing and technical discussions of specifications and issues) and a CalConnect Conference (Members Meeting) will be held in Dresden on September 12-16, 2016, hosted by dmfs, makers of SmoothSync.
 
 The Developers' Forum will take place all day Monday and Tuesday September 12-13, and Wednesday morning, ending before lunch. The Conference will open following lunch on Wednesday, and will run through Thursday and Friday.
 
@@ -81,9 +81,9 @@ Unfortunately, Schloss Eckberg does not at this time offer a shuttle service, bu
 
 *Taxi service*: a taxi to or from the airport costs about €25. Please be aware that taxi drivers usually only accept cash, and there is no Uber service in Dresden.
 
-*Public Transportation:* Travel between the airport and the hotel may easily be done by a combination of train and tram. Please see https://www.vvo-online.de/en/timetable/timetable-information/journeys?originid=33000617&destinationid=33000296[]. The trams cost €2.30; there are ticket machines in the tram, but you need coins to get a ticket. There is no ticket machine on the train from the airport, but there is one in the station. Optionally you may purchase a week ticket for €21, which is also valid for the train to and from the airport; you may purchase this ticket at the airport station when you arrive.
+*Public Transportation:* Travel between the airport and the hotel may easily be done by a combination of train and tram. Please see https://web.archive.org/web/20240629005959/https://www.vvo-online.de/en/timetable/timetable-information/journeys[]. The trams cost €2.30; there are ticket machines in the tram, but you need coins to get a ticket. There is no ticket machine on the train from the airport, but there is one in the station. Optionally you may purchase a week ticket for €21, which is also valid for the train to and from the airport; you may purchase this ticket at the airport station when you arrive.
 
-The trams also offer a convenient way to get getween the Schloss and the city; please see https://www.vvo-online.de/en/timetable/timetable-information/journeys?originid=33000296&destinationid=33000003[].
+The trams also offer a convenient way to get getween the Schloss and the city; please see \https://www.vvo-online.de/en/timetable/timetable-information/journeys?originid=33000296&destinationid=33000003.
 
 [[lodging]]
 == Lodging
@@ -110,13 +110,13 @@ In order to obtain our conference rate, you *must book either by telephone at +4
 
 Check-in is after 3:00 p.m.; Departure is by 11:00 a.m.
 
-*Lodging Tax:* The City of Dresden charges a lodging tax; see http://www.dresden.de/media/pdf/infoblaetter/07_Infoblatt_Gaeste_EN.pdf[]. However business travelers may apply for a refund or, if the professional nature of the trip can be declared beforehand, the lodging facility will not charge the tax.
+*Lodging Tax:* The City of Dresden charges a lodging tax; see https://web.archive.org/web/20221018090004/https://www.dresden.de/media/pdf/infoblaetter/07_Infoblatt_Gaeste_EN.pdf[]. However business travelers may apply for a refund or, if the professional nature of the trip can be declared beforehand, the lodging facility will not charge the tax.
 
 **If you are staying at the Conference Hotel, you will not be charged the lodging tax**, our host has arranged this already with the Schloss.
 
 *If you are _not_ staying at the Schloss* and wish to avoid the lodging tax, please download and complete this form and bring it with you:
 
-link:{{"/sites/default/files/media/Vdr22.044_Arbeitgeberbestaetigung_engl-dmfs-GmbH.pdf/" | relative_url}}[Vdr22.044_Arbeitgeberbestaetigung_engl-dmfs-GmbH.pdf]
+Vdr22.044_Arbeitgeberbestaetigung_engl-dmfs-GmbH.pdf
 
 
 
@@ -341,7 +341,7 @@ _Topics will include CalConnect in Asia, Calendaring augmenting other phenomena 
 
 | 1915-2200
 a| Conference Dinner +
-_Restaurant http://www.lingnerterrassen.de/restaurant.htm[Lingnerterassen] (2 minute walk, in Lingerschloss)_
+_Restaurant https://web.archive.org/web/20171018104827/http://www.lingnerterrassen.de:80/restaurant.htm[Lingnerterassen] (2 minute walk, in Lingerschloss)_
 
 2+| *Friday 16 September*
 | 0800-0830 | Coffee & Rolls
