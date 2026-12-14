@@ -43,3 +43,13 @@ Details: link:{{'/resources/caldav-and-carddav' | relative_url}}[Starter List of
 This has been renamed "Starter List of CalDAV and CardDAV Standards and
 Specifications" to more accurately reflect its contents. The link above
 is aliased to the new page.
+
+== Getting started as a developer
+
+If you are implementing calendaring or scheduling in software — a client,
+a server, or an application that embeds calendaring data — the
+link:https://devguide.calconnect.org/[CalConnect DEVGUIDE] is the place to
+start. It is a developer's guide to using iCalendar, CalDAV, and CardDAV
+correctly, with how-to articles, FAQs, and worked examples maintained by
+the link:{{'/about/technical-committees/tc-devguide/' | relative_url}}[DEVGUIDE Technical Committee].
+
