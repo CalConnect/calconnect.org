@@ -162,6 +162,9 @@ sections:
       - type: group
         label: Technical Resources
         children:
+          - type: link
+            label: Developer's Guide (DEVGUIDE)
+            url: https://devguide.calconnect.org/
           - type: collapsible
             label: Code Artifacts & Schemas
             url: /resources/code-artifacts/
